@@ -14,7 +14,7 @@ for tema, area in AREA.items():
         U = json.load(open(f"{D}/{tema}/ultima.json"))
     except (OSError, ValueError):
         continue
-    exam += U.get("examinados") or 0
+    exam = max(exam, U.get("examinados") or 0)  # cada tema examina a mesma lista do dia
     for e in U["licitacoes"]:
         fim = (e.get("encerramento") or "")[:16]
         c = e["numero_controle_pncp"]
