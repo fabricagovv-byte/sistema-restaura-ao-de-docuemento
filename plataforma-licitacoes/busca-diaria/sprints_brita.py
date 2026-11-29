@@ -27,7 +27,7 @@ for r in ws.iter_rows(min_row=5,values_only=True):
     L.append(x)
 # pregões de material da região (Serro/Diamantina) que não são agregados puros, mas estão na lista de 10 já enviada
 import json
-T={r[0]:r for r in json.load(open("d27/todas.json"))["registros"]}
+T={r[0]:r for r in json.load(open(__import__("os").environ.get("TODAS","d27/todas.json")))["registros"]}
 EXTRA={"17754201000187-1-000084/2026":"Cimento CP-II e CP-V","18803072000132-1-000196/2026":"Materiais de construção (cal, tijolo, telha, madeira)","18062414000100-1-000050/2026":"Concreto usinado C20 com brita 0 e 1"}
 ja={x["Edital PNCP"] for x in L}
 for c,prd in EXTRA.items():
