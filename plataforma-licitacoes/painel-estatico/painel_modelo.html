@@ -727,7 +727,9 @@ async function carregarTodas() {
   try {
     const bin = Uint8Array.from(atob(TODAS_GZ), (ch) => ch.charCodeAt(0));
     const txt = await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+    const agoraV = new Date();
     for (const [id, o, uf, m, obj, v, enc, mod, n, ctl, orig, plat, c, ms] of JSON.parse(txt)) {
+      if (enc && new Date(enc) <= agoraV) continue;  // já passou
       const x = comBusca({ id, o, uf, m, obj, v, enc, mod, n, ctl, orig, plat, c, ms, a: null, pncp: linkPncp(ctl), det: false });
       itens.push(x); porId.set(String(id), x);
     }
@@ -773,7 +775,7 @@ const PAGTO = ["remun_fixo_mensal", "remun_ust", "remun_pf"];  // forma de pagam
 const tipoOk = (x) => estado.tipo === "todos" || (estado.tipo === "material" ? x.ms === "material" : x.ms !== "material");
 function montarChips() {
   const contagem = {};
-  const itens = window.itensTodos.filter(tipoOk);
+  const agoraV = new Date(), itens = window.itensTodos.filter((x) => tipoOk(x) && (!x.enc || new Date(x.enc) > agoraV));
   itens.forEach((x) => x.c.forEach((c) => (contagem[c] = (contagem[c] || 0) + 1)));
   const nFoco = itens.filter((x) => x.c.some((c) => PRIO.includes(c))).length;
   const nSeg = itens.filter((x) => x.det).length;
@@ -1860,7 +1862,8 @@ function card(x) {
 function render() {
   cEl.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.c === estado.cat)));
   ufEl.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.u === estado.uf)));
-  let r = itens.filter((x) => (estado.cat === "todas" || (estado.cat === "seg" ? x.det : estado.cat === "meucrm" ? !!registro(x.id) : estado.cat === "marc" ? marcadoresEdital(x).length > 0 : estado.cat === "premiadas" ? notaOportunidade(x).nota >= notaMin() : estado.cat === "gv" ? (x.gv || []).length > 0 : estado.cat === "foco" ? x.c.some((c) => PRIO.includes(c)) : estado.cat === "funil" ? funilOk(x) : estado.cat.startsWith("foco:") ? naArea(x, estado.cat.slice(5)) : naCategoria(x, estado.cat)))
+  const agoraV = new Date();
+  let r = itens.filter((x) => (!x.enc || new Date(x.enc) > agoraV) && (estado.cat === "todas" || (estado.cat === "seg" ? x.det : estado.cat === "meucrm" ? !!registro(x.id) : estado.cat === "marc" ? marcadoresEdital(x).length > 0 : estado.cat === "premiadas" ? notaOportunidade(x).nota >= notaMin() : estado.cat === "gv" ? (x.gv || []).length > 0 : estado.cat === "foco" ? x.c.some((c) => PRIO.includes(c)) : estado.cat === "funil" ? funilOk(x) : estado.cat.startsWith("foco:") ? naArea(x, estado.cat.slice(5)) : naCategoria(x, estado.cat)))
     && (!estado.uf || x.uf === estado.uf) && (!estado.plat || (x.plat || "Não identificado") === estado.plat)
     && (!estado.q || casaBusca(x.busca, estado.pb))
     && tipoOk(x) && (!estado.dmax || (distSede(x) ?? Infinity) <= estado.dmax)
