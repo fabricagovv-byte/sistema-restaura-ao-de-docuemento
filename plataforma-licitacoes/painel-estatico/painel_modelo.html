@@ -404,6 +404,8 @@ label.marca { display: inline-flex; gap: 6px; align-items: center; text-transfor
 .kw-t small { display: block; color: var(--muted); font-size: .78rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .kw-v { font-weight: 800; font-size: .86rem; text-align: right; white-space: nowrap; display: grid; justify-items: end; gap: 2px; }
 .kw-vazio { color: var(--muted); font-size: .85rem; margin: 6px 0; }
+.kw-cp { font: 600 .7rem var(--f-body); color: var(--accent); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; cursor: pointer; }
+.kw-cp:hover { border-color: var(--accent); }
 .kw-card > .mais { margin-top: 8px; }
 @media (max-width: 640px) { .kw-l { grid-template-columns: 54px minmax(0, 1fr); } .kw-v { grid-column: 2; justify-items: start; display: flex; gap: 8px; align-items: center; }
   .kw-t a { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; } .kw-card h3 { font-size: 1rem; } }
@@ -1662,7 +1664,7 @@ function renderPesquisa() {
     const urg = tipo === "prem" && ref <= new Date(Date.now() - 3 * 3600e3 + 2 * 864e5).toISOString().slice(0, 16);
     return `<li class="kw-l ${tipo}${urg ? " urg" : ""}"><span class="kw-d" title="${tipo === "avir" ? "Abre" : "Encerra"} ${esc(ddmm(ref))}"><small>${tipo === "avir" ? "abre" : "encerra"}</small><b>${esc(ddmm(ref))}${esc(ano(ref))}</b><small>${esc(ref.slice(11, 16))}</small></span>
       <span class="kw-t"><a href="${link(r[0])}" target="_blank" rel="noopener" title="${esc(r[8])}">${esc(r[1])}</a><small>${esc(r[2])}/${esc(r[3])} · ${esc(r[4])} · ${esc(r[8].slice(0, 110))}</small></span>
-      <span class="kw-v">${esc(val(r))}${tm ? `<span class="br-nota" title="Nota da busca do dia">★ ${tm[0]}</span>` : ""}</span></li>`;
+      <span class="kw-v">${esc(val(r))}${tm ? `<span class="br-nota" title="Nota da busca do dia">★ ${tm[0]}</span>` : ""}<button type="button" class="kw-cp" data-kw-cp="${esc(r[0])}" data-tipo="${tipo}" title="Copiar a mensagem desta licitação">📋 copiar</button></span></li>`;
   }
   function render() {
     const B = window.BRASIL;
@@ -1693,16 +1695,31 @@ function renderPesquisa() {
         ${c.prev.length ? `<p class="kw-sub">Previstas no plano de compras (ainda sem edital)</p><ol class="kw-lista">${c.prev.slice(0, n).map((x) => `<li class="kw-l prev"><span class="kw-d"><small>prevista</small><b>${esc((x.data || "").slice(0, 5) || "—")}</b><small>${esc(x.ano || "")}</small></span><span class="kw-t"><a href="${esc(x.pca)}" target="_blank" rel="noopener">${esc(x.orgao)}</a><small>${esc(x.nome.slice(0, 120))}</small></span><span class="kw-v">${esc(mi(x.valor) || "sem valor")}</span></li>`).join("")}</ol>` : ""}</div>`;
       const mais = Math.max(c.prem.length, c.avir.length, c.prev.length) > n ? `<button type="button" class="mais" data-kw-mais="${esc(c.w)}">Mostrar mais neste quadro</button>` : "";
       return `<article class="kw-card" id="kw-card-${i}"><header><h3>${esc(c.w)}</h3><span class="kw-cont">🏆 ${fmt(c.prem.length)} premiadas · 🔜 ${fmt(c.avir.length)} vão abrir${c.prev.length ? ` · 📋 ${fmt(c.prev.length)} previstas` : ""}</span>
-        <span class="kw-acoes"><button type="button" class="mais" data-kw-copiar="${i}">Copiar p/ WhatsApp</button><button type="button" class="mais" data-kw-tirar="${esc(c.w)}" aria-label="Tirar o quadro ${esc(c.w)}">Tirar</button></span></header>
+        <span class="kw-acoes"><button type="button" class="mais" data-kw-copiar="${i}" title="Copia o quadro: capa e uma mensagem separada por licitação">Copiar mensagens p/ WhatsApp</button><button type="button" class="mais" data-kw-tirar="${esc(c.w)}" aria-label="Tirar o quadro ${esc(c.w)}">Tirar</button></span></header>
         <div class="kw-cols${so ? " uma" : ""}">${colP}${colA}</div>${mais}</article>`;
     }).join("");
   }
-  function whats(c) {
-    const n = Math.max(+$("kw-n").value, 10), l = (r, a) => `• *${r[1]}* (${r[2]}/${r[3]})\n  ${r[8].slice(0, 100)}\n  💰 ${val(r)} · 📅 ${a ? "abre" : "encerra"} ${ddmm(a ? r[12] : r[7])} ${(a ? r[12] : r[7]).slice(11, 16)}\n  🔗 ${link(r[0])}`;
-    return `*🔑 ${c.w.toUpperCase()}*\n\n*🏆 Premiadas (abertas agora): ${c.prem.length}*\n` + (c.prem.slice(0, n).map((r) => l(r, false)).join("\n") || "nenhuma") +
-      `\n\n*🔜 Vão abrir: ${c.avir.length}*\n` + (c.avir.slice(0, n).map((r) => l(r, true)).join("\n") || "nenhuma") +
-      (c.prev.length ? `\n\n*📋 Previstas (plano de compras): ${c.prev.length}*\n` + c.prev.slice(0, n).map((x) => `• *${x.orgao}* · ${x.nome.slice(0, 90)} · ${mi(x.valor) || "sem valor"} · previsto ${x.data}`).join("\n") : "") + "\n\nFonte: PNCP";
+  const SEMANA = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"], LINHA = "━━━━━━━━━━━━━━━━", SEP = "\n\n════════════════════\n\n";
+  const quando = (s) => { const d = new Date(s.slice(0, 16) + ":00"), dias = Math.round((Date.parse(s.slice(0, 10)) - Date.parse(agoraTxt().slice(0, 10))) / 864e5);
+    return { dias, txt: `${SEMANA[d.getDay()]}, ${s.slice(8, 10)}/${s.slice(5, 7)}/${s.slice(0, 4)} às ${s.slice(11, 16)} (${dias <= 0 ? "HOJE" : dias === 1 ? "amanhã" : `faltam ${dias} dias`})` }; };
+  function msgItem(r, tipo, k, tot, w) {
+    const B = window.BRASIL, tm = temaDe(B, r[0]), f = quando(r[7]);
+    const cab = tipo === "avir" ? "*🔜 VAI ABRIR · propostas ainda não começaram*" : `*🏆 PREMIADA · aberta agora*${tm ? ` · ⭐ nota ${tm[0]}/100` : ""}`;
+    const pz = tipo === "avir" ? `🔓 *Abre ${quando(r[12]).txt}*\n📅 Propostas até ${f.txt}` : `📅 *Propostas até ${f.txt}*${f.dias <= 2 ? " ⚠️" : ""}`;
+    return [`*📨 MENSAGEM ${k}/${tot} · 🔑 ${w.toUpperCase()}*`, cab, LINHA, `🏛️ *${r[1]}*`, `📍 ${r[2]}/${r[3]}`, "", `📝 *Objeto:* ${r[8]}${r[8].length >= 165 ? "… (resumo; texto completo no edital)" : ""}`, "", `💰 *Valor estimado:* ${val(r)}`]
+      .concat(tm && tm[1] ? [`📦 *Volume lido no edital:* ${tm[1]}`] : [], [`⚖️ ${r[4]}`, `🖥️ Portal: ${r[9] || "NÃO LOCALIZADO"}`, pz, "", `🔗 Edital no PNCP: ${link(r[0])}`], tm && tm[2] ? [`🌐 Disputa: ${tm[2]}`] : []).join("\n");
   }
+  function msgPrev(x, k, tot, w) {
+    return [`*📨 MENSAGEM ${k}/${tot} · 🔑 ${w.toUpperCase()}*`, "*📋 PREVISTA · no plano de compras, ainda sem edital*", LINHA, `🏛️ *${x.orgao}*`, x.unidade ? `🏢 ${x.unidade}` : "", "",
+      `📝 *Descrição:* ${x.nome}`, "", `💰 *Valor previsto:* ${mi(x.valor) || "não informado"}`, `🗓️ *Previsto para:* ${x.data || "não informado"} (PCA ${x.ano || ""})`, "", `🔗 Plano de compras: ${x.pca}`].join("\n");
+  }
+  function whats(c) {
+    const n = Math.max(+$("kw-n").value, 10), so = $("kw-so").value, P = so === "avir" ? [] : c.prem.slice(0, n), A = so === "prem" ? [] : c.avir.slice(0, n), V = so === "prem" ? [] : c.prev.slice(0, n), tot = P.length + A.length + V.length;
+    const capa = `*🔑 ${c.w.toUpperCase()} · ${ddmm(agoraTxt())}/${agoraTxt().slice(0, 4)}*\n${LINHA}\n🏆 *${c.prem.length} premiadas* (abertas agora)\n🔜 *${c.avir.length} vão abrir*\n📋 *${c.prev.length} previstas* no plano de compras\n\nFonte: PNCP · uma mensagem por licitação, separadas por ════. ⚠️ = encerra em até 2 dias.`;
+    const T = c.prem.length + c.avir.length + c.prev.length;
+    return [capa + (tot < T ? `\n\nAqui vão ${tot} de ${T} (as primeiras de cada grupo). Para mais, aumente "Por quadro".` : "")].concat(P.map((r, i) => msgItem(r, "prem", i + 1, T, c.w)), A.map((r, i) => msgItem(r, "avir", c.prem.length + i + 1, T, c.w)), V.map((x, i) => msgPrev(x, c.prem.length + c.avir.length + i + 1, T, c.w))).join(SEP);
+  }
+
   $("kw-chips").addEventListener("click", (e) => { const b = e.target.closest("[data-kw]"); if (!b) return; const w = b.dataset.kw;
     sel = sel.includes(w) ? sel.filter((x) => x !== w) : sel.concat(w); salvar(); desenharSel(); render(); });
   const add = () => { const w = $("kw-input").value.trim(); if (!w) return; if (!extras.includes(w)) extras.push(w); if (!sel.includes(w)) sel.push(w); $("kw-input").value = ""; salvar(); desenharSel(); render(); };
@@ -1714,6 +1731,10 @@ function renderPesquisa() {
   $("kw-grid").addEventListener("click", async (e) => {
     const m = e.target.closest("[data-kw-mais]"); if (m) { const w = m.dataset.kwMais; lim[w] = (lim[w] || +$("kw-n").value) + 20; render(); return; }
     const t = e.target.closest("[data-kw-tirar]"); if (t) { sel = sel.filter((x) => x !== t.dataset.kwTirar); salvar(); desenharSel(); render(); return; }
+    const cp = e.target.closest("[data-kw-cp]"); if (cp) { const card = CARDS[+cp.closest(".kw-card").id.replace("kw-card-", "")]; if (!card) return;
+      const lista = cp.dataset.tipo === "avir" ? card.avir : card.prem, pos = lista.findIndex((r) => r[0] === cp.dataset.kwCp); if (pos < 0) return;
+      const tot = card.prem.length + card.avir.length + card.prev.length, k = (cp.dataset.tipo === "avir" ? card.prem.length : 0) + pos + 1;
+      try { await navigator.clipboard.writeText(msgItem(lista[pos], cp.dataset.tipo, k, tot, card.w)); cp.textContent = "✓ copiada"; } catch (err) { cp.textContent = "não deu"; } return; }
     const c = e.target.closest("[data-kw-copiar]"); if (c) { const card = CARDS[+c.dataset.kwCopiar]; if (!card) return;
       try { await navigator.clipboard.writeText(whats(card)); c.textContent = "Copiado ✓"; } catch (err) { c.textContent = "Não deu para copiar aqui"; } }
   });
