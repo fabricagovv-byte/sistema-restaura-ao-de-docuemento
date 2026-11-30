@@ -1,0 +1,326 @@
+*💻 FÁBRICA DE SOFTWARE · LICITAÇÕES ABERTAS POR MÉTRICA · 30/11/2026*
+PNCP · 49 abertas · métrica lida nos itens e no objeto de cada edital. ⚠️ = encerra em até 2 dias.
+
+*📊 Resumo por métrica* (principal / usam · preço mediano por unidade)
+• *Sprint / ágil*: 4 / 4
+• *UST*: 19 / 24 · R$ 92,70/UST
+• *Ponto de função*: 5 / 8 · R$ 773,78/PF
+• *Hora técnica*: 6 / 13 · R$ 201,78/hora
+• *Posto / alocação*: 2 / 3
+• *Mensal fixo*: 10 / 11
+• *Preço global*: 3 / 3
+
+━━━━━━━━━━━━━━━━
+*🏃 SPRINT / ÁGIL* (4 abertas)
+
+*1. Agencia Nacional De Saude Suplementar* (Rio de Janeiro/RJ) · GRANDE
+Contratação de empresa especializada no serviço de desenvolvimento de software e atendimento de demandas pontuais relativas às plataformas digitais, a…
+💰 *R$ 19,73 mi* · 📦 *144 sprint/ponto*
+📐 Sprint / ágil, Mensal fixo
+📅 seg 14/12 10:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03589068000146/2026/92
+
+*2. Camara Legislativa Do Distrito Federal* (Brasília/DF) · GRANDE
+Serviços de subscrição da Plataforma de Experiência Digital Liferay DXP, na modalidade Cloud Native Kubernetes-ready, compreendendo serviços técnicos …
+💰 *R$ 11,57 mi* · 📦 *12.000 UST · 24 sprint/ponto*
+📐 Sprint / ágil, UST
+📅 sex 11/12 14:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/26963645000113/2026/166
+
+*3. Ministerio Da Educacao* (Brasília/DF) · GRANDE
+"Contratação de serviços de apoio técnico e especializado em atividades de Tecnologia da Informação e Comunicação, para atendimento às necessidades do…
+💰 *R$ 50,12 mi* · 📦 *12 sprint/ponto*
+📐 Sprint / ágil
+📅 qua 09/12 09:30 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/00394445000101/2026/293
+
+*4. Ministerio Da Defesa* (Brasília/DF) · GRANDE
+Contratação de serviços contínuos de tecnologia da informação para o desenvolvimento, manutenção, sustentação e avaliação da qualidade e testes de sof…
+💰 *R$ 15,81 mi* · 📦 *58 PF*
+📐 Sprint / ágil, Posto / alocação, Ponto de função
+📅 ter 01/12 10:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03277610000125/2026/570
+
+━━━━━━━━━━━━━━━━
+*📐 UST* (24 abertas)
+
+*1. Tribunal De Justica Do Estado De Minas Gerais* (Belo Horizonte/MG) · GRANDE
+Contratação de serviços especializados de desenvolvimento e sustentação de sistemas de Inteligência de Negócio (Business Intelligence - BI), Inteligên…
+💰 *R$ 93,14 mi* · 📦 *800.000 UST*
+📐 UST
+📅 qua 09/12 14:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/21154554000113/2026/559
+
+*2. Estado Da Bahia* (Salvador/BA) · GRANDE
+Contratação de Prestação de Serviços Técnicos de Atendimento e Suporte ao Usuário em 1º Nível e 2º Nível e operação da Central de Serviços de TIC, nes…
+💰 *R$ 1,65 mi* · 📦 *174.473 UST*
+📐 UST
+📅 seg 30/11 10:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/13937032000160/2026/3060
+
+*3. Municipio De Ariquemes* (Ariquemes/RO) · GRANDE
+Registro de preços para futura e eventual contratação de serviço técnico e especializado na área de Tecnologia da Informação e Comunicação (TIC), comp…
+💰 *R$ 3,95 mi* · 📦 *68.937 UST*
+📐 UST
+📅 qua 09/12 09:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/04104816000116/2026/321
+
+*4. Conselho Regional De Enfermagem De Sao Paulo* (São Paulo/SP) · GRANDE
+Contratação de empresa especializada para o fornecimento de plataforma integrada de gestão de recursos humanos, na modalidade software como serviço (S…
+💰 *R$ 3,41 mi* · 📦 *26.972 UST*
+📐 UST
+📅 sex 04/12 08:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/44413680000140/2026/77
+
+*5. Conselho Regional De Enfermagem De Sao Paulo* (São Paulo/SP) · GRANDE
+Contratação de empresa especializada na prestação de serviços de solução tecnológica, na modalidade licenciamento de software como serviço (Software a…
+💰 *sigiloso* · 📦 *26.972 UST*
+📐 UST
+📅 qui 03/12 09:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/44413680000140/2026/56
+
+*6. Defensoria Publica Do Estado Do Para* (Belém/PA) · GRANDE
+Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade SaaS (…
+💰 *R$ 12,40 mi* · 📦 *12.000 UST · 2.000 PF* · 💲 R$ 338,50/UST · R$ 1.210,00/PF
+📐 UST, Ponto de função
+📅 ter 15/12 10:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/34639526000138/2026/32
+
+*7. Camara Legislativa Do Distrito Federal* (Brasília/DF) · GRANDE
+Serviços de subscrição da Plataforma de Experiência Digital Liferay DXP, na modalidade Cloud Native Kubernetes-ready, compreendendo serviços técnicos …
+💰 *R$ 11,57 mi* · 📦 *12.000 UST · 24 sprint/ponto*
+📐 Sprint / ágil, UST
+📅 sex 11/12 14:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/26963645000113/2026/166
+
+*8. Municipio De Itajai* (Itajaí/SC) · MÉDIA
+Contratação de solução integrada destinada à gestão da vida funcional dos servidores públicos municipais, contemplando a consolidação do acervo funcio…
+💰 *R$ 6,56 mi* · 📦 *7.000 UST*
+📐 UST
+📅 seg 07/12 09:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/83102277000152/2026/635
+
+━━━━━━━━━━━━━━━━
+*📐 PONTO DE FUNÇÃO* (8 abertas)
+
+*1. Conselho Regional De Corretores De Imoveis Da 2 Regiao* (São Paulo/SP) · GRANDE
+Credenciamento de empresas para prestação de serviços na área de desenvolvimento de software contemplando todo o seu ciclo de vida e a sustentação de …
+💰 *R$ 3,83 mi* · 📦 *14.153 PF* · 💲 R$ 570,51/PF
+📐 Ponto de função
+📅 qua 30/06 09:00 · Credenciamento
+🔗 https://pncp.gov.br/app/editais/62655246000159/2024/145
+
+*2. Servico Federal De Processamento De Dados (Serpro)* (Brasília/DF) · GRANDE
+contratação de serviços de atividades relacionadas ao desenvolvimento de software por ponto de função (PF), sob demanda, de acordo com as especificaçõ…
+💰 *sigiloso* · 📦 *5.000 PF*
+📐 Ponto de função
+📅 qui 17/12 10:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/33683111000107/2026/91
+
+*3. Servico Federal De Processamento De Dados (Serpro)* (Brasília/DF) · GRANDE
+Contratação de serviços de atividades relacionadas ao desenvolvimento de software por ponto de função (PF) - PLATAFORMA ONAC 2026 - sob demanda, de ac…
+💰 *sigiloso* · 📦 *5.000 PF*
+📐 Ponto de função
+📅 qui 17/12 10:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/33683111000107/2026/82
+
+*4. Empresa De Assistência Técnica E Extensão Rural Do Distrito Federal* (Brasília/DF) · GRANDE
+Registro de Preço para contratação de empresa especializada na prestação de serviços Técnicos de Fábrica de Software para o desenvolvimento e manutenç…
+💰 *sigiloso* · 📦 *4.828 PF*
+📐 Ponto de função
+📅 seg 21/12 09:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/00509612000104/2026/12
+
+*5. Consorcio Intermunicipal De Saude Da Regiao De Almenara* (Almenara/MG) · GRANDE
+Registro de preços para futura e eventual contratação de empresa especializada para disponibilização, implantação, operação, sustentação e evolução do…
+💰 *R$ 13,77 mi* · 📦 *3.660 PF · 3.904 hora* · 💲 R$ 957,51/PF
+📐 Ponto de função, Hora técnica
+📅 seg 30/11 09:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/28168515000114/2026/12
+
+*6. Defensoria Publica Do Estado Do Para* (Belém/PA) · GRANDE
+Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade SaaS (…
+💰 *R$ 12,40 mi* · 📦 *12.000 UST · 2.000 PF* · 💲 R$ 338,50/UST · R$ 1.210,00/PF
+📐 UST, Ponto de função
+📅 ter 15/12 10:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/34639526000138/2026/32
+
+*7. Municipio De Corumba* (Corumbá/MS) · MÉDIA
+Contratação de empresa especializada em tecnologia da informação, para locação de licença de direito de uso não-permanente de sistema integrado de ges…
+💰 *R$ 3,70 mi* · 📦 *65 PF*
+📐 Mensal fixo, Ponto de função
+📅 seg 14/12 09:29 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03330461000110/2026/165
+
+*8. Ministerio Da Defesa* (Brasília/DF) · GRANDE
+Contratação de serviços contínuos de tecnologia da informação para o desenvolvimento, manutenção, sustentação e avaliação da qualidade e testes de sof…
+💰 *R$ 15,81 mi* · 📦 *58 PF*
+📐 Sprint / ágil, Posto / alocação, Ponto de função
+📅 ter 01/12 10:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03277610000125/2026/570
+
+━━━━━━━━━━━━━━━━
+*📐 HORA TÉCNICA* (13 abertas)
+
+*1. Tribunal De Justica Do Estado De Minas Gerais* (Belo Horizonte/MG) · GRANDE
+Contratação de solução de computação em nuvem pública, em modelo multinuvem, abrangendo, sob demanda e conforme necessidade do Tribunal.
+💰 *R$ 145,06 mi* · 📦 *21.600 hora*
+📐 Hora técnica
+📅 sex 11/12 14:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/21154554000113/2026/566
+
+*2. Municipio De Araucaria* (Araucária/PR) · GRANDE
+: Contratação de plataforma integrada de gestão pública digital, destinada à automação e controle dos processos administrativos, orçamentários, financ…
+💰 *R$ 53,63 mi* · 📦 *4.380 hora* · 💲 R$ 199,20/hora
+📐 Mensal fixo, Hora técnica
+📅 seg 30/11 08:59 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/76105535000199/2026/376
+
+*3. Consorcio Intermunicipal De Saude Da Regiao De Almenara* (Almenara/MG) · GRANDE
+Registro de preços para futura e eventual contratação de empresa especializada para disponibilização, implantação, operação, sustentação e evolução do…
+💰 *R$ 13,77 mi* · 📦 *3.660 PF · 3.904 hora* · 💲 R$ 957,51/PF
+📐 Ponto de função, Hora técnica
+📅 seg 30/11 09:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/28168515000114/2026/12
+
+*4. Secretaria De Estado Da Administracao* (Florianópolis/SC) · PEQUENA
+Contratação de serviços de Tecnologia da Informação e Comunicação para estruturação, instalação, desenvolvimento, manutenção, atualização tecnológica,…
+💰 *R$ 796 mil* · 📦 *24 UST · 1.021 hora* · 💲 R$ 250,00/hora
+📐 Hora técnica, UST
+📅 qui 10/12 13:15 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/82951351000142/2026/759
+
+*5. Tribunal De Justica Do Estado Do Amapa* (Macapá/AP) · GRANDE
+Registro de preços para aquisição de soluções de segurança da informação incluindo firewalls, soluções de gerenciamento, controle de acesso, acessório…
+💰 *R$ 14,56 mi* · 📦 *600 UST · 1.000 hora*
+📐 UST, Hora técnica
+📅 qua 09/12 08:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/34870576000121/2026/70
+
+*6. Tribunal De Justica Do Estado De Mato Grosso* (Cuiabá/MT) · MÉDIA
+Contratação de empresa especializada para o fornecimento de solução tecnológica para Gestão, Replicação e Governança de Dados, composta por subscriçõe…
+💰 *R$ 4,77 mi* · 📦 *1.000 UST · 1.000 hora* · 💲 R$ 300,00/hora
+📐 Hora técnica, UST
+📅 seg 14/12 10:30 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03535606000110/2026/161
+
+*7. Municipio De Bataypora* (Batayporã/MS) · MÉDIA
+Seleção de empresa do ramo para prestação de serviços de Implantação, Treinamento, Conversão e Locação Mensal de SISTEMAS DE GESTÃO PÚBLICA MUNICIPAL …
+💰 *R$ 1,16 mi* · 📦 *1.000 hora*
+📐 Mensal fixo, Hora técnica
+📅 seg 30/11 09:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03505013000100/2026/159
+
+*8. Estado Do Ceara* (Fortaleza/CE) · PEQUENA
+Prestação dos serviços de Solução de Banco de Dados, incluindo hardware e software, proteção dos dados, serviços de instalação e ativação, Universal C…
+💰 *sigiloso* · 📦 *700 hora*
+📐 Hora técnica
+📅 seg 07/12 09:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/07954480000179/2026/27341
+
+━━━━━━━━━━━━━━━━
+*📐 POSTO / ALOCAÇÃO* (3 abertas)
+
+*1. Ministerio Publico Da Uniao* (Brasília/DF) · MÉDIA
+Registro de preços para contratação de serviços contínuos de conscientização em segurança, com o fornecimento de conteúdo para treinamento, simulação …
+💰 *R$ 2,72 mi*
+📐 Posto / alocação
+📅 qua 02/12 10:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/26989715000102/2026/1713
+
+*2. Ministerio Da Defesa* (Brasília/DF) · GRANDE
+Contratação de serviços contínuos de tecnologia da informação para o desenvolvimento, manutenção, sustentação e avaliação da qualidade e testes de sof…
+💰 *R$ 15,81 mi* · 📦 *58 PF*
+📐 Sprint / ágil, Posto / alocação, Ponto de função
+📅 ter 01/12 10:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03277610000125/2026/570
+
+*3. Secretaria De Estado De Fazenda De Minas Gerais* (Belo Horizonte/MG) · PEQUENA
+Aquisição de licenças perpétuas de Banco de Dados Oracle, assim como a contratação de serviços de suporte técnico e garantia, sem dedicação exclusiva …
+💰 *sigiloso*
+📐 Posto / alocação
+📅 qui 10/12 09:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/16907746000113/2026/104
+
+━━━━━━━━━━━━━━━━
+*📐 MENSAL FIXO* (11 abertas)
+
+*1. Municipio De Araucaria* (Araucária/PR) · GRANDE
+: Contratação de plataforma integrada de gestão pública digital, destinada à automação e controle dos processos administrativos, orçamentários, financ…
+💰 *R$ 53,63 mi* · 📦 *4.380 hora* · 💲 R$ 199,20/hora
+📐 Mensal fixo, Hora técnica
+📅 seg 30/11 08:59 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/76105535000199/2026/376
+
+*2. Associacao Publica Dos Municipios Da Microrregiao Do Medio Rio Grande - Consorcio Ameg* (Passos/MG) · GRANDE
+Registro de Preços, sob demanda, para a prestação de serviços técnicos de levantamento cartorial, inventário e investigação patrimonial imobiliário, a…
+💰 *R$ 11,34 mi* · 📦 *432 hora* · 💲 R$ 301,78/hora
+📐 Mensal fixo, Hora técnica
+📅 qui 10/12 08:30 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/35617360000111/2026/85
+
+*3. Municipio De Tibau* (Tibau/RN) · PEQUENA
+Contratação de empresa especializada na prestação de serviços de tecnologia da informação, visando à disponibilização de solução integrada de sistemas…
+💰 *R$ 352 mil* · 📦 *260 UST* · 💲 R$ 92,70/UST
+📐 Mensal fixo, UST
+📅 sex 11/12 08:15 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/01622882000190/2026/41
+
+*4. Municipio De Tibau* (Tibau/RN) · PEQUENA
+[Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços de tecnologia da informação, visando à disponibilização d…
+💰 *R$ 352 mil* · 📦 *260 UST* · 💲 R$ 92,70/UST
+📐 Mensal fixo, UST
+📅 sex 11/12 08:15 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/01622882000190/2026/105
+
+*5. Municipio De Corumba* (Corumbá/MS) · MÉDIA
+Contratação de empresa especializada em tecnologia da informação, para locação de licença de direito de uso não-permanente de sistema integrado de ges…
+💰 *R$ 3,70 mi* · 📦 *65 PF*
+📐 Mensal fixo, Ponto de função
+📅 seg 14/12 09:29 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03330461000110/2026/165
+
+*6. Municipio De Bataypora* (Batayporã/MS) · MÉDIA
+Seleção de empresa do ramo para prestação de serviços de Implantação, Treinamento, Conversão e Locação Mensal de SISTEMAS DE GESTÃO PÚBLICA MUNICIPAL …
+💰 *R$ 1,16 mi* · 📦 *1.000 hora*
+📐 Mensal fixo, Hora técnica
+📅 seg 30/11 09:00 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03505013000100/2026/159
+
+*7. Municipio De Braganca Paulista* (Bragança Paulista/SP) · PEQUENA
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO PARA FORNECIMENTO DE SISTEMA QUE PROMOVA A GESTÃO DA RECUPER…
+💰 *sigiloso* · 📦 *500 hora*
+📐 Mensal fixo, Hora técnica
+📅 seg 30/11 09:30 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/46352746000165/2026/551
+
+*8. Agencia Nacional De Saude Suplementar* (Rio de Janeiro/RJ) · GRANDE
+Contratação de empresa especializada no serviço de desenvolvimento de software e atendimento de demandas pontuais relativas às plataformas digitais, a…
+💰 *R$ 19,73 mi* · 📦 *144 sprint/ponto*
+📐 Sprint / ágil, Mensal fixo
+📅 seg 14/12 10:00 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/03589068000146/2026/92
+
+━━━━━━━━━━━━━━━━
+*📐 PREÇO GLOBAL* (3 abertas)
+
+*1. Instituto Federal De Educacao, Ciencia E Tecnologia De Sao Paulo* (São Paulo/SP) · MÉDIA
+Contratação, por meio de credenciamento, de empresas especializadas na prestação de serviços de intermediação de soluções de computação em nuvem (clou…
+💰 *R$ 1,08 mi*
+📐 Preço global
+📅 qua 21/04 18:00 · Credenciamento
+🔗 https://pncp.gov.br/app/editais/10882594000165/2026/122
+
+*2. Banco Do Nordeste Do Brasil* (Fortaleza/CE) · PEQUENA
+Contratação de subscrição Redis Enterprise como solução corporativa de banco de dados em memória, com suporte técnico, assistência especializada e cap…
+💰 *sigiloso*
+📐 Preço global
+📅 seg 30/11 09:59 ⚠️ · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/07237373000120/2026/92
+
+*3. Tecpar* (Curitiba/PR) · PEQUENA
+Contratação de empresa especializada para o desenvolvimento de Plataforma Digital de Apoio à Decisão Clínica para Acompanhamento de Pacientes em Uso d…
+💰 *sigiloso*
+📐 Preço global
+📅 qua 16/12 09:30 · Pregão - Eletrônico
+🔗 https://pncp.gov.br/app/editais/77964393000188/2027/2
