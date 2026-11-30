@@ -85,7 +85,8 @@ def un(u):
 
 
 def qr(url):
-    return segno.make(url, error="m").svg_inline(scale=3, border=0, dark="#26314F")
+    # PNG nítido, preto no branco e com a margem branca obrigatória (4 módulos) — sem ela a câmera não lê
+    return f'<img src="{segno.make(url, error="q").png_data_uri(scale=10, border=4, dark="#000000", light="#FFFFFF")}" alt="QR code do edital">'
 
 
 def card(x, n):
@@ -172,7 +173,7 @@ h2 { font: 400 46pt/0.95 'Anton', Impact, sans-serif; text-transform: uppercase;
 .sec h2 { margin: 0; font-size: 30pt; color: #1BA4E0; } .sec span { font-weight: 700; font-size: 11pt; }
 .pag:not(.capa) .corpo { height: 252mm; overflow: hidden; }
 #pool { width: 178mm; }
-.card { display: grid; grid-template-columns: 22mm minmax(0,1fr) 40mm; gap: 3.5mm; background: #fff; border-radius: 4mm; padding: 4mm 4mm 4mm 3.5mm; margin-bottom: 4mm;
+.card { display: grid; grid-template-columns: 25mm minmax(0,1fr) 40mm; gap: 3.5mm; background: #fff; border-radius: 4mm; padding: 4mm 4mm 4mm 3.5mm; margin-bottom: 4mm;
   border-left: 1.6mm solid #1BA4E0; box-shadow: 0 1.5mm 4mm rgba(38,49,79,.10); break-inside: avoid; page-break-inside: avoid; }
 .c-esq { display: flex; flex-direction: column; align-items: center; gap: 2mm; }
 .brasao { width: 16mm; height: 16mm; object-fit: contain; } .sem-brasao { width: 16mm; height: 16mm; border-radius: 3mm; background: #E9EDF6; display: grid; place-items: center; font: 400 18pt 'Anton', Impact, sans-serif; }
@@ -197,8 +198,8 @@ h2 { font: 400 46pt/0.95 'Anton', Impact, sans-serif; text-transform: uppercase;
 .abre { font: 400 13pt/1 'Anton', Impact, sans-serif; margin: 0; color: #1BA4E0; white-space: nowrap; } .abre small, .fecha small { font-size: 9pt; }
 .fecha { font: 400 22pt/1 'Anton', Impact, sans-serif; margin: 0; } .fecha.urg { color: #E53935; } .ate { margin: .5mm 0 0; font-size: 7.5pt; color: #5A6380; }
 .km { font: 400 14pt/1 'Anton', Impact, sans-serif; margin: 0 0 2mm; color: #7CB342; }
-.qr { margin-top: auto; border: 1.2px solid #26314F; border-radius: 2.5mm; padding: 1.5mm; background: #fff; text-align: center; }
-.qr-img svg { width: 18mm; height: 18mm; display: block; } .qr p { margin: 1mm 0 0; font-size: 5.6pt; line-height: 1.2; font-weight: 600; }
+.qr { margin-top: auto; border: 1.2px solid #26314F; border-radius: 2.5mm; padding: 1mm; background: #fff; text-align: center; }
+.qr-img img { width: 22mm; height: 22mm; display: block; image-rendering: pixelated; } .qr p { margin: 1mm 0 0; font-size: 5.6pt; line-height: 1.2; font-weight: 600; }
 """
 
 
