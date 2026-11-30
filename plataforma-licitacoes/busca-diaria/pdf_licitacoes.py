@@ -185,35 +185,75 @@ def brasao(x):
     return f'<img class="brasao" src="{_cache_br[b]}" alt="">'
 
 
+def linha_item(i):
+    d = " ".join((i.get("descricao") or "").split()); q = i.get("quantidade") or 0; u = i.get("unidadeMedida") or ""
+    sig = i.get("orcamentoSigiloso"); vu = i.get("valorUnitarioEstimado"); vt = i.get("valorTotal")
+    pu = "sigiloso" if sig else (brl(vu) if vu else "—"); pt = "sigiloso" if sig else (brl(vt) if vt else "—")
+    return f'<tr><td class="n">{e(i.get("numeroItem"))}</td><td class="d"><span>{e(d[:240])}</span></td><td class="q">{num(q)}</td><td class="u">{e(un(u))}</td><td class="r">{pu}</td><td class="r t">{pt}</td></tr>'
+
+
+CAB_TAB = '<thead><tr><th>Nº</th><th>Descrição do item</th><th>Qtd</th><th>Un.</th><th>Preço unit.</th><th>Total</th></tr></thead>'
+PRIMEIROS, POR_CONT = 12, 26
+
+
 def card(x):
-    its = x["itens"] or []; linhas = []
-    for i in its[:5]:
-        d = " ".join((i.get("descricao") or "").split()); q = i.get("quantidade") or 0; u = i.get("unidadeMedida") or ""
-        vu = i.get("valorUnitarioEstimado"); preco = " · sigiloso" if i.get("orcamentoSigiloso") else (f" × {brl(vu)}" if vu else "")
-        linhas.append(f'<li><b>{e(i.get("numeroItem"))}</b><span class="d">{e(d[:140])}</span><span class="q">{num(q)} {e(un(u))}<i>{preco}</i></span></li>')
-    resto = f'<li class="mais">+ {len(its) - 5} itens no edital (abra pelo QR code)</li>' if len(its) > 5 else ""
+    """Ficha completa: cabeçalho + TODOS os itens. Itens que não cabem continuam em blocos 'continuação' (o paginador mede cada bloco)."""
+    its = x["itens"] or []
     falta = "hoje" if x["dias"] <= 0 else "amanhã" if x["dias"] == 1 else f"faltam {x['dias']} dias"
     abre = f'{x["i"]:%d/%m} <small>{SEM[x["i"].weekday()]} · {x["i"]:%H:%M}</small>' if x["i"] else "não informado"
     dist = f'{x["km"]:,} km'.replace(",", ".") if x["km"] is not None else "—"
-    k = x["cat"]
-    return f'''<article class="card" style="--c:{COR[k]};--cf:{FUNDO[k]}">
-  <div class="c-esq">{brasao(x)}<span class="uf">{e(x["uf"])}</span><div class="qr"><div class="qr-img">{qr(x["lp"])}</div><p>aponte a câmera<br>e abra o edital</p></div></div>
-  <div class="c-meio">
-    <div class="tags"><span class="tag t-cat">{e(NOME[k])}</span>{"".join(f'<span class="tag t-met">{"🏃 " if m == "Sprint" else ""}{m}</span>' for m in x["met"])}<span class="tag">{e(x["mod"])}{" · registro de preço" if x["srp"] else ""}</span></div>
-    <h3>{e(x["mun"])} <span>· {e(x["uf"])}</span></h3>
-    <p class="org">{e(x["org"].title())}{(" · " + e(x["esf"])) if x["esf"] else ""}</p>
-    <p class="obj">{e(x["obj"][:300])}</p>
-    {f'<p class="vol">📦 Volume lido no edital: <b>{e(x["vol"])}</b></p>' if x["vol"] else ""}
-    <div class="itens"><p class="rot">ITENS DO EDITAL ({len(its)})</p><ul>{"".join(linhas) or '<li class="mais">Itens não publicados no PNCP — ver edital</li>'}{resto}</ul></div>
-    <p class="link">{e(x["lp"].replace("https://", ""))}</p>
+    k = x["cat"]; estilo = f'style="--c:{COR[k]};--cf:{FUNDO[k]}"'
+    mets = "".join(f'<span class="tag t-met">{"🏃 " if m == "Sprint" else ""}{m}</span>' for m in x["met"])
+    ouro = '<span class="tag t-ouro">★ Dourado</span>' if x.get("ouro") else ""
+    soma_it = sum((i.get("valorTotal") or 0) for i in its if not i.get("orcamentoSigiloso"))
+    tab = f'<table class="tab-itens">{CAB_TAB}<tbody>{"".join(linha_item(i) for i in its[:PRIMEIROS])}</tbody></table>' if its else '<p class="sem-itens">Itens não publicados no PNCP — ver edital pelo QR code.</p>'
+    segue = f'<p class="segue">continua: itens {PRIMEIROS + 1} a {len(its)} na sequência ↓</p>' if len(its) > PRIMEIROS else ""
+    blocos = [f'''<article class="card ficha" {estilo}>
+  <div class="f-topo">
+    <div class="c-esq">{brasao(x)}<span class="uf">{e(x["uf"])}</span><div class="qr"><div class="qr-img">{qr(x["lp"])}</div><p>aponte a câmera<br>e abra o edital</p></div></div>
+    <div class="c-meio">
+      <div class="tags"><span class="tag t-cat">{e(NOME[k])}</span>{mets}{ouro}<span class="tag">{e(x["mod"])}{" · registro de preço" if x["srp"] else ""}</span></div>
+      <h3>{e(x["mun"])} <span>· {e(x["uf"])}</span></h3>
+      <p class="org">{e(x["org"].title())}{(" · " + e(x["esf"])) if x["esf"] else ""}</p>
+      <p class="obj">{e(x["obj"][:520])}</p>
+      {f'<p class="vol">📦 Volume lido no edital: <b>{e(x["vol"])}</b></p>' if x["vol"] else ""}
+      <p class="link">{e(x["lp"].replace("https://", ""))}</p>
+    </div>
+    <div class="c-dir">
+      <p class="rot">VALOR ESTIMADO</p><p class="valor {"sig" if not x["v"] else "longo" if len(brl(x["v"])) > 13 else ""}">{brl(x["v"])}</p>
+      <div class="datas"><div class="d-ab"><p class="rot">ABRE</p><p class="abre">{abre}</p></div>
+        <div class="d-fe"><p class="rot">FECHA (PROPOSTA)</p><p class="fecha {"urg" if x["dias"] <= 7 else ""}">{x["f"]:%d/%m} <small>{SEM[x["f"].weekday()]}</small></p><p class="ate">até {x["f"]:%H:%M} · {falta}</p></div></div>
+      <p class="rot">DISTÂNCIA</p><p class="km">📍 {dist}</p><p class="ate">de {e(BASE_NOME)}/{e(BASE_UF)} (linha reta)</p>
+      <p class="rot" style="margin-top:2mm">ITENS</p><p class="nits"><b>{len(its)}</b>{f" · soma {brl(soma_it, True)}" if soma_it else ""}</p>
+    </div>
   </div>
-  <div class="c-dir">
-    <p class="rot">VALOR ESTIMADO</p><p class="valor {"sig" if not x["v"] else "longo" if len(brl(x["v"])) > 13 else ""}">{brl(x["v"])}</p>
-    <div class="datas"><div class="d-ab"><p class="rot">ABRE</p><p class="abre">{abre}</p></div>
-      <div class="d-fe"><p class="rot">FECHA (PROPOSTA)</p><p class="fecha {"urg" if x["dias"] <= 7 else ""}">{x["f"]:%d/%m} <small>{SEM[x["f"].weekday()]}</small></p><p class="ate">até {x["f"]:%H:%M} · {falta}</p></div></div>
-    <p class="rot">DISTÂNCIA</p><p class="km">📍 {dist}</p><p class="ate">de {e(BASE_NOME)}/{e(BASE_UF)} (linha reta)</p>
-  </div>
-</article>'''
+  <p class="rot tit-itens">TODOS OS ITENS DO EDITAL ({len(its)})</p>{tab}{segue}
+</article>''']
+    for a in range(PRIMEIROS, len(its), POR_CONT):
+        b = its[a:a + POR_CONT]
+        blocos.append(f'''<article class="card cont" {estilo}><p class="cont-tit"><b>{e(x["mun"])}/{e(x["uf"])}</b> · {e(x["org"].title()[:70])} · itens {a + 1} a {a + len(b)} de {len(its)} (continuação)</p>
+<table class="tab-itens">{CAB_TAB}<tbody>{"".join(linha_item(i) for i in b)}</tbody></table></article>''')
+    return "".join(blocos)
+
+
+def pontos(x):
+    """Nota 'Dourado' (0–100): valor, tempo para preparar, distância de Alvorada, métrica UST/PF/Sprint, foco DigitalGov."""
+    v = x["v"] or 0; n = 0
+    n += min(35, max(0, 9 * math.log10(v / 1e4))) if v > 1e4 else 0
+    n += 15 if x["dias"] >= 7 else 9 if x["dias"] >= 4 else 3 if x["dias"] >= 2 else -30
+    km_ = x["km"] if x["km"] is not None else 9999
+    n += 20 if km_ <= 150 else 13 if km_ <= 400 else 7 if km_ <= 900 else 2
+    n += 12 if set(x["met"]) & {"UST", "PF", "Sprint"} else 0
+    n += 10 if x["cat"] == "doc" else 6 if x["cat"] in ("ust", "dev") else 0
+    n += 5 if x["vol"] else 0
+    return round(min(100, n))
+
+
+for x in L:
+    x["nota"] = pontos(x)
+OURO = sorted([x for x in L if x["dias"] >= 2], key=lambda x: -x["nota"])[:10]
+for x in OURO:
+    x["ouro"] = True
 
 
 src = open(os.path.join(AQUI, "pdf_digitalizacao.py")).read()
@@ -238,6 +278,28 @@ CSS += """
 .qr { border-width: 0.3mm; } .qr-img img { width: 20mm; height: 20mm; } .brasao { width: 13mm; height: 13mm; } .sem-brasao { width: 13mm; height: 13mm; font-size: 13pt; }
 .capa .logo { height: 24mm; } .capa h1 { font-size: 60pt; } .grande { font-size: 38pt; }
 .pag:not(.capa) .corpo { height: 256mm; }
+.ficha { display: block; padding: 3.5mm; } .f-topo { display: grid; grid-template-columns: 24mm minmax(0,1fr) 40mm; gap: 3.5mm; }
+.ficha .obj { -webkit-line-clamp: 4; } .nits { margin: 0; font-size: 8pt; } .nits b { font: 400 13pt 'Anton', Impact, sans-serif; }
+.tit-itens { margin: 3mm 0 1mm; }
+.tab-itens { width: 100%; border-collapse: collapse; font-size: 7.2pt; line-height: 1.25; table-layout: fixed; }
+.tab-itens th { text-align: left; font: 600 6.5pt 'JetBrains Mono', monospace; letter-spacing: .06em; color: #5A6380; border-bottom: 0.35mm solid var(--c); padding: .8mm 1mm; }
+.tab-itens td { border-bottom: 0.2mm solid #E1E5EE; padding: .8mm 1mm; vertical-align: top; }
+.tab-itens th:nth-child(1), .tab-itens td.n { width: 7mm; } .tab-itens th:nth-child(3), .tab-itens td.q { width: 17mm; text-align: right; } .tab-itens th:nth-child(4), .tab-itens td.u { width: 13mm; }
+.tab-itens th:nth-child(5), .tab-itens th:nth-child(6), .tab-itens td.r { width: 24mm; text-align: right; white-space: nowrap; } .tab-itens td.t { font-weight: 700; }
+.tab-itens td.d span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tab-itens tr:nth-child(even) td { background: #FAFBFD; }
+.segue { margin: 1mm 0 0; font-size: 7pt; color: #5A6380; font-style: italic; text-align: right; }
+.card.cont { display: block; padding: 2.5mm 3.5mm; } .cont-tit { margin: 0 0 1.5mm; font-size: 8pt; color: #26314F; }
+.sem-itens { font-size: 8pt; color: #5A6380; font-style: italic; margin: 1mm 0 0; }
+.t-ouro { background: #FFF7DB !important; border-color: #C9A227 !important; color: #8A6A00; font-weight: 800; }
+.h-ouro { color: #C9A227; } .h-ouro span { color: #26314F; } .ouro-sub { font-size: 9.5pt; color: #5A6380; margin: -2mm 0 4mm; }
+.ouro-l { display: grid; grid-template-columns: 10mm minmax(0,1fr) 18mm 16mm; gap: 3mm; align-items: center; border: 0.3mm solid #E3D08A; border-left: 1.4mm solid #C9A227; border-radius: 2.5mm; padding: 1.2mm 3mm; margin-bottom: 1.6mm; }
+.pag.ouro h2 { margin: 4mm 0 3mm; font-size: 30pt; } .pag.ouro h2 span { display: inline; margin-left: 3mm; } .ouro-sub { margin: 0 0 3mm !important; font-size: 8.8pt !important; }
+.ouro-l .pos { font: 400 20pt/1 'Anton', Impact, sans-serif; color: #C9A227; text-align: center; }
+.o-cid { margin: 0; font-weight: 800; font-size: 10.5pt; } .o-cid span { font-weight: 600; font-size: 8pt; color: var(--c); }
+.o-org { margin: .5mm 0 0; font-size: 7.5pt; color: #5A6380; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .o-mot { margin: .8mm 0 0; font-size: 7.8pt; font-weight: 600; }
+.ouro-d .rot { margin: 0; } .o-fe { margin: 0 0 1mm; font: 400 14pt/1 'Anton', Impact, sans-serif; } .o-nota { margin: 0; font: 400 14pt/1 'Anton', Impact, sans-serif; color: #C9A227; }
+.ouro-q img { width: 14mm; height: 14mm; display: block; }
 """
 tot = sum(x["v"] for x in L); nit = sum(len(x["itens"] or []) for x in L)
 seman = Counter(x["f"].date() - timedelta(days=x["f"].weekday()) for x in L); mx = max(seman.values()) if seman else 1
@@ -264,6 +326,22 @@ barras = "".join(f'<div class="bar"><span>Semana de {s:%d/%m}</span><i><b style=
 if depois:
     barras += f'<div class="bar"><span>Depois de {sem_ord[5][0]:%d/%m}</span><i><b style="width:{100*depois/mx:.0f}%"></b></i><em>{depois}</em></div>'
 pertos = "".join(f'<li><b>{e(x["mun"])}/{e(x["uf"])} · <span style="font:600 8pt Poppins;color:{COR[x["cat"]]}">{e(NOME[x["cat"]])}</span></b><span>{x["km"]} km</span><em>{brl(x["v"], True)} · fecha {x["f"]:%d/%m}</em></li>' for x in perto)
+def motivo(x):
+    m = []
+    if x["v"]: m.append(brl(x["v"], True))
+    if x["km"] is not None: m.append(f'{x["km"]} km de {BASE_NOME}')
+    m.append(f'{x["dias"]} dias para preparar')
+    if x["met"]: m.append(" · ".join(x["met"]))
+    if x["vol"]: m.append(x["vol"])
+    return " · ".join(m)
+
+
+ouro_lin = "".join(f'''<div class="ouro-l" style="--c:{COR[x["cat"]]}"><b class="pos">{n}</b><div class="ouro-t"><p class="o-cid">{e(x["mun"])}/{e(x["uf"])} <span>· {e(NOME[x["cat"]])}</span></p>
+<p class="o-org">{e(x["org"].title()[:80])} — {e(x["obj"][:120])}</p><p class="o-mot">{e(motivo(x))}</p></div>
+<div class="ouro-d"><p class="rot">FECHA</p><p class="o-fe">{x["f"]:%d/%m}</p><p class="rot">NOTA</p><p class="o-nota">{x["nota"]}</p></div><div class="ouro-q">{qr(x["lp"])}</div></div>''' for n, x in enumerate(OURO, 1))
+dourados = f'''<section class="pag ouro"><div class="faixa"></div><div class="topo"><img src="{LOGO}" alt="DigitalGov"><span>OS DOURADOS</span></div>
+<h2 class="h-ouro">★ Os<span>dourados</span></h2><p class="ouro-sub">As {len(OURO)} melhores oportunidades de hoje pela nota DigitalGov: valor, tempo para preparar a proposta, distância de {e(BASE_NOME)}/{e(BASE_UF)}, métrica UST/PF/Sprint e foco em digitalização e software. Cada uma tem a ficha completa mais adiante (selo ★ Dourado).</p>
+<div class="corpo-ouro">{ouro_lin}</div>{rod()}</section>'''
 resumo = f'''<section class="pag"><div class="faixa"></div><div class="topo"><img src="{LOGO}" alt="DigitalGov"><span>RESUMO</span></div>
 <h2>Resumo por<span>tipo de serviço</span></h2>{tipos}{rod()}</section>
 <section class="pag"><div class="faixa"></div><div class="topo"><img src="{LOGO}" alt="DigitalGov"><span>RESUMO</span></div>
@@ -292,7 +370,7 @@ JS = """<script>
 </script>"""
 doc = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Licitações Abertas</title>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>{CSS}</style></head><body>{capa}{resumo}{pools}<template id="modelo">{PAGINA}</template>{JS}</body></html>'''
+<style>{CSS}</style></head><body>{capa}{dourados}{resumo}{pools}<template id="modelo">{PAGINA}</template>{JS}</body></html>'''
 doc = doc.replace("#pool {", ".pool {")
 open(saida, "w").write(doc)
 print(f"{len(L)} licitações · {nit} itens · " + " · ".join(f"{NOME[k]}: {sum(1 for x in L if x['cat'] == k)}" for k in ORD))
