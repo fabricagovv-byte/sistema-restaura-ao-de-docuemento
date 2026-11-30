@@ -9,7 +9,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 import segno
-from categorias_ti import CATS, categoria, nm
+from categorias_ti import CATS, RX_DOC_FORA_FORTE, candidata, categoria, nm
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 todas, doc_dir, saida, rec = sys.argv[1:5]
@@ -27,9 +27,8 @@ except (OSError, ValueError, KeyError):
 for r in json.load(open(todas))["registros"]:
     if not r[7] or r[7] <= AG or r[7][:4] > str(agora.year + 2):
         continue
-    k = categoria(r[8])
-    if k:
-        cands.setdefault(r[0], {"cat": k})["lista"] = r
+    if candidata(r[8]):
+        cands.setdefault(r[0], {"cat": categoria(r[8]) or "?"})["lista"] = r
 print(len(cands), "candidatas", Counter(x["cat"] for x in cands.values()), file=sys.stderr)
 
 
@@ -87,7 +86,7 @@ for c, x in cands.items():
         continue
     obj = " ".join((d.get("objetoCompra") or t.get("objeto") or (r[8] if r else "")).split())
     txt_it = " ".join(f"{i.get('descricao') or ''} {i.get('unidadeMedida') or ''}" for i in itens)
-    cat = "doc" if x["cat"] == "doc" and t else categoria(obj, txt_it)
+    cat = "doc" if t and not RX_DOC_FORA_FORTE.search(nm(obj)) else categoria(obj, txt_it)
     if not cat:
         continue
     uo = d.get("unidadeOrgao") or {}
@@ -170,7 +169,7 @@ def un(u):
 
 
 def qr(url):  # PNG preto no branco com a margem branca obrigatória (4 módulos)
-    return f'<img src="{segno.make(url, error="q").png_data_uri(scale=6, border=4, dark="#000000", light="#FFFFFF")}" alt="QR code do edital">'
+    return f'<img src="{segno.make(url, error="q").png_data_uri(scale=5, border=4, dark="#000000", light="#FFFFFF")}" alt="QR code do edital">'
 
 
 def brasao(x):
@@ -178,7 +177,11 @@ def brasao(x):
     if not b:
         return f'<div class="sem-brasao">{e(x["uf"])}</div>'
     if b not in _cache_br:
-        _cache_br[b] = data_uri(b)
+        from io import BytesIO
+        from PIL import Image
+        im = Image.open(b).convert("RGBA"); im.thumbnail((110, 110)); fundo = Image.new("RGB", im.size, "white"); fundo.paste(im, mask=im.split()[3])
+        buf = BytesIO(); fundo.quantize(64).save(buf, "PNG", optimize=True)
+        _cache_br[b] = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
     return f'<img class="brasao" src="{_cache_br[b]}" alt="">'
 
 
@@ -222,6 +225,19 @@ CSS += """
 .tipo { display: grid; grid-template-columns: 1fr 26mm 42mm; gap: 3mm; align-items: center; background: #fff; border-radius: 4mm; padding: 4mm 5mm; margin-bottom: 3mm; border-left: 1.6mm solid var(--c); box-shadow: 0 1.5mm 4mm rgba(38,49,79,.10); }
 .tipo h4 { margin: 0; color: var(--c); font-size: 13pt; font-weight: 800; } .tipo p { margin: .5mm 0 0; font-size: 8.5pt; color: #5A6380; }
 .tipo b.n { font: 400 26pt/1 'Anton', Impact, sans-serif; } .tipo b.v { font: 400 18pt/1 'Anton', Impact, sans-serif; }
+/* ---- versão leve para impressão: fundo branco, sem quadriculado, sem sombras, bordas finas ---- */
+.pag, .pag.capa { background: #fff !important; background-image: none !important; }
+.faixa { height: 2.2mm; background: #26314F; }
+.card, .kpi, .caixa, .tipo { box-shadow: none !important; border: 0.3mm solid #C9CFDC; }
+.card { border-left: 1.4mm solid var(--c); border-radius: 2.5mm; padding: 3mm 3.5mm 3mm 3mm; margin-bottom: 3mm; grid-template-columns: 24mm minmax(0,1fr) 38mm; }
+.kpi { border-top: 1.2mm solid var(--c); } .tipo { border-left: 1.4mm solid var(--c); }
+.itens { background: #fff; border: 0.25mm solid #E1E5EE; padding: 1mm 2mm; } .itens li { font-size: 7.3pt; padding: .5mm 0; }
+.tag, .uf, .link, .sem-brasao { background: #fff; border: 0.25mm solid #C9CFDC; } .t-cat { background: #fff; border-color: var(--c); }
+.obj { -webkit-line-clamp: 2; font-size: 8.3pt; } .c-meio h3 { font-size: 13pt; margin-top: 1mm; } .org { font-size: 7.6pt; }
+.valor { font-size: 14pt; } .valor.longo { font-size: 12pt; } .fecha { font-size: 18pt; } .abre { font-size: 12pt; } .km { font-size: 12pt; margin-bottom: 1mm; }
+.qr { border-width: 0.3mm; } .qr-img img { width: 20mm; height: 20mm; } .brasao { width: 13mm; height: 13mm; } .sem-brasao { width: 13mm; height: 13mm; font-size: 13pt; }
+.capa .logo { height: 24mm; } .capa h1 { font-size: 60pt; } .grande { font-size: 38pt; }
+.pag:not(.capa) .corpo { height: 256mm; }
 """
 tot = sum(x["v"] for x in L); nit = sum(len(x["itens"] or []) for x in L)
 seman = Counter(x["f"].date() - timedelta(days=x["f"].weekday()) for x in L); mx = max(seman.values()) if seman else 1
@@ -231,7 +247,7 @@ rod = lambda: f'<div class="rodape"><span>Fonte: PNCP · consulta em {agora:%d/%
 kp = "".join(f'<div class="kpi" style="--c:{COR[k]}"><b>{sum(1 for x in L if x["cat"] == k)}</b><span>{e(NOME[k])}</span></div>' for k in ORD)
 capa = f'''<section class="pag capa"><div class="faixa"></div><img class="logo" src="{LOGO}" alt="DigitalGov">
 <p class="eyebrow">BRASIL · SÓ LICITAÇÕES QUE AINDA VÃO ACONTECER</p><h1>Licitações<span>abertas</span></h1>
-<p class="sub">Digitalização e GED, UST e ponto de função, desenvolvimento (sprint e fábrica), manutenção e sustentação de sistemas e serviços de TIC — com os itens de cada edital, QR code para abrir, dia que abre e fecha e a distância de {e(BASE_NOME)}/{e(BASE_UF)}.</p>
+<p class="sub">Digitalização e GED, UST e ponto de função, desenvolvimento (sprint e fábrica), manutenção e sustentação de sistemas e serviços técnicos de TI — com os itens de cada edital, QR code para abrir, dia que abre e fecha e a distância de {e(BASE_NOME)}/{e(BASE_UF)}.</p>
 <div class="kpis cinco">{kp}</div>
 <div class="caixa"><p class="rot">{len(L)} LICITAÇÕES · {nit} ITENS · VALOR ESTIMADO SOMADO</p><p class="grande">{brl(tot, True)}</p>
 <p style="margin:2mm 0 0;font-size:10pt;color:#5A6380">Estados com mais licitações: {", ".join(f"{u} ({q})" for u, q in ufs)}</p></div>{rod()}</section>'''
