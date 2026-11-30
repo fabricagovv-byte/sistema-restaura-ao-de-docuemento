@@ -9,7 +9,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 import segno
-from categorias_ti import CATS, RX_DOC_FORA_FORTE, candidata, categoria, nm
+from categorias_ti import CATS, RX_DOC_FORA_FORTE, candidata, categoria, metricas, nm
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 todas, doc_dir, saida, rec = sys.argv[1:5]
@@ -98,7 +98,7 @@ for c, x in cands.items():
               "mun": uo.get("municipioNome") or t.get("municipio_nome") or (r[2] if r else ""), "uf": uo.get("ufSigla") or t.get("uf") or (r[3] if r else ""),
               "mod": d.get("modalidadeNome") or t.get("modalidade") or (r[4] if r else ""), "srp": bool(d.get("srp")),
               "ini": (d.get("dataAberturaProposta") or t.get("abertura") or (r[12] if r else "") or "")[:16], "fim": fim, "obj": obj,
-              "v": v if v and v < 2e9 else 0, "lp": f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{seq}", "vol": vol, "itens": itens,
+              "met": metricas(obj, txt_it), "v": v if v and v < 2e9 else 0, "lp": f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{seq}", "vol": vol, "itens": itens,
               "esf": {"M": "Municipal", "E": "Estadual", "F": "Federal", "D": "Distrital"}.get((d.get("orgaoEntidade") or {}).get("esferaId") or "", "")})
 vistos, U = set(), []
 for x in sorted(L, key=lambda x: x["fim"]):
@@ -199,7 +199,7 @@ def card(x):
     return f'''<article class="card" style="--c:{COR[k]};--cf:{FUNDO[k]}">
   <div class="c-esq">{brasao(x)}<span class="uf">{e(x["uf"])}</span><div class="qr"><div class="qr-img">{qr(x["lp"])}</div><p>aponte a câmera<br>e abra o edital</p></div></div>
   <div class="c-meio">
-    <div class="tags"><span class="tag t-cat">{e(NOME[k])}</span><span class="tag">{e(x["mod"])}{" · registro de preço" if x["srp"] else ""}</span></div>
+    <div class="tags"><span class="tag t-cat">{e(NOME[k])}</span>{"".join(f'<span class="tag t-met">{"🏃 " if m == "Sprint" else ""}{m}</span>' for m in x["met"])}<span class="tag">{e(x["mod"])}{" · registro de preço" if x["srp"] else ""}</span></div>
     <h3>{e(x["mun"])} <span>· {e(x["uf"])}</span></h3>
     <p class="org">{e(x["org"].title())}{(" · " + e(x["esf"])) if x["esf"] else ""}</p>
     <p class="obj">{e(x["obj"][:300])}</p>
@@ -232,7 +232,7 @@ CSS += """
 .card { border-left: 1.4mm solid var(--c); border-radius: 2.5mm; padding: 3mm 3.5mm 3mm 3mm; margin-bottom: 3mm; grid-template-columns: 24mm minmax(0,1fr) 38mm; }
 .kpi { border-top: 1.2mm solid var(--c); } .tipo { border-left: 1.4mm solid var(--c); }
 .itens { background: #fff; border: 0.25mm solid #E1E5EE; padding: 1mm 2mm; } .itens li { font-size: 7.3pt; padding: .5mm 0; }
-.tag, .uf, .link, .sem-brasao { background: #fff; border: 0.25mm solid #C9CFDC; } .t-cat { background: #fff; border-color: var(--c); }
+.tag, .uf, .link, .sem-brasao { background: #fff; border: 0.25mm solid #C9CFDC; } .t-met { border-color: #26314F; font-weight: 800; } .t-cat { background: #fff; border-color: var(--c); }
 .obj { -webkit-line-clamp: 2; font-size: 8.3pt; } .c-meio h3 { font-size: 13pt; margin-top: 1mm; } .org { font-size: 7.6pt; }
 .valor { font-size: 14pt; } .valor.longo { font-size: 12pt; } .fecha { font-size: 18pt; } .abre { font-size: 12pt; } .km { font-size: 12pt; margin-bottom: 1mm; }
 .qr { border-width: 0.3mm; } .qr-img img { width: 20mm; height: 20mm; } .brasao { width: 13mm; height: 13mm; } .sem-brasao { width: 13mm; height: 13mm; font-size: 13pt; }

@@ -9,7 +9,7 @@ DOC = r"digitaliza|indexa|gestao documental|gestao arquivistica|\bged\b|\becm\b|
 DOC_FORA = r"radiolog|raio x|mamogra|imagens? (medica|radiolog)|tv digital|certificado digital|placa de video|impressao|reprografia|reproducao de documentos|copias?\b|scanners? de mesa|prateleiras|material(is)? de expediente|equipamentos (de informatica|hospitalares)|locacao de equipamentos|audiovisual|suprimentos|aquisicao|fornecimento de (desktop|scanners?|materiais|\d)|inventario fisico|avaliacao patrimonial|captacao de recursos|processos judiciais|\bcr\b.{0,20}(radiolog|imagem)|sistema de digitalizacao (de imagens|radiogr)|indexacao (de |da |do )?(revista|periodico|artigo)|locacao de .{0,40}(scanners?|equipamentos? de digitaliza)|revistas?\b|periodicos? cientific|base de dados bibliograf"
 UST = r"\bust\b|\busts\b|unidades? de servicos? tecnicos?|pontos? de funcao|\bapf\b"
 DEV = r"fabrica de software|desenvolvimento (e (manutencao|sustentacao) )?(de |do |dos )?(novos? )?(software|sistemas?|aplicativos?|aplicacoes|solucoes (tecnologica|digita)|portais?|plataforma)|\bsprints?\b|pontos? de historia|metodologia agil|desenvolvimento agil|\bsquads?\b|devops|testes? de software"
-SUS = (r"sustentacao (de |dos |do )?(sistemas|software|aplicac|solucoes|ambientes? tecnologic)|manutencao (evolutiva|corretiva|adaptativa|perfectiva|preventiva e corretiva|corretiva e evolutiva|corretiva preventiva e evolutiva)[^.;]{0,40}(sistemas?|software|aplicac|solucao)"
+SUS = (r"(manutencao|suporte tecnico|atualizacao|atualizacoes)[^.;]{0,60}(sistemas? (de |para )?(informac|informatiz|gestao|web|integrad|eletronic|corporativ)|softwares?|aplicativ|aplicacoes|solucao (tecnologica|de software))|sustentacao (de |dos |do )?(sistemas|software|aplicac|solucoes|ambientes? tecnologic)|manutencao (evolutiva|corretiva|adaptativa|perfectiva|preventiva e corretiva|corretiva e evolutiva|corretiva preventiva e evolutiva)[^.;]{0,40}(sistemas?|software|aplicac|solucao)"
        r"|(suporte tecnico|manutencao)[^.;]{0,30}(de |do |dos |ao |aos )(sistemas?|softwares?|aplicac)|evolucao (de |dos )?sistemas")
 # TIC só como serviço técnico (fora: link, internet, nuvem, datacenter, rede, telefonia, licenças, equipamentos)
 TIC = (r"service desk|help ?desk|central de servicos|suporte tecnico (de|em|a|aos) (ti|informatica|usuarios|tecnologia)|atendimento (ao usuario|de suporte)|outsourcing de ti"
@@ -33,6 +33,14 @@ RX_DOC_FORA, RX_FORA = re.compile(DOC_FORA), re.compile(FORA)
 # para as que a busca profunda já confirmou como gestão documental: só tira o que claramente não é serviço de digitalização
 RX_DOC_FORA_FORTE = re.compile(r"locacao de (equipamentos|.{0,40}scanners?)|scanners? de mesa|fornecimento de \d+ .{0,20}scanners?|inventario fisico|avaliacao patrimonial|audiovisual|indexacao (de |da |do )?(revista|periodico)|acompanhamento de processos judiciais")
 RX_TIC_FORA, RX_PRONTO, RX_PRONTO_OK = re.compile(TIC_FORA), re.compile(PRONTO), re.compile(PRONTO_OK)
+RX_SPRINT = re.compile(r"\bsprints?\b|pontos? de historia|story points?|\bscrum\b|\bsquads?\b|metodologia agil|desenvolvimento agil|metodos ageis")
+METRICAS = [("Sprint", RX_SPRINT), ("UST", re.compile(r"\bust\b|\busts\b|unidades? de servicos? tecnicos?")), ("PF", re.compile(r"pontos? de funcao|\bapf\b")),
+            ("Horas", re.compile(r"\bhst\b|horas? (de )?(servicos? )?tecnic|banco de horas|homem ?hora"))]
+
+
+def metricas(objeto, itens_txt=""):
+    t = nm(objeto) + " " + nm(itens_txt)
+    return [n for n, rx in METRICAS if rx.search(t)]
 
 
 def categoria(objeto, itens_txt=""):
@@ -44,9 +52,11 @@ def categoria(objeto, itens_txt=""):
     if RX_FORA.search(o):
         return None
     pronto = RX_PRONTO.search(o) and not RX_PRONTO_OK.search(o)
+    if RX_SPRINT.search(o) or RX_SPRINT.search(t):  # sprint / ágil no objeto ou nos itens
+        return "dev"
     if RX["dev"].search(o) and SOFT.search(o) and not pronto and not re.search(r"licencas? de uso d[ae] ferramenta|aquisicao de licencas|contratacao de \d+ .{0,20}licencas", o):
         return "dev"
-    if RX["sus"].search(o) and SOFT.search(o) and not pronto and not re.search(r"concessao|instituicoes financeiras|estacionamento|videomonitoramento|fotovolt|energia|agua|esgoto|drenagem|arquivo deslizante|abastecimento|freio|pneumatic|luminar|tubos|cloro", o):
+    if RX["sus"].search(o) and SOFT.search(o) and not re.search(r"atualizacao (da|de) licenca|registrador eletronico|relogio de ponto|ponto eletronico|whatsapp|renovacao (de|do|da) (suporte|subscric)|subscricao (de|do) suporte|direito de atualizacao|hardware|engenharia|perpetuas|concessao|instituicoes financeiras|estacionamento|videomonitoramento|fotovolt|energia|agua|esgoto|drenagem|arquivo deslizante|abastecimento|freio|pneumatic|luminar|tubos|cloro", o):
         return "sus"
     if RX["tic"].search(o) and not RX_TIC_FORA.search(o) and not pronto:
         return "tic"
