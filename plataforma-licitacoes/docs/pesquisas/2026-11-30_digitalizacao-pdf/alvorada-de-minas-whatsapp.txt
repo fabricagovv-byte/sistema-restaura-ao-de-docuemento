@@ -1,0 +1,31 @@
+*📍 ALVORADA DE MINAS/MG · PREGÃO ELETRÔNICO 040/2026*
+*Prefeitura Municipal de Alvorada de Minas* (CNPJ 18.303.164/0001-53) · Processo 0099/2026
+━━━━━━━━━━━━━━━━
+
+📝 *Objeto:* Contratação de empresa especializada para prestação de serviços de natureza contínua de consultoria e assessoria técnica continuada à Secretaria Municipal de Saúde, compreendendo a implantação e instalação do Prontuário Eletrônico do Cidadão (PEC), a hospedagem de servidor para o e-SUS em nuvem e a disponibilização de solução tecnológica integrada com Business Intelligence (Power BI).
+
+💰 *Valor estimado:* R$ 96.999,96 (12 meses)
+⚖️ Pregão Eletrônico · disputa aberta · menor preço por item · sem cota ME/EPP · não é registro de preços
+🖥️ Portal: Licitar Digital
+📅 *Abriu:* seg 16/11/2026 às 09:00
+📅 *Propostas até: qui 03/12/2026 às 09:00* ⚠️ faltam 3 dias
+📍 Na própria cidade (0 km)
+
+📦 *ITENS (4)*
+1️⃣ *Assessoria técnica continuada à Saúde* · 12 meses × R$ 5.733,33 = *R$ 68.799,96*
+Coleta, organização e análise de dados; auditoria e monitoramento; acompanhamento da produção das equipes e dos indicadores da Atenção Primária; relatórios técnicos e gerenciais; painéis (dashboards); suporte aos usuários. Inclui 3 visitas presenciais quadrimestrais (3 dias úteis cada) e visita mensal de 8 h. Sistema analítico com painéis do e-SUS APS e da POEPS.
+
+2️⃣ *Capacitação inicial das equipes da APS* · 1 × *R$ 4.000,00*
+Mínimo de 40 h: vínculo e cuidado, Estratégia Saúde da Família, Brasil Sorridente e qualificação do prontuário eletrônico.
+
+3️⃣ *Hospedagem do banco de dados do PEC em nuvem* · 12 meses × R$ 1.350,00 = *R$ 16.200,00*
+Infraestrutura, disponibilidade, segurança, integridade, backup periódico e recuperação.
+
+4️⃣ *Implantação do PEC + solução com Power BI* · 1 × *R$ 8.000,00*
+Configuração, parametrização, testes, homologação e integração com a RNDS. Inclui servidor do e-SUS em nuvem e sistema com Power BI e módulos: exames terceirizados, laboratório, TFD, viagens, almoxarifado, ouvidoria, faltômetro, endemias (app offline), casa de apoio, linha do tempo, atividade física e promoção da saúde; integração automática com BPA, e-SUS APS e RNDS; implantação presencial e treinamento.
+
+🔗 *Edital no PNCP:* https://pncp.gov.br/app/editais/18303164000153/2026/83
+📄 *Edital (PDF):* https://pncp.gov.br/pncp-api/v1/orgaos/18303164000153/compras/2026/83/arquivos/1
+🌐 *Disputa (Licitar Digital):* https://app2.licitardigital.com.br/pesquisa/119489
+
+✅ *Para participar até 03/12 às 9h:* cadastro no Licitar Digital, ler o edital (atestados e documentos), proposta por item no portal.

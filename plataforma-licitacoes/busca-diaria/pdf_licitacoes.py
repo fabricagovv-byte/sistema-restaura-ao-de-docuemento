@@ -27,7 +27,7 @@ except (OSError, ValueError, KeyError):
 for r in json.load(open(todas))["registros"]:
     if not r[7] or r[7] <= AG or r[7][:4] > str(agora.year + 2):
         continue
-    if candidata(r[8]):
+    if candidata(r[8]) or r[0] in os.environ.get("SO_CTL", "").split(","):
         cands.setdefault(r[0], {"cat": categoria(r[8]) or "?"})["lista"] = r
 print(len(cands), "candidatas", Counter(x["cat"] for x in cands.values()), file=sys.stderr)
 
@@ -87,6 +87,8 @@ for c, x in cands.items():
     obj = " ".join((d.get("objetoCompra") or t.get("objeto") or (r[8] if r else "")).split())
     txt_it = " ".join(f"{i.get('descricao') or ''} {i.get('unidadeMedida') or ''}" for i in itens)
     cat = "doc" if t and not RX_DOC_FORA_FORTE.search(nm(obj)) else categoria(obj, txt_it)
+    if not cat and c in os.environ.get("SO_CTL", "").split(","):  # licitação pedida pelo número de controle: entra mesmo fora das categorias
+        cat = "tic"
     if not cat:
         continue
     uo = d.get("unidadeOrgao") or {}
@@ -130,6 +132,11 @@ L.sort(key=lambda x: (ORD.index(x["cat"]), x["f"], -(x["v"] or 0)))
 print(len(L), "abertas", Counter(x["cat"] for x in L), file=sys.stderr)
 if os.environ.get("SO_CAT"):  # um PDF só de algumas categorias (ex.: SO_CAT=doc ou SO_CAT=ust,dev)
     L = [x for x in L if x["cat"] in os.environ["SO_CAT"].split(",")]
+if os.environ.get("SO_CTL"):  # só as licitações pedidas (número de controle PNCP, separados por vírgula)
+    L = [x for x in L if x["c"] in os.environ["SO_CTL"].split(",")]
+TOP = int(os.environ.get("TOP") or 0)  # TOP=20: só as N de maior valor, numa lista única ordenada por valor
+if TOP:
+    L = sorted(L, key=lambda x: -(x["v"] or 0))[:TOP]
 
 # ---------------- 4. HTML
 def data_uri(path, mime="image/png"):
@@ -308,7 +315,7 @@ ufs = Counter(x["uf"] for x in L).most_common(10)
 rod = lambda: f'<div class="rodape"><span>Fonte: PNCP · consulta em {agora:%d/%m/%Y %H:%M} · confira o edital antes de participar</span><span class="npag"></span></div>'  # noqa: E731
 kp = "".join(f'<div class="kpi" style="--c:{COR[k]}"><b>{sum(1 for x in L if x["cat"] == k)}</b><span>{e(NOME[k])}</span></div>' for k in ORD)
 capa = f'''<section class="pag capa"><div class="faixa"></div><img class="logo" src="{LOGO}" alt="DigitalGov">
-<p class="eyebrow">BRASIL · SÓ LICITAÇÕES QUE AINDA VÃO ACONTECER</p><h1>Licitações<span>abertas</span></h1>
+<p class="eyebrow">BRASIL · SÓ LICITAÇÕES QUE AINDA VÃO ACONTECER</p><h1>{e(os.environ.get("TITULO1", "Licitações"))}<span>{e(os.environ.get("TITULO2", "abertas"))}</span></h1>
 <p class="sub">Digitalização e GED, UST e ponto de função, desenvolvimento (sprint e fábrica), manutenção e sustentação de sistemas e serviços técnicos de TI — com os itens de cada edital, QR code para abrir, dia que abre e fecha e a distância de {e(BASE_NOME)}/{e(BASE_UF)}.</p>
 <div class="kpis cinco">{kp}</div>
 <div class="caixa"><p class="rot">{len(L)} LICITAÇÕES · {nit} ITENS · VALOR ESTIMADO SOMADO</p><p class="grande">{brl(tot, True)}</p>
@@ -349,8 +356,12 @@ resumo = f'''<section class="pag"><div class="faixa"></div><div class="topo"><im
 <div class="caixa"><p class="rot">MAIS PERTO DE {e(BASE_NOME.upper())}/{e(BASE_UF)} (LINHA RETA)</p><ul class="perto">{pertos}</ul></div>
 <p style="font-size:8.5pt;color:#5A6380;margin-top:5mm">Editais do PNCP recebendo propostas. Fora: prazo vencido, suspensas, revogadas, compra de equipamentos, revenda de licenças (Microsoft, antivírus etc.), impressão. Data em vermelho = fecha em até 7 dias. O QR code de cada cartão abre o edital no PNCP.</p>{rod()}</section>'''
 PAGINA = f'<section class="pag"><div class="faixa"></div><div class="topo"><img src="{LOGO}" alt="DigitalGov"><span class="secnum"></span></div><div class="corpo"></div>{rod()}</section>'
-pools = "".join(f'<div class="pool" data-nome="{e(NOME[k].upper())}" data-cab="{e(f"""<div class="sec" style="--c:{COR[k]}"><h2>{NOME[k]}</h2><span>{sum(1 for x in L if x["cat"] == k)} licitações · {brl(sum(x["v"] for x in L if x["cat"] == k), True)}</span></div>""")}">'
-                + "".join(card(x) for x in L if x["cat"] == k) + "</div>" for k in ORD if any(x["cat"] == k for x in L))
+if TOP:
+    pools = (f'<div class="pool" data-nome="AS MAIORES" data-cab="{e(f"""<div class="sec" style="--c:#C9A227"><h2>As {len(L)} maiores</h2><span>ordem de valor · {brl(sum(x["v"] for x in L), True)}</span></div>""")}">'
+             + "".join(card(x) for x in L) + "</div>")
+else:
+    pools = "".join(f'<div class="pool" data-nome="{e(NOME[k].upper())}" data-cab="{e(f"""<div class="sec" style="--c:{COR[k]}"><h2>{NOME[k]}</h2><span>{sum(1 for x in L if x["cat"] == k)} licitações · {brl(sum(x["v"] for x in L if x["cat"] == k), True)}</span></div>""")}">'
+                    + "".join(card(x) for x in L if x["cat"] == k) + "</div>" for k in ORD if any(x["cat"] == k for x in L))
 JS = """<script>
 // distribui os cartões em páginas A4 medindo a altura real (nenhum cartão cortado); cada categoria começa em página nova
 (async () => {
@@ -370,7 +381,7 @@ JS = """<script>
 </script>"""
 doc = f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Licitações Abertas</title>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>{CSS}</style></head><body>{capa}{dourados}{resumo}{pools}<template id="modelo">{PAGINA}</template>{JS}</body></html>'''
+<style>{CSS}</style></head><body>{"" if os.environ.get("SO_FICHA") else capa + dourados + resumo}{pools}<template id="modelo">{PAGINA}</template>{JS}</body></html>'''
 doc = doc.replace("#pool {", ".pool {")
 open(saida, "w").write(doc)
 print(f"{len(L)} licitações · {nit} itens · " + " · ".join(f"{NOME[k]}: {sum(1 for x in L if x['cat'] == k)}" for k in ORD))
