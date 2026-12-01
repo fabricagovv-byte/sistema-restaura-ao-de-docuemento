@@ -134,9 +134,29 @@ if os.environ.get("SO_CAT"):  # um PDF só de algumas categorias (ex.: SO_CAT=do
     L = [x for x in L if x["cat"] in os.environ["SO_CAT"].split(",")]
 if os.environ.get("SO_CTL"):  # só as licitações pedidas (número de controle PNCP, separados por vírgula)
     L = [x for x in L if x["c"] in os.environ["SO_CTL"].split(",")]
-TOP = int(os.environ.get("TOP") or 0)  # TOP=20: só as N de maior valor, numa lista única ordenada por valor
+NUVEM = re.compile(r"nuvem|cloud|\bsaas\b|software como servico|hospedagem|data ?center|datacenter|\biaas\b|\bpaas\b|colocation|computacao em nuvem|multinuvem|hiperconverg")
+def _e_nuvem(x):  # nuvem no objeto, ou itens de nuvem com mais da metade do valor dos itens
+    if NUVEM.search(nm(x["obj"])):
+        return True
+    tot = sum((i.get("valorTotal") or 0) for i in (x["itens"] or [])); nuv = sum((i.get("valorTotal") or 0) for i in (x["itens"] or []) if NUVEM.search(nm(i.get("descricao"))))
+    if tot > 0:
+        return nuv / tot > 0.5
+    its = x["itens"] or []  # valor sigiloso: decide pela quantidade de itens de nuvem/SaaS
+    return bool(its) and sum(1 for i in its if NUVEM.search(nm(i.get("descricao")))) / len(its) > 0.5
+
+
+if os.environ.get("SEM_NUVEM"):  # tira serviço em nuvem
+    L = [x for x in L if not _e_nuvem(x)]
+QRX = re.compile(r"\bust\b|unidades? de servicos? tecnicos?|pontos? de funcao|\bpf\b|\bhoras?\b|\bhst\b")
+for x in L:  # quantidade de esforço (UST, PF, horas) somada dos itens
+    x["qtd"] = sum((i.get("quantidade") or 0) for i in (x["itens"] or []) if QRX.search(nm(f"{i.get('unidadeMedida') or ''} {i.get('descricao') or ''}")))
+    mx = max(x["itens"] or [{}], key=lambda i: i.get("quantidade") or 0)
+    x["qmax"] = [mx.get("quantidade") or 0, mx.get("unidadeMedida") or "", " ".join((mx.get("descricao") or "").split())[:90], mx.get("valorUnitarioEstimado")]
+if os.environ.get("RESUMO_JSON"):
+    json.dump([{k: (v if k not in ("f", "i") else str(v)) for k, v in x.items() if k not in ("itens",)} | {"nit": len(x["itens"] or [])} for x in L], open(os.environ["RESUMO_JSON"], "w"), ensure_ascii=False, default=str)
+TOP = int(os.environ.get("TOP") or 0)  # TOP=20: só as N de maior valor (ou ORDEM=qtd: maior quantidade), numa lista única
 if TOP:
-    L = sorted(L, key=lambda x: -(x["v"] or 0))[:TOP]
+    L = sorted(L, key=(lambda x: -x["qmax"][0]) if os.environ.get("ORDEM") == "qtd" else (lambda x: -(x["v"] or 0)))[:TOP]
 
 # ---------------- 4. HTML
 def data_uri(path, mime="image/png"):
@@ -357,7 +377,7 @@ resumo = f'''<section class="pag"><div class="faixa"></div><div class="topo"><im
 <p style="font-size:8.5pt;color:#5A6380;margin-top:5mm">Editais do PNCP recebendo propostas. Fora: prazo vencido, suspensas, revogadas, compra de equipamentos, revenda de licenças (Microsoft, antivírus etc.), impressão. Data em vermelho = fecha em até 7 dias. O QR code de cada cartão abre o edital no PNCP.</p>{rod()}</section>'''
 PAGINA = f'<section class="pag"><div class="faixa"></div><div class="topo"><img src="{LOGO}" alt="DigitalGov"><span class="secnum"></span></div><div class="corpo"></div>{rod()}</section>'
 if TOP:
-    pools = (f'<div class="pool" data-nome="AS MAIORES" data-cab="{e(f"""<div class="sec" style="--c:#C9A227"><h2>As {len(L)} maiores</h2><span>ordem de valor · {brl(sum(x["v"] for x in L), True)}</span></div>""")}">'
+    pools = (f'<div class="pool" data-nome="AS MAIORES" data-cab="{e(f"""<div class="sec" style="--c:#C9A227"><h2>As {len(L)} maiores</h2><span>{"ordem de quantidade" if os.environ.get("ORDEM") == "qtd" else "ordem de valor"} · {brl(sum(x["v"] for x in L), True)}</span></div>""")}">'
              + "".join(card(x) for x in L) + "</div>")
 else:
     pools = "".join(f'<div class="pool" data-nome="{e(NOME[k].upper())}" data-cab="{e(f"""<div class="sec" style="--c:{COR[k]}"><h2>{NOME[k]}</h2><span>{sum(1 for x in L if x["cat"] == k)} licitações · {brl(sum(x["v"] for x in L if x["cat"] == k), True)}</span></div>""")}">'
