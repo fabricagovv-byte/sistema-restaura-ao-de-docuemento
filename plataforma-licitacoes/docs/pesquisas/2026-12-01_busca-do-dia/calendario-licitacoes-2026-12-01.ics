@@ -1,0 +1,653 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DigitalGov//Licitacoes//PT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Licitações · melhores
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:92410463000140-1-000092-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261203T082900
+DTEND;TZID=America/Sao_Paulo:20261203T085900
+SUMMARY:Prazo proposta · São José das Missões/RS · R$ 502.819\,46
+DESCRIPTION:UST e ponto de função · R$ 502.819\,46\nMunicipio De Sao Jose Das Missoes\nContratação de empresa especializada para a prestação de serviços de sistemas informatizados\, compreendendo a implantação\, parametrização inicial\, treinamento prático de servidores públicos\, conversão/migração integral do banco de dados histórico existente e a locação de licenças de uso de um sistem\nEdital: https://pncp.gov.br/app/editais/92410463000140/2026/92
+URL:https://pncp.gov.br/app/editais/92410463000140/2026/92
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:00394452000103-1-024731-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261203T093000
+DTEND;TZID=America/Sao_Paulo:20261203T100000
+SUMMARY:Prazo proposta · Porto Alegre/RS · R$ 600.961\,92
+DESCRIPTION:Digitalização e GED · R$ 600.961\,92\nComando Do Exercito\nSERVIÇOS DE ORGANIZAÇÃO\, DIGITALIZAÇÃO E INDEXAÇÃO DE ACERVO ARQUIVÍSTICO\nEdital: https://pncp.gov.br/app/editais/00394452000103/2026/24731\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16039205000982026
+URL:https://pncp.gov.br/app/editais/00394452000103/2026/24731
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:77001329000100-1-000098-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261204T073000
+DTEND;TZID=America/Sao_Paulo:20261204T080000
+SUMMARY:Prazo proposta · Piraí do Sul/PR · R$ 185.606\,17/mês
+DESCRIPTION:Fixo mensal de TI · R$ 185.606\,17/mês\nMunicipio De Pirai Do Sul\nContratação de empresa especializada para a implementação de um Sistema Integrado de Gestão Territorial e Ambiental no Município de Piraí do Sul/PR.\nEdital: https://pncp.gov.br/app/editais/77001329000100/2026/98\nDisputa: https://bllcompras.com/Process/ProcessView?param1=[gkz]RmYEO9J96rMEuyvDSFP7djBwZFDwdOHEstXJzojNhQeO0cFWzRVA8JaXOmJKC7dT4HgQqcXK4iTbWnj/YDAGhx08HYLWxNh0sExRm/nRFXQ=
+URL:https://pncp.gov.br/app/editais/77001329000100/2026/98
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45774064000188-1-000335-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261204T080000
+DTEND;TZID=America/Sao_Paulo:20261204T083000
+SUMMARY:Prazo proposta · Rio Claro/SP · R$ 3.644.200\,00
+DESCRIPTION:Serviços técnicos de TI · R$ 3.644.200\,00\nMunicipio De Rio Claro\nCONTRATAÇÃO DE PRESTAÇÃO CONTINUADA DE SERVIÇOS ESPECIALIZADOS DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO\, COMPREENDENDO\, CONFORME CONDIÇÕES\, QUANTITATIVOS\, REQUISITOS TÉCNICOS E NÍVEIS DE SERVIÇO ESTABELECIDOS NO TERMO DE REFERÊNCIA\nEdital: https://pncp.gov.br/app/editais/45774064000188/2026/335\nDisputa: https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=49854
+URL:https://pncp.gov.br/app/editais/45774064000188/2026/335
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33781055000135-1-002019-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261204T083000
+DTEND;TZID=America/Sao_Paulo:20261204T090000
+SUMMARY:Prazo proposta · Rio de Janeiro/RJ · R$ 5.124.285\,72
+DESCRIPTION:Serviços técnicos de TI · R$ 5.124.285\,72\nFundacao Oswaldo Cruz\nContratação de empresa especializada para o fornecimento de Serviço de Centro de Operações de Segurança (Security Operations Center - SOC) com funcionamento e suporte 24h por dia e 7 dias por semana\, para o atendimento das necessidades da Divisão de Tecnologia da Informação de Bio-Manguinhos\, unidad\nEdital: https://pncp.gov.br/app/editais/33781055000135/2026/2019\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25444505005052026
+URL:https://pncp.gov.br/app/editais/33781055000135/2026/2019
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46377222000129-1-000409-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261207T083000
+DTEND;TZID=America/Sao_Paulo:20261207T090000
+SUMMARY:Prazo proposta · São Paulo/SP · R$ 16.969.917\,40
+DESCRIPTION:Manutenção e sustentação · R$ 16.969.917\,40\nSecretaria Da Fazenda E Planejamento\nContratação de serviços de Suporte Técnico\, manutenção\, atualização tecnológica e Banco de Horas relativo ao software de Banco de Dados Sybase/Sap IQ (ambiente DW – DataWarehouse).\nEdital: https://pncp.gov.br/app/editais/46377222000129/2026/409\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93301105004352026
+URL:https://pncp.gov.br/app/editais/46377222000129/2026/409
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20301484000116-1-000051-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261207T091500
+DTEND;TZID=America/Sao_Paulo:20261207T094500
+SUMMARY:Prazo proposta · Barueri/SP · R$ 74.156.578\,39
+DESCRIPTION:Digitalização e GED · R$ 74.156.578\,39\nConsorcio Intermunicipal Da Regiao Oeste Metropolitana De Sao Paulo\nREGISTRO DE PREÇOS PARA CONTRATAÇÃO COMPARTILHADA DE SOLUÇÃO INTEGRADA DE GESTÃO DOCUMENTAL FÍSICA E DIGITAL\, EM LOTE ÚNICO\, PARA ATENDER AOS MUNICÍPIOS CONSORCIADOS AO CIOESTE E AOS MUNICÍPIOS PARTICIPANTES DA IRP\, CONFORME ESPECIFICAÇÕES DO TERMO DE REFERÊNCIA – ANEXO I.b.\nEdital: https://pncp.gov.br/app/editais/20301484000116/2026/51\nDisputa: https://bllcompras.com/Process/ProcessView?param1=[gkz]K8y3UChf6P0Nijqw0M6ewjEuBg7iMgeH19_IFfbJsPrBvx7c43l_8YsU/xYdsaY4FlKra9OzhEEkgjpNdx7Z5k40f7WGRWiqDil058e3QGo=
+URL:https://pncp.gov.br/app/editais/20301484000116/2026/51
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19724762000169-1-000029-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261207T093000
+DTEND;TZID=America/Sao_Paulo:20261207T100000
+SUMMARY:Prazo proposta · Águas Lindas de Goiás/GO · R$ 3.710.932\,92
+DESCRIPTION:Manutenção e sustentação · R$ 3.710.932\,92\nFundo Municipal De Educacao\nCONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS CONTÍNUOS DE LOCAÇÃO DE SOFTWARE INTEGRADO DE SISTEMAS PARA GESTÃO PÚBLICA\, COM MÓDULOS INTEGRADOS\, CONFORME DISCRIMINADO NO ETP E TERMO DE REFERÊNCIA\, INCLUSO A PRESTAÇÃO DOS SERVIÇOS DE INSTALAÇÃO\, IMPLANTAÇÃO\, MIGRAÇÃO DE DADOS\, CUSTOMIZAÇÃO\, TRE\nEdital: https://pncp.gov.br/app/editais/19724762000169/2026/29
+URL:https://pncp.gov.br/app/editais/19724762000169/2026/29
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01616520000196-1-000147-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261207T093000
+DTEND;TZID=America/Sao_Paulo:20261207T100000
+SUMMARY:Prazo proposta · Águas Lindas de Goiás/GO · R$ 3.710.932\,92
+DESCRIPTION:Manutenção e sustentação · R$ 3.710.932\,92\nMunicipio De Aguas Lindas De Goias\n[Portal de Compras Públicas] - Contratação de empresa especializada para serviços contínuos de locação de Software Integrado de Sistemas para Gestão Pública\, com módulos integrados\, conforme discriminado no ETP e Termo de Referência\, incluso a prestação dos serviços de instalação\, implantação\, migra\nEdital: https://pncp.gov.br/app/editais/01616520000196/2026/147\nDisputa: https://www.portaldecompraspublicas.com.br/processos/GO/Prefeitura-Municipal-de-Aguas-Lindas-de-Goias-2994/PE-35-2026-2026-516173
+URL:https://pncp.gov.br/app/editais/01616520000196/2026/147
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62428073000136-1-000029-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261208T093000
+DTEND;TZID=America/Sao_Paulo:20261208T100000
+SUMMARY:Prazo proposta · São Paulo/SP · R$ 16.224.217\,92
+DESCRIPTION:Serviços técnicos de TI · R$ 16.224.217\,92\nFundacao Jorge Duprat Figueiredo\, De Seguranca E Medicina Do Trabalho\nContratação de serviços de sustentação de infraestrutura e service desk para a Sede/CTN e EAs\nEdital: https://pncp.gov.br/app/editais/62428073000136/2026/29\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=26400105000062026
+URL:https://pncp.gov.br/app/editais/62428073000136/2026/29
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04104816000116-1-000321-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261209T083000
+DTEND;TZID=America/Sao_Paulo:20261209T090000
+SUMMARY:Prazo proposta · Ariquemes/RO · R$ 3.952.158\,21
+DESCRIPTION:Serviços técnicos de TI · R$ 3.952.158\,21\nMunicipio De Ariquemes\nRegistro de preços para futura e eventual contratação de serviço técnico e especializado na área de Tecnologia da Informação e Comunicação (TIC)\, compreendendo assessoramento de atividades de segurança da informação\, ações de governança de TIC que abrangem planejamento\, implantação\, monitoramento\, o\nEdital: https://pncp.gov.br/app/editais/04104816000116/2026/321\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45052205003802026
+URL:https://pncp.gov.br/app/editais/04104816000116/2026/321
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:00394445000101-1-000293-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261209T090000
+DTEND;TZID=America/Sao_Paulo:20261209T093000
+SUMMARY:Prazo proposta · Brasília/DF · R$ 50.118.622\,56
+DESCRIPTION:Desenvolvimento · sprint · R$ 50.118.622\,56\nMinisterio Da Educacao\n"Contratação de serviços de apoio técnico e especializado em atividades de Tecnologia da Informação e Comunicação\, para atendimento às necessidades do Ministério da Educação\, visando garantir adequado atendimento às necessidades de TIC do Ministério da Educação”.\nEdital: https://pncp.gov.br/app/editais/00394445000101/2026/293\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15000405000142026
+URL:https://pncp.gov.br/app/editais/00394445000101/2026/293
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21154554000113-1-000559-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261209T133000
+DTEND;TZID=America/Sao_Paulo:20261209T140000
+SUMMARY:Prazo proposta · Belo Horizonte/MG · R$ 93.136.000\,00
+DESCRIPTION:Desenvolvimento · sprint · R$ 93.136.000\,00\nTribunal De Justica Do Estado De Minas Gerais\nContratação de serviços especializados de desenvolvimento e sustentação de sistemas de Inteligência de Negócio (Business Intelligence - BI)\, Inteligência Artificial (IA) e DevOps.\nEdital: https://pncp.gov.br/app/editais/21154554000113/2026/559\nDisputa: https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/638/1031018
+URL:https://pncp.gov.br/app/editais/21154554000113/2026/559
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01272081000141-1-000062-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261210T090000
+DTEND;TZID=America/Sao_Paulo:20261210T093000
+SUMMARY:Prazo proposta · Matozinhos/MG · R$ 5.325.516\,30
+DESCRIPTION:Digitalização e GED · R$ 5.325.516\,30\nConsorcio Intermunicipal De Saude E De Politicas De Desenvolvimento Da Regiao Do Calcario - Cisrec\nREGISTRO DE PREÇOS PARA CONTRATAÇÃO DE SOLUÇÃO DE SOFTWARE EM MODELO DE SERVIÇO – SOFTWARE AS A SERVICE (SAAS) PARA GESTÃO ELETRÔNICA DE DOCUMENTOS E DE PROCESSOS ADMINISTRATIVOS DIGITAIS\, COM COMUNICAÇÃO INSTITUCIONAL E ATENDIMENTO AO CIDADÃO INTEGRADOS\, INCLUINDO IMPLANTAÇÃO\, MIGRAÇÃO DE DADOS\, QU\nEdital: https://pncp.gov.br/app/editais/01272081000141/2026/62\nDisputa: https://app2.licitardigital.com.br/pesquisa/120237
+URL:https://pncp.gov.br/app/editais/01272081000141/2026/62
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:10404184000109-1-000657-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261210T103000
+DTEND;TZID=America/Sao_Paulo:20261210T110000
+SUMMARY:Prazo proposta · Olinda/PE · R$ 4.031.817\,12
+DESCRIPTION:Manutenção e sustentação · R$ 4.031.817\,12\nMunicipio De Olinda\nFormalização de registro de preços Corporativo para contratação de empresa especializada para fornecimento\, implantação\, treinamento\, suporte técnico e manutenção de uma Solução Tecnológica Integrada de Gestão Pública no padrão ERP (Enterprise Resource Planning)\, contemplando módulos interdependente\nEdital: https://pncp.gov.br/app/editais/10404184000109/2026/657\nDisputa: https://app2.licitardigital.com.br/pesquisa/101634
+URL:https://pncp.gov.br/app/editais/10404184000109/2026/657
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60265576000102-1-000061-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261210T120000
+DTEND;TZID=America/Sao_Paulo:20261210T123000
+SUMMARY:Prazo proposta · São Paulo/SP · R$ 667.842\,60
+DESCRIPTION:Digitalização e GED · R$ 667.842\,60\nTribunal De Justica Militar Do Estado De Sao Paulo\nContratação de serviços especializados de Arquivista e Historiador(a)\nEdital: https://pncp.gov.br/app/editais/60265576000102/2026/61\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92958105000552026
+URL:https://pncp.gov.br/app/editais/60265576000102/2026/61
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82951351000142-1-000759-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261210T124500
+DTEND;TZID=America/Sao_Paulo:20261210T131500
+SUMMARY:Prazo proposta · Florianópolis/SC · R$ 795.500\,00
+DESCRIPTION:UST e ponto de função · R$ 795.500\,00\nSecretaria De Estado Da Administracao\nContratação de serviços de Tecnologia da Informação e Comunicação para estruturação\, instalação\, desenvolvimento\, manutenção\, atualização tecnológica\, sustentação\, suporte\, gestão de soluções digitais\, aplicação de identidade visual\, criação de relatórios e dashboards dos indicadores no âmbito da ge\nEdital: https://pncp.gov.br/app/editais/82951351000142/2026/759
+URL:https://pncp.gov.br/app/editais/82951351000142/2026/759
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01622882000190-1-000041-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261211T074500
+DTEND;TZID=America/Sao_Paulo:20261211T081500
+SUMMARY:Prazo proposta · Tibau/RN · R$ 352.492\,59
+DESCRIPTION:UST e ponto de função · R$ 352.492\,59\nMunicipio De Tibau\nContratação de empresa especializada na prestação de serviços de tecnologia da informação\, visando à disponibilização de solução integrada de sistemas de gestão pública municipal (ERP)\, em ambiente web (SaaS)\, contemplando: Licenciamento de uso mensal da solução\; Implantação\, configuração e parametr\nEdital: https://pncp.gov.br/app/editais/01622882000190/2026/41
+URL:https://pncp.gov.br/app/editais/01622882000190/2026/41
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01622882000190-1-000105-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261211T074500
+DTEND;TZID=America/Sao_Paulo:20261211T081500
+SUMMARY:Prazo proposta · Tibau/RN · R$ 352.492\,59
+DESCRIPTION:UST e ponto de função · R$ 352.492\,59\nMunicipio De Tibau\n[Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços de tecnologia da informação\, visando à disponibilização de solução integrada de sistemas de gestão pública municipal (ERP)\, em ambiente web (SaaS)\, contemplando: Licenciamento de uso mensal da solução\; Impla\nEdital: https://pncp.gov.br/app/editais/01622882000190/2026/105\nDisputa: https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Tibau-2113/RPE-14-2026-2026-527634
+URL:https://pncp.gov.br/app/editais/01622882000190/2026/105
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:15233026000157-1-000121-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261211T083000
+DTEND;TZID=America/Sao_Paulo:20261211T090000
+SUMMARY:Prazo proposta · Salvador/BA · R$ 1.233.724\,92
+DESCRIPTION:Digitalização e GED · R$ 1.233.724\,92\nConselho Regional De Engenharia E Agronomia Da Bahia\nContratação de empresa especializada para prestação integrada e continuada de serviços de gestão documental\, compreendendo tratamento técnico\, coleta e transporte inicial\, guarda\, eliminação documental autorizada\, digitalização programada e sob demanda\, digitalização de plantas em grande formato\, lo\nEdital: https://pncp.gov.br/app/editais/15233026000157/2026/121\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92626505001222026
+URL:https://pncp.gov.br/app/editais/15233026000157/2026/121
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43307008000108-1-000049-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261211T124400
+DTEND;TZID=America/Sao_Paulo:20261211T131400
+SUMMARY:Prazo proposta · Santo André/SP · R$ 2.151.073\,52
+DESCRIPTION:Digitalização e GED · R$ 2.151.073\,52\nCamara Municipal De Santo Andre\nContratação de empresa especializada na prestação de serviços de tratamento técnico e digitalização de parte de acervos arquivísticos municipais\, a qual compreende: a identificação\, transferência ordenada\, higienização\, digitalização e devolução de documentos\, localizados na Prefeitura e Câmara Muni\nEdital: https://pncp.gov.br/app/editais/43307008000108/2026/49
+URL:https://pncp.gov.br/app/editais/43307008000108/2026/49
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27174119000137-1-000140-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261214T080000
+DTEND;TZID=America/Sao_Paulo:20261214T083000
+SUMMARY:Prazo proposta · Mimoso do Sul/ES · R$ 193.511\,55/mês
+DESCRIPTION:Fixo mensal de TI · R$ 193.511\,55/mês\nMunicipio De Mimoso Do Sul\n[Portal de Compras Públicas] - contratacao de empresa especializada para prestacao de servicos de cessao de uso de softwares para Gestao Publica\, bem como servicos de migracao\, implantacao\, capacitacao\, objetivando tornar mais agil e eficiente o servico publico\nEdital: https://pncp.gov.br/app/editais/27174119000137/2026/140\nDisputa: https://www.portaldecompraspublicas.com.br/processos/ES/Prefeitura-Municipal-de-Mimoso-do-Sul-2486/PE-000017-2026-2026-527205
+URL:https://pncp.gov.br/app/editais/27174119000137/2026/140
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04789665000187-1-000085-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261214T083000
+DTEND;TZID=America/Sao_Paulo:20261214T090000
+SUMMARY:Prazo proposta · Belém/PA · R$ 3.868.139\,95
+DESCRIPTION:Manutenção e sustentação · R$ 3.868.139\,95\nTribunal De Contas Dos Municipios\nRenovação\, por 36 (trinta e seis) meses\, das licenças\, subscrições\, garantia\, manutenção e suporte oficial da solução Veritas NetBackup\, incluindo o software de backup\, 01 (um) Veritas NetBackup Flex Appliance 5260 de 65 TB\, seus módulos de armazenamento 2nd\, 3rd\, 4th e 6th Storage\, bem como a prest\nEdital: https://pncp.gov.br/app/editais/04789665000187/2026/85\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92546005000732026
+URL:https://pncp.gov.br/app/editais/04789665000187/2026/85
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45780095000141-1-000082-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261214T083000
+DTEND;TZID=America/Sao_Paulo:20261214T090000
+SUMMARY:Prazo proposta · Campo Limpo Paulista/SP · R$ 344.314\,00/mês
+DESCRIPTION:Fixo mensal de TI · R$ 344.314\,00/mês\nMunicipio De Campo Limpo Paulista\nContratação de empresa especializada no licenciamento de uso de software de gestão pública\, conforme módulos abaixo\, em ambiente nuvem\, por prazo determinado (locação)\, com atualização mensal\, que garanta as alterações legais\, corretivas e evolutivas\, incluindo\, conversão\, implantação\, treinamento\, \nEdital: https://pncp.gov.br/app/editais/45780095000141/2026/82
+URL:https://pncp.gov.br/app/editais/45780095000141/2026/82
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03330461000110-1-000165-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261214T085900
+DTEND;TZID=America/Sao_Paulo:20261214T092900
+SUMMARY:Prazo proposta · Corumbá/MS · R$ 284.790\,00/mês
+DESCRIPTION:Fixo mensal de TI · R$ 284.790\,00/mês\nMunicipio De Corumba\nContratação de empresa especializada em tecnologia da informação\, para locação de licença de direito de uso não-permanente de sistema integrado de gestão pública e de sistema especializado na gestão finalística da saúde\, educação e assistência social\, bem como\, prestação de serviços técnicos de natu\nEdital: https://pncp.gov.br/app/editais/03330461000110/2026/165\nDisputa: https://bllcompras.com/Process/ProcessView?param1=[gkz]dlfUHcy7VNk12Nj54cTKkNu03wBSFUWtXGCWVVPFWeud0vdtookIQeJJHf7ZtOe6vRNL9VzbeuLbJFbU__zmfJDOJt0BpcxmDBuiwiImOb0=
+URL:https://pncp.gov.br/app/editais/03330461000110/2026/165
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:63761902000160-1-000129-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261214T093000
+DTEND;TZID=America/Sao_Paulo:20261214T100000
+SUMMARY:Prazo proposta · Candeias do Jamari/RO · R$ 182.785\,15/mês
+DESCRIPTION:Fixo mensal de TI · R$ 182.785\,15/mês\nMunicipio De Candeias Do Jamari\n[LICITANET] - Contratação de empresa para prestação de serviços de locação de software em modelo Software as a Service (SaaS)\, compreendendo cessão/licenciamento\, hospedagem em nuvem e demais serviços correlatos\, visando atender às necessidades da Prefeitura Municipal de Candeias do Jamari – PMCJ/RO\nEdital: https://pncp.gov.br/app/editais/63761902000160/2026/129\nDisputa: https://licitanet.com.br/sessao/202362
+URL:https://pncp.gov.br/app/editais/63761902000160/2026/129
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04884574000120-1-000053-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261214T101500
+DTEND;TZID=America/Sao_Paulo:20261214T104500
+SUMMARY:Prazo proposta · Rio de Janeiro/RJ · R$ 5.690.574\,00
+DESCRIPTION:Manutenção e sustentação · R$ 5.690.574\,00\nAgencia Nacional Do Cinema\nContratação de serviços especializados de desenvolvimento\, manutenção\, sustentação e garantia da qualidade de soluções de software da ANCINE\, com aferição por resultados e níveis mínimos de serviço\nEdital: https://pncp.gov.br/app/editais/04884574000120/2026/53\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20300305000782026
+URL:https://pncp.gov.br/app/editais/04884574000120/2026/53
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46384400000149-1-000590-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261215T093000
+DTEND;TZID=America/Sao_Paulo:20261215T100000
+SUMMARY:Prazo proposta · São Paulo/SP · R$ 4.161.533\,50
+DESCRIPTION:Digitalização e GED · R$ 4.161.533\,50\nSecretaria De Agricultura E Abastecimento\nContratação de serviços de gestão documental e digitalização de documentos\nEdital: https://pncp.gov.br/app/editais/46384400000149/2026/590\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13110105000622026
+URL:https://pncp.gov.br/app/editais/46384400000149/2026/590
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37115383000153-1-000172-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261215T093000
+DTEND;TZID=America/Sao_Paulo:20261215T100000
+SUMMARY:Prazo proposta · Brasília/DF · R$ 2.520.020\,70
+DESCRIPTION:Digitalização e GED · R$ 2.520.020\,70\nMinisterio De Minas E Energia\nContratação de empresa especializada na prestação de serviços continuados de suporte à Gestão Documental a serem executados com regime de dedicação exclusiva de mão de obra\, para o Ministério de Minas e Energia\, conforme condições\, quantidades e exigências estabelecidas neste Edital e seus anexos.\nEdital: https://pncp.gov.br/app/editais/37115383000153/2026/172\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=32000405003432026
+URL:https://pncp.gov.br/app/editais/37115383000153/2026/172
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03589068000146-1-000092-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261215T093000
+DTEND;TZID=America/Sao_Paulo:20261215T100000
+SUMMARY:Prazo proposta · Rio de Janeiro/RJ · R$ 19.727.220\,60
+DESCRIPTION:Desenvolvimento · sprint · R$ 19.727.220\,60\nAgencia Nacional De Saude Suplementar\nContratação de empresa especializada no serviço de desenvolvimento de software e atendimento de demandas pontuais relativas às plataformas digitais\, a arquitetura de sistemas e inteligência artificial\, conforme condições\, quantidades e exigências estabelecidas no Edital e seus anexos.\nEdital: https://pncp.gov.br/app/editais/03589068000146/2026/92\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25300305001162026
+URL:https://pncp.gov.br/app/editais/03589068000146/2026/92
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27174093002090-1-000045-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261217T232900
+DTEND;TZID=America/Sao_Paulo:20261217T235900
+SUMMARY:Prazo proposta · Serra/ES · R$ 4.358.792\,40
+DESCRIPTION:Manutenção e sustentação · R$ 4.358.792\,40\nMunicipio Da Serra\n[Portal de Compras Públicas] - CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A PRESTACAO DE SERVICOS CONTINUADOS DE MANUTENCAO SUPORTE TECNICO ATUALIZACAO CUSTOMIZACAO AJUSTES E PARAMETRIZACAO DO SISTEMA DE GESTAO DE PESSOAS HCM SENIOR BEM COMO DE TREINAMENTO DOS USUARIOS VISANDO ASSEGURAR SUA ADEQUADA \nEdital: https://pncp.gov.br/app/editais/27174093002090/2026/45\nDisputa: https://www.portaldecompraspublicas.com.br/processos/ES/Prefeitura-Municipal-de-Serra-3767/PE-133-2026-2026-528669
+URL:https://pncp.gov.br/app/editais/27174093002090/2026/45
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27174093000127-1-000435-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261217T232900
+DTEND;TZID=America/Sao_Paulo:20261217T235900
+SUMMARY:Prazo proposta · Serra/ES · R$ 4.358.792\,40
+DESCRIPTION:Manutenção e sustentação · R$ 4.358.792\,40\nMunicipio Da Serra\nCONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE MANUTENÇÃO\, SUPORTE TÉCNICO\, ATUALIZAÇÃO\, CUSTOMIZAÇÃO\, AJUSTES E PARAMETRIZAÇÃO DO SISTEMA DE GESTÃO DE PESSOAS – HCM SENIOR\, BEM COMO DE TREINAMENTO DOS USUÁRIOS\, VISANDO ASSEGURAR SUA ADEQUADA SUSTENTAÇÃO TÉCNICA E A\nEdital: https://pncp.gov.br/app/editais/27174093000127/2026/435
+URL:https://pncp.gov.br/app/editais/27174093000127/2026/435
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:04913711000108-1-000018-2026@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20261222T093000
+DTEND;TZID=America/Sao_Paulo:20261222T100000
+SUMMARY:Prazo proposta · Belém/PA · R$ 181.711\,67/mês
+DESCRIPTION:Fixo mensal de TI · R$ 181.711\,67/mês\nBanco Do Estado Do Pará S A\nContratação de empresa atuante na área de Tecnologia da Informação para Subscrição de produtos de software Red Hat\, serviços de suporte técnico\, com regime de sobreaviso\, sem alocação interna\, no formato 24x7x365 (vinte e quatro horas por dia\, sete dias por semana e trezentos e sessenta e cinco dias\nEdital: https://pncp.gov.br/app/editais/04913711000108/2026/18\nDisputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92580305000082026
+URL:https://pncp.gov.br/app/editais/04913711000108/2026/18
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62655246000159-1-000145-2024@digitalgov-licitacoes
+DTSTAMP:20261201T000000
+DTSTART;TZID=America/Sao_Paulo:20270630T083000
+DTEND;TZID=America/Sao_Paulo:20270630T090000
+SUMMARY:Prazo proposta · São Paulo/SP · R$ 3.826.360\,50
+DESCRIPTION:UST e ponto de função · R$ 3.826.360\,50\nConselho Regional De Corretores De Imoveis Da 2 Regiao\nCredenciamento de empresas para prestação de serviços na área de desenvolvimento de software contemplando todo o seu ciclo de vida e a sustentação de Sistemas de Informação na modalidade de fábrica de software.\nEdital: https://pncp.gov.br/app/editais/62655246000159/2024/145
+URL:https://pncp.gov.br/app/editais/62655246000159/2024/145
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta amanhã
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Prazo de proposta em 2 horas
+END:VALARM
+END:VEVENT
+END:VCALENDAR
