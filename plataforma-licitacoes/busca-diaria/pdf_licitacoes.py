@@ -135,6 +135,9 @@ L.sort(key=lambda x: (ORD.index(x["cat"]), x["f"], -(x["v"] or 0)))
 print(len(L), "abertas", Counter(x["cat"] for x in L), file=sys.stderr)
 if os.environ.get("SO_CAT"):  # um PDF só de algumas categorias (ex.: SO_CAT=doc ou SO_CAT=ust,dev)
     L = [x for x in L if x["cat"] in os.environ["SO_CAT"].split(",")]
+if os.environ.get("NOVAS"):  # NOVAS=7: só as publicadas no PNCP nos últimos N dias
+    _desde = (agora - timedelta(days=int(os.environ["NOVAS"]))).strftime("%Y-%m-%dT%H:%M")
+    L = [x for x in L if ((det.get(x["c"]) or [{}])[0] or {}).get("dataPublicacaoPncp", "")[:16] >= _desde]
 if os.environ.get("SO_CTL"):  # só as licitações pedidas (número de controle PNCP, separados por vírgula)
     L = [x for x in L if x["c"] in os.environ["SO_CTL"].split(",")]
 NUVEM = re.compile(r"nuvem|cloud|\bsaas\b|software como servico|hospedagem|data ?center|datacenter|\biaas\b|\bpaas\b|colocation|computacao em nuvem|multinuvem|hiperconverg")
