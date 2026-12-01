@@ -9,7 +9,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 import segno
-from categorias_ti import CATS, RX_DOC_FORA_FORTE, candidata, categoria, metricas, nm
+from categorias_ti import CATS, RX_DOC_FORA_FORTE, candidata, categoria, fixo_mensal, metricas, nm
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 todas, doc_dir, saida, rec = sys.argv[1:5]
@@ -87,6 +87,9 @@ for c, x in cands.items():
     obj = " ".join((d.get("objetoCompra") or t.get("objeto") or (r[8] if r else "")).split())
     txt_it = " ".join(f"{i.get('descricao') or ''} {i.get('unidadeMedida') or ''}" for i in itens)
     cat = "doc" if t and not RX_DOC_FORA_FORTE.search(nm(obj)) else categoria(obj, txt_it)
+    fm = fixo_mensal(obj, itens) if os.environ.get("MENSAL") else None  # MENSAL=1: só contratos de TI cobrados por mês
+    if os.environ.get("MENSAL"):
+        cat = "mensal" if fm else None
     if not cat and c in os.environ.get("SO_CTL", "").split(","):  # licitação pedida pelo número de controle: entra mesmo fora das categorias
         cat = "tic"
     if not cat:
@@ -100,7 +103,7 @@ for c, x in cands.items():
               "mun": uo.get("municipioNome") or t.get("municipio_nome") or (r[2] if r else ""), "uf": uo.get("ufSigla") or t.get("uf") or (r[3] if r else ""),
               "mod": d.get("modalidadeNome") or t.get("modalidade") or (r[4] if r else ""), "srp": bool(d.get("srp")),
               "ini": (d.get("dataAberturaProposta") or t.get("abertura") or (r[12] if r else "") or "")[:16], "fim": fim, "obj": obj,
-              "met": metricas(obj, txt_it), "v": v if v and v < 2e9 else 0, "lp": f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{seq}", "vol": vol, "itens": itens,
+              "met": metricas(obj, txt_it), "mensal": fm[0] if fm else 0, "meses": fm[1] if fm else 0, "v": v if v and v < 2e9 else 0, "lp": f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{seq}", "vol": vol, "itens": itens,
               "esf": {"M": "Municipal", "E": "Estadual", "F": "Federal", "D": "Distrital"}.get((d.get("orgaoEntidade") or {}).get("esferaId") or "", "")})
 vistos, U = set(), []
 for x in sorted(L, key=lambda x: x["fim"]):
@@ -154,9 +157,10 @@ for x in L:  # quantidade de esforço (UST, PF, horas) somada dos itens
     x["qmax"] = [mx.get("quantidade") or 0, mx.get("unidadeMedida") or "", " ".join((mx.get("descricao") or "").split())[:90], mx.get("valorUnitarioEstimado")]
 if os.environ.get("RESUMO_JSON"):
     json.dump([{k: (v if k not in ("f", "i") else str(v)) for k, v in x.items() if k not in ("itens",)} | {"nit": len(x["itens"] or [])} for x in L], open(os.environ["RESUMO_JSON"], "w"), ensure_ascii=False, default=str)
-TOP = int(os.environ.get("TOP") or 0)  # TOP=20: só as N de maior valor (ou ORDEM=qtd: maior quantidade), numa lista única
+TOP = int(os.environ.get("TOP") or 0)  # TOP=20: só as N de maior valor (ORDEM=qtd: maior quantidade; ORDEM=mensal: maior valor por mês)
 if TOP:
-    L = sorted(L, key=(lambda x: -x["qmax"][0]) if os.environ.get("ORDEM") == "qtd" else (lambda x: -(x["v"] or 0)))[:TOP]
+    chave = {"qtd": lambda x: -x["qmax"][0], "mensal": lambda x: -(x.get("mensal") or 0)}.get(os.environ.get("ORDEM"), lambda x: -(x["v"] or 0))
+    L = sorted(L, key=chave)[:TOP]
 
 # ---------------- 4. HTML
 def data_uri(path, mime="image/png"):
@@ -247,7 +251,7 @@ def card(x):
       <p class="link">{e(x["lp"].replace("https://", ""))}</p>
     </div>
     <div class="c-dir">
-      <p class="rot">VALOR ESTIMADO</p><p class="valor {"sig" if not x["v"] else "longo" if len(brl(x["v"])) > 13 else ""}">{brl(x["v"])}</p>
+      <p class="rot">VALOR ESTIMADO</p><p class="valor {"sig" if not x["v"] else "longo" if len(brl(x["v"])) > 13 else ""}">{brl(x["v"])}</p>{f'<p class="rot">FIXO MENSAL</p><p class="mensal">{brl(x["mensal"])}<small>/mês{f" × {num(x['meses'])} meses" if x["meses"] else ""}</small></p>' if x.get("mensal") else ""}
       <div class="datas"><div class="d-ab"><p class="rot">ABRE</p><p class="abre">{abre}</p></div>
         <div class="d-fe"><p class="rot">FECHA (PROPOSTA)</p><p class="fecha {"urg" if x["dias"] <= 7 else ""}">{x["f"]:%d/%m} <small>{SEM[x["f"].weekday()]}</small></p><p class="ate">até {x["f"]:%H:%M} · {falta}</p></div></div>
       <p class="rot">DISTÂNCIA</p><p class="km">📍 {dist}</p><p class="ate">de {e(BASE_NOME)}/{e(BASE_UF)} (linha reta)</p>
@@ -305,6 +309,7 @@ CSS += """
 .qr { border-width: 0.3mm; } .qr-img img { width: 20mm; height: 20mm; } .brasao { width: 13mm; height: 13mm; } .sem-brasao { width: 13mm; height: 13mm; font-size: 13pt; }
 .capa .logo { height: 24mm; } .capa h1 { font-size: 60pt; } .grande { font-size: 38pt; }
 .pag:not(.capa) .corpo { height: 256mm; }
+.mensal { margin: 0 0 2mm; font: 400 13pt/1.1 'Anton', Impact, sans-serif; color: #0E9F6E; } .mensal small { font: 600 7.5pt Poppins, sans-serif; color: #5A6380; margin-left: 1mm; }
 .ficha { display: block; padding: 3.5mm; } .f-topo { display: grid; grid-template-columns: 24mm minmax(0,1fr) 40mm; gap: 3.5mm; }
 .ficha .obj { -webkit-line-clamp: 4; } .nits { margin: 0; font-size: 8pt; } .nits b { font: 400 13pt 'Anton', Impact, sans-serif; }
 .tit-itens { margin: 3mm 0 1mm; }
@@ -333,7 +338,7 @@ seman = Counter(x["f"].date() - timedelta(days=x["f"].weekday()) for x in L); mx
 perto = sorted([x for x in L if x["km"] is not None], key=lambda x: x["km"])[:7]
 ufs = Counter(x["uf"] for x in L).most_common(10)
 rod = lambda: f'<div class="rodape"><span>Fonte: PNCP · consulta em {agora:%d/%m/%Y %H:%M} · confira o edital antes de participar</span><span class="npag"></span></div>'  # noqa: E731
-kp = "".join(f'<div class="kpi" style="--c:{COR[k]}"><b>{sum(1 for x in L if x["cat"] == k)}</b><span>{e(NOME[k])}</span></div>' for k in ORD)
+kp = "".join(f'<div class="kpi" style="--c:{COR[k]}"><b>{sum(1 for x in L if x["cat"] == k)}</b><span>{e(NOME[k])}</span></div>' for k in ORD if any(x["cat"] == k for x in L) or k != "mensal")
 capa = f'''<section class="pag capa"><div class="faixa"></div><img class="logo" src="{LOGO}" alt="DigitalGov">
 <p class="eyebrow">BRASIL · SÓ LICITAÇÕES QUE AINDA VÃO ACONTECER</p><h1>{e(os.environ.get("TITULO1", "Licitações"))}<span>{e(os.environ.get("TITULO2", "abertas"))}</span></h1>
 <p class="sub">Digitalização e GED, UST e ponto de função, desenvolvimento (sprint e fábrica), manutenção e sustentação de sistemas e serviços técnicos de TI — com os itens de cada edital, QR code para abrir, dia que abre e fecha e a distância de {e(BASE_NOME)}/{e(BASE_UF)}.</p>
@@ -377,7 +382,7 @@ resumo = f'''<section class="pag"><div class="faixa"></div><div class="topo"><im
 <p style="font-size:8.5pt;color:#5A6380;margin-top:5mm">Editais do PNCP recebendo propostas. Fora: prazo vencido, suspensas, revogadas, compra de equipamentos, revenda de licenças (Microsoft, antivírus etc.), impressão. Data em vermelho = fecha em até 7 dias. O QR code de cada cartão abre o edital no PNCP.</p>{rod()}</section>'''
 PAGINA = f'<section class="pag"><div class="faixa"></div><div class="topo"><img src="{LOGO}" alt="DigitalGov"><span class="secnum"></span></div><div class="corpo"></div>{rod()}</section>'
 if TOP:
-    pools = (f'<div class="pool" data-nome="AS MAIORES" data-cab="{e(f"""<div class="sec" style="--c:#C9A227"><h2>As {len(L)} maiores</h2><span>{"ordem de quantidade" if os.environ.get("ORDEM") == "qtd" else "ordem de valor"} · {brl(sum(x["v"] for x in L), True)}</span></div>""")}">'
+    pools = (f'<div class="pool" data-nome="AS MAIORES" data-cab="{e(f"""<div class="sec" style="--c:#C9A227"><h2>As {len(L)} maiores</h2><span>{ {"qtd": "ordem de quantidade", "mensal": "ordem de valor por mês"}.get(os.environ.get("ORDEM"), "ordem de valor") } · {brl(sum(x["v"] for x in L), True)}</span></div>""")}">'
              + "".join(card(x) for x in L) + "</div>")
 else:
     pools = "".join(f'<div class="pool" data-nome="{e(NOME[k].upper())}" data-cab="{e(f"""<div class="sec" style="--c:{COR[k]}"><h2>{NOME[k]}</h2><span>{sum(1 for x in L if x["cat"] == k)} licitações · {brl(sum(x["v"] for x in L if x["cat"] == k), True)}</span></div>""")}">'

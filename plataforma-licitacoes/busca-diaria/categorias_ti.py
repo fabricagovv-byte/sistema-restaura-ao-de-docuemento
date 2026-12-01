@@ -27,7 +27,7 @@ FORA = (r"aquisicao de (computador|notebook|equipamento|microcomputador|impresso
 SOFT = re.compile(r"business intelligence|inteligencia artificial|devops|sistemas? de inteligencia|ciencia de dados|software|sistemas? (de |para )?(informac|informatiz|gestao|web|integrad|eletronico|corporativ|legad)|sistemas? de gestao|aplicativ|plataforma (digital|web|integrada|tecnologica|de gestao)|solucao (tecnologica|integrada de gestao|de software|web)|\berp\b|\bsaas\b|portal (web|institucional|da transparencia)|tecnologia da informacao")
 CATS = [("doc", "Digitalização e GED", "#1BA4E0", "#DDF1FB"), ("ust", "UST e ponto de função", "#F7941D", "#FEEFD9"),
         ("dev", "Desenvolvimento · sprint e fábrica", "#E91E78", "#FCE4F0"), ("sus", "Manutenção e sustentação de sistemas", "#8E44AD", "#F1E4F8"),
-        ("tic", "Serviços técnicos de TI", "#E53935", "#FDE5E4")]
+        ("tic", "Serviços técnicos de TI", "#E53935", "#FDE5E4"), ("mensal", "Fixo mensal de TI", "#0E9F6E", "#E3F6EE")]
 RX = {"doc": re.compile(DOC), "ust": re.compile(UST), "dev": re.compile(DEV), "sus": re.compile(SUS), "tic": re.compile(TIC)}
 RX_DOC_FORA, RX_FORA = re.compile(DOC_FORA), re.compile(FORA)
 # para as que a busca profunda já confirmou como gestão documental: só tira o que claramente não é serviço de digitalização
@@ -70,3 +70,30 @@ def candidata(objeto):
     """Pré-filtro largo: entra para ler os itens (UST/PF costumam aparecer só neles); a decisão final é categoria(objeto, itens)."""
     o = nm(objeto)
     return bool(categoria(objeto) or (AMPLO.search(o) and not re.search(r"aquisicao de (computador|notebook|equipamento|microcomputador|impressora|toner|cartucho|nobreak)|veicul|combustivel|merenda|aliment|\bobras?\b|pavimenta|medicament", o)))
+
+
+UN_MES = re.compile(r"^(mes|meses|mensal|mensalidade|m e s)\b|\bmes\b|\bmeses\b|mensal")
+NUVEM_INFRA = re.compile(r"nuvem|cloud|hospedagem|data ?center|datacenter|\biaas\b|\bpaas\b|colocation|hiperconverg|backup|armazenamento|storage")
+TI_ITEM = re.compile(r"software|sistema|licen|locacao|suporte|manutencao|aplicativ|plataforma|modulo|solucao|tecnolog|informatic|portal|\berp\b|\bsaas\b|implantacao|treinamento|helpdesk|service desk")
+
+
+def fixo_mensal(objeto, itens):
+    """Itens cobrados por mês em contrato de TI. Devolve (valor_por_mes, meses, itens_mensais) ou None.
+    Fora: infraestrutura de nuvem (hospedagem, datacenter, IaaS/PaaS) quando é a maior parte; manutenção que não é de software."""
+    o = nm(objeto)
+    if RX_FORA.search(o) and not RX_PRONTO.search(o):
+        return None
+    if not (SOFT.search(o) or AMPLO.search(o) or RX_PRONTO.search(o)):
+        return None
+    if re.search(r"telefonia|ramais|pabx|engenharia|relogios? de ponto|registrador(es)? eletronico|ponto eletronico|cuidado assistido|teleatendimento|telemonitoramento|teleassistencia|ambulanc|veicul|rastreamento|videomonitoramento|cameras?|impressora|outsourcing de impressao|link|internet|radio|sonoriza|energia|combustivel|pedagio", o):
+        return None
+    mens = [i for i in itens if UN_MES.search(nm(i.get("unidadeMedida"))) and TI_ITEM.search(nm(f"{i.get('descricao') or ''} {objeto}"))]
+    if not mens:
+        return None
+    tot = sum((i.get("valorTotal") or 0) for i in mens); nuv = sum((i.get("valorTotal") or 0) for i in mens if NUVEM_INFRA.search(nm(i.get("descricao"))))
+    if NUVEM_INFRA.search(o) and not RX_PRONTO.search(o) or (tot and nuv / tot > 0.5):
+        return None
+    por_mes = sum((i.get("valorUnitarioEstimado") or 0) for i in mens if not i.get("orcamentoSigiloso"))
+    meses = max((i.get("quantidade") or 0) for i in mens)
+    meses = meses if 1 <= meses <= 120 else 0  # quantidade que não é número de meses (ex.: 500 unidades/mês)
+    return por_mes, meses, mens
