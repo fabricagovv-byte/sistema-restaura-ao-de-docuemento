@@ -1,0 +1,316 @@
+*💻 TECNOLOGIA SEM NUVEM · MAIOR VALOR E QUANTIDADE · 01/12/2026*
+37 abertas · UST/PF, desenvolvimento (sprint), sustentação e serviços técnicos de TI
+
+*💰 MAIOR VALOR*
+
+*1. Belo Horizonte/MG* · Desenvolvimento/sprint
+Tribunal De Justica Do Estado De Minas Gerais
+Contratação de serviços especializados de desenvolvimento e sustentação de sistemas de Inteligência de Negócio (Business Intelligence - BI), Inteligên…
+💰 *R$ 93,14 mi* · 1 itens
+📅 Fecha qua 09/12 14:00 · 📍 144 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/21154554000113/2026/559
+🌐 Disputa: https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/638/1031018
+
+*2. Brasília/DF* · Desenvolvimento/sprint · Sprint
+Ministerio Da Educacao
+"Contratação de serviços de apoio técnico e especializado em atividades de Tecnologia da Informação e Comunicação, para atendimento às necessidades do…
+💰 *R$ 50,12 mi* · 37 itens
+📅 Fecha qua 09/12 09:30 · 📍 586 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/00394445000101/2026/293
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15000405000142026
+
+*3. Rio de Janeiro/RJ* · Desenvolvimento/sprint · Sprint
+Agencia Nacional De Saude Suplementar
+Contratação de empresa especializada no serviço de desenvolvimento de software e atendimento de demandas pontuais relativas às plataformas digitais, a…
+💰 *R$ 19,73 mi* · 3 itens
+📅 Fecha ter 15/12 10:00 · 📍 465 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/03589068000146/2026/92
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25300305001162026
+
+*4. São Paulo/SP* · Sustentação/manutenção · Horas
+Secretaria Da Fazenda E Planejamento
+Contratação de serviços de Suporte Técnico, manutenção, atualização tecnológica e Banco de Horas relativo ao software de Banco de Dados Sybase/Sap IQ …
+💰 *R$ 16,97 mi* · 1 itens
+📅 Fecha seg 07/12 09:00 · 📍 633 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/46377222000129/2026/409
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=93301105004352026
+
+*5. São Paulo/SP* · Serviços técnicos de TI
+Fundacao Jorge Duprat Figueiredo, De Seguranca E Medicina Do Trabalho
+Contratação de serviços de sustentação de infraestrutura e service desk para a Sede/CTN e EAs
+💰 *R$ 16,22 mi* · 2 itens
+📅 Fecha ter 08/12 10:00 · 📍 633 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/62428073000136/2026/29
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=26400105000062026
+
+*6. Rio de Janeiro/RJ* · Sustentação/manutenção
+Agencia Nacional Do Cinema
+Contratação de serviços especializados de desenvolvimento, manutenção, sustentação e garantia da qualidade de soluções de software da ANCINE, com afer…
+💰 *R$ 5,69 mi* · 8 itens
+📅 Fecha seg 14/12 10:45 · 📍 465 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/04884574000120/2026/53
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20300305000782026
+
+*7. Rio de Janeiro/RJ* · Serviços técnicos de TI
+Fundacao Oswaldo Cruz
+Contratação de empresa especializada para o fornecimento de Serviço de Centro de Operações de Segurança (Security Operations Center - SOC) com funcion…
+💰 *R$ 5,12 mi* · 3 itens
+📅 Fecha sex 04/12 09:00 ⚠️ · 📍 465 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/33781055000135/2026/2019
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25444505005052026
+
+*8. Serra/ES* · Sustentação/manutenção
+Municipio Da Serra
+[Portal de Compras Públicas] - CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A PRESTACAO DE SERVICOS CONTINUADOS DE MANUTENCAO SUPORTE TECNICO ATUALIZACAO…
+💰 *R$ 4,36 mi* · 3 itens
+📅 Fecha qui 17/12 23:59 · 📍 356 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/27174093002090/2026/45
+🌐 Disputa: https://www.portaldecompraspublicas.com.br/processos/ES/Prefeitura-Municipal-de-Serra-3767/PE-133-2026-2026-528669
+
+*9. Serra/ES* · Sustentação/manutenção
+Municipio Da Serra
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE MANUTENÇÃO, SUPORTE TÉCNICO, ATUALIZAÇÃO, CUSTOMIZAÇÃO, AJUSTES E PAR…
+💰 *R$ 4,36 mi* · 3 itens
+📅 Fecha qui 17/12 23:59 · 📍 356 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/27174093000127/2026/435
+
+*10. Olinda/PE* · Sustentação/manutenção
+Municipio De Olinda
+Formalização de registro de preços Corporativo para contratação de empresa especializada para fornecimento, implantação, treinamento, suporte técnico …
+💰 *R$ 4,03 mi* · 15 itens
+📅 Fecha qui 10/12 11:00 · 📍 1505 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/10404184000109/2026/657
+🌐 Disputa: https://app2.licitardigital.com.br/pesquisa/101634
+
+*11. Ariquemes/RO* · Serviços técnicos de TI
+Municipio De Ariquemes
+Registro de preços para futura e eventual contratação de serviço técnico e especializado na área de Tecnologia da Informação e Comunicação (TIC), comp…
+💰 *R$ 3,95 mi* · 1 itens
+📅 Fecha qua 09/12 09:00 · 📍 2333 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/04104816000116/2026/321
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45052205003802026
+
+*12. Belém/PA* · Sustentação/manutenção
+Tribunal De Contas Dos Municipios
+Renovação, por 36 (trinta e seis) meses, das licenças, subscrições, garantia, manutenção e suporte oficial da solução Veritas NetBackup, incluindo o s…
+💰 *R$ 3,87 mi* · 2 itens
+📅 Fecha seg 14/12 09:00 · 📍 2001 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/04789665000187/2026/85
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92546005000732026
+
+*13. São Paulo/SP* · UST/PF · PF
+Conselho Regional De Corretores De Imoveis Da 2 Regiao
+Credenciamento de empresas para prestação de serviços na área de desenvolvimento de software contemplando todo o seu ciclo de vida e a sustentação de …
+💰 *R$ 3,83 mi* · 3 itens
+📅 Fecha qua 30/06 09:00 · 📍 633 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/62655246000159/2024/145
+
+*14. Águas Lindas de Goiás/GO* · Sustentação/manutenção
+Fundo Municipal De Educacao
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS CONTÍNUOS DE LOCAÇÃO DE SOFTWARE INTEGRADO DE SISTEMAS PARA GESTÃO PÚBLICA, COM MÓDULOS INTEGRADOS,…
+💰 *R$ 3,71 mi* · 6 itens
+📅 Fecha seg 07/12 10:00 · 📍 618 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/19724762000169/2026/29
+
+*15. Águas Lindas de Goiás/GO* · Sustentação/manutenção
+Municipio De Aguas Lindas De Goias
+[Portal de Compras Públicas] - Contratação de empresa especializada para serviços contínuos de locação de Software Integrado de Sistemas para Gestão P…
+💰 *R$ 3,71 mi* · 1 itens
+📅 Fecha seg 07/12 10:00 · 📍 618 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/01616520000196/2026/147
+🌐 Disputa: https://www.portaldecompraspublicas.com.br/processos/GO/Prefeitura-Municipal-de-Aguas-Lindas-de-Goias-2994/PE-35-2026-2026-516173
+
+*16. Maringá/PR* · Sustentação/manutenção
+Municipio De Maringa
+Contratação de empresa especializada para prestação de serviços técnicos de suporte, manutenção, atualização e evolução do sistema de gestão de recurs…
+💰 *R$ 2,30 mi* · 2 itens
+📅 Fecha ter 15/12 08:30 · 📍 1030 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/76282656000106/2026/919
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105004322026
+
+*17. Florianópolis/SC* · UST/PF · UST
+Secretaria De Estado Da Administracao
+Contratação de serviços de Tecnologia da Informação e Comunicação para estruturação, instalação, desenvolvimento, manutenção, atualização tecnológica,…
+💰 *R$ 795.500,00* · 11 itens
+📅 Fecha qui 10/12 13:15 · 📍 1118 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/82951351000142/2026/759
+
+*18. São José das Missões/RS* · UST/PF · UST · Horas
+Municipio De Sao Jose Das Missoes
+Contratação de empresa especializada para a prestação de serviços de sistemas informatizados, compreendendo a implantação, parametrização inicial, tre…
+💰 *R$ 502.819,46* · 78 itens
+📅 Fecha qui 03/12 08:59 ⚠️ · 📍 1415 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/92410463000140/2026/92
+
+*19. Juiz de Fora/MG* · Sustentação/manutenção
+Municipio De Juiz De Fora
+[Portal de Compras Públicas] - Contratação de pessoa jurídica especializada para prestação de serviços continuados de operação, gestão, manutenção e d…
+💰 *R$ 496.440,96* · 1 itens
+📅 Fecha seg 14/12 09:20 · 📍 336 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/18338178000102/2026/331
+🌐 Disputa: https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Juiz-de-Fora-13/PE-115-2026-2026-528609
+
+*20. Florianópolis/SC* · Sustentação/manutenção
+Ministerio Publico Do Estado De Santa Catarina Procuradoria Geral De J
+Contratação de serviço de sustentação e manutenção do Sistema de Gestão de Segurança da Informação (SGSI).
+💰 *R$ 484.200,00* · 1 itens
+📅 Fecha qua 02/12 13:00 ⚠️ · 📍 1118 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/76276849000154/2026/428
+🌐 Disputa: https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1104282
+
+━━━━━━━━━━━━━━━━
+*📦 MAIOR QUANTIDADE* (maior item do edital)
+
+*1. Belo Horizonte/MG* · Desenvolvimento/sprint
+Tribunal De Justica Do Estado De Minas Gerais
+Contratação de serviços especializados de desenvolvimento e sustentação de sistemas de Inteligência de Negócio (Business Intelligence - BI), Inteligên…
+💰 *R$ 93,14 mi* · 📦 *800.000 1,00 unidade* (MANUTENCAO SOLUCAO BUSINESS INTELLIGENCE)
+📅 Fecha qua 09/12 14:00 · 📍 144 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/21154554000113/2026/559
+🌐 Disputa: https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/638/1031018
+
+*2. Ariquemes/RO* · Serviços técnicos de TI
+Municipio De Ariquemes
+Registro de preços para futura e eventual contratação de serviço técnico e especializado na área de Tecnologia da Informação e Comunicação (TIC), comp…
+💰 *R$ 3,95 mi* · 📦 *68.937 unidade* (Elaboração / Análise Projeto - Engenharia Elaboração / Análi)
+📅 Fecha qua 09/12 09:00 · 📍 2333 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/04104816000116/2026/321
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45052205003802026
+
+*3. Manaus/AM* · UST/PF · UST · Horas
+Agencia Amazonense De Desenvolvimento Economico, Social E Ambiental - 
+[LICITANET] - Contratação de pessoa jurídica de direito privado, especializada em serviços de infraestrutura de Tecnologia da Informação e Comunicação…
+💰 *sigiloso/não informado* · 📦 *20.000 metro* (Fornecimento e instalação de cabo UTP Cat6 ou superior)
+📅 Fecha ter 15/12 10:00 · 📍 2510 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/13272780000170/2026/45
+🌐 Disputa: https://licitanet.com.br/sessao/209485
+
+*4. Palmas/TO* · Sustentação/manutenção
+Secretaria Da Fazenda
+Contratação de empresa especializada para a prestação de serviços técnicos especializados destinados à implantação, ao suporte, à manutenção e à evolu…
+💰 *sigiloso/não informado* · 📦 *9.500 unidade* (Prestação de Serviços de Operação Sistema / Equipamentos /Má)
+📅 Fecha qua 16/12 09:00 · 📍 1086 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/25043514000155/2026/61
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92595605000082026
+
+*5. São Paulo/SP* · UST/PF · PF
+Conselho Regional De Corretores De Imoveis Da 2 Regiao
+Credenciamento de empresas para prestação de serviços na área de desenvolvimento de software contemplando todo o seu ciclo de vida e a sustentação de …
+💰 *R$ 3,83 mi* · 📦 *7.702 ponto de função* (Mensuração de Software Prestação de serviços de mensuração d)
+📅 Fecha qua 30/06 09:00 · 📍 633 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/62655246000159/2024/145
+
+*6. Serra/ES* · Sustentação/manutenção
+Municipio Da Serra
+[Portal de Compras Públicas] - CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A PRESTACAO DE SERVICOS CONTINUADOS DE MANUTENCAO SUPORTE TECNICO ATUALIZACAO…
+💰 *R$ 4,36 mi* · 📦 *6.000 horas* (LOTE I - CUSTOMIZACAO E CONSULTORIA)
+📅 Fecha qui 17/12 23:59 · 📍 356 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/27174093002090/2026/45
+🌐 Disputa: https://www.portaldecompraspublicas.com.br/processos/ES/Prefeitura-Municipal-de-Serra-3767/PE-133-2026-2026-528669
+
+*7. Serra/ES* · Sustentação/manutenção
+Municipio Da Serra
+CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE MANUTENÇÃO, SUPORTE TÉCNICO, ATUALIZAÇÃO, CUSTOMIZAÇÃO, AJUSTES E PAR…
+💰 *R$ 4,36 mi* · 📦 *6.000 horas* (CUSTOMIZAÇÃO E CONSULTORIA)
+📅 Fecha qui 17/12 23:59 · 📍 356 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/27174093000127/2026/435
+
+*8. Brasília/DF* · UST/PF · PF
+Servico Federal De Processamento De Dados (Serpro)
+contratação de serviços de atividades relacionadas ao desenvolvimento de software por ponto de função (PF), sob demanda, de acordo com as especificaçõ…
+💰 *sigiloso/não informado* · 📦 *5.000 ponto de função* (Implementação Ágil de Software Contratação de serviços de at)
+📅 Fecha qui 17/12 10:00 · 📍 586 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/33683111000107/2026/91
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=80603005000482026
+
+*9. Brasília/DF* · UST/PF · PF
+Empresa De Assistência Técnica E Extensão Rural Do Distrito Federal
+Registro de Preço para contratação de empresa especializada na prestação de serviços Técnicos de Fábrica de Software para o desenvolvimento e manutenç…
+💰 *sigiloso/não informado* · 📦 *4.828 ponto de função* (Desenvolvimento e/ou evolução de software - Python)
+📅 Fecha seg 21/12 09:00 · 📍 586 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/00509612000104/2026/12
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/landing?destino=acompanhamento-compra&compra=92624105900032026
+
+*10. Maringá/PR* · Sustentação/manutenção
+Municipio De Maringa
+Contratação de empresa especializada para prestação de serviços técnicos de suporte, manutenção, atualização e evolução do sistema de gestão de recurs…
+💰 *R$ 2,30 mi* · 📦 *3.360 unidade* (Cadastramento / Saneamento Técnico de Dados Cadastramento / )
+📅 Fecha ter 15/12 08:30 · 📍 1030 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/76282656000106/2026/919
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98769105004322026
+
+*11. Florianópolis/SC* · UST/PF · UST
+Secretaria De Estado Da Administracao
+Contratação de serviços de Tecnologia da Informação e Comunicação para estruturação, instalação, desenvolvimento, manutenção, atualização tecnológica,…
+💰 *R$ 795.500,00* · 📦 *1.000 hora* (Serviço de Desenvolvimento e Manutenção de Software Serviço )
+📅 Fecha qui 10/12 13:15 · 📍 1118 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/82951351000142/2026/759
+
+*12. Recife/PE* · Sustentação/manutenção · Horas
+Companhia Brasileira De Trens Urbanos
+Contratação, pelo período de 12 meses, de empresa especializada na prestação de serviço continuados de monitoramento lógico (24X7X365), suporte técnic…
+💰 *sigiloso/não informado* · 📦 *500 hora serviço tecnico* (Sustentação de Software Operação e administração do ambiente)
+📅 Fecha qua 16/12 10:00 · 📍 1501 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/42357483000126/2026/54
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=27505705000232026
+
+*13. Forquilhinha/SC* · Sustentação/manutenção · Horas
+Municipio De Forquilhinha
+A presente licitação tem por objetivo o fornecimento de licenças de uso de sistemas informatizados integrados destinados à Administração Pública Munic…
+💰 *sigiloso/não informado* · 📦 *450 horas* (SERVIÇOS TÉCNICOS VINCULADOS - HORAS TÉCNICAS CONFORME SOLIC)
+📅 Fecha sex 11/12 08:59 · 📍 1275 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/81531162000158/2026/280
+
+*14. Urussanga/SC* · Sustentação/manutenção
+Servico Autonomo Municipal De Agua E Esgoto
+Constitui objeto do presente edital a contratação de empresa para o fornecimento, em caráter não exclusivo, de Cessão de Direito de Uso, por prazo det…
+💰 *R$ 273.122,00* · 📦 *200 hora* (Serviço de customização para sistema comercial e operacional)
+📅 Fecha qui 03/12 08:00 ⚠️ · 📍 1245 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/86532520000160/2026/23
+🌐 Disputa: https://bnccompras.com/Process/ProcessView?param1=[gkz]zGVTWS81nSm7HrcU8tGPG/d4bR1L3rBoS1DGB4sRqqhwjMU3EhIeUqkXUXAjTLNnIdorh2fvmxbmdcwrvJ0Za/H/XWSgzKI5/PuMmWXXt5I=
+
+*15. Rio de Janeiro/RJ* · Desenvolvimento/sprint · Sprint
+Agencia Nacional De Saude Suplementar
+Contratação de empresa especializada no serviço de desenvolvimento de software e atendimento de demandas pontuais relativas às plataformas digitais, a…
+💰 *R$ 19,73 mi* · 📦 *132 sprint* (Desenvolvimento de Novo Software - Java Desenvolvimento de s)
+📅 Fecha ter 15/12 10:00 · 📍 465 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/03589068000146/2026/92
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25300305001162026
+
+*16. Campanha/MG* · Sustentação/manutenção
+Camara Municipal Da Campanha (Mg)
+1.1. O objeto do presente termo de referência é a Contratação de empresa apta a prestar os serviços de manutenção mensal e suporte técnico especializa…
+💰 *R$ 98.363,46* · 📦 *120 hs* (CONSULTORIA E ASSESSORIA TÉCNICA PARA ATENDIMENTO PRESENCIAL)
+📅 Fecha ter 15/12 12:30 · 📍 405 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/03644213000144/2026/30
+🌐 Disputa: https://www.campanha.mg.leg.br/transparencia/licitacoes-e-contratos/2026/contratacoes-em-andamento
+
+*17. Rio de Janeiro/RJ* · Sustentação/manutenção
+Agencia Nacional Do Cinema
+Contratação de serviços especializados de desenvolvimento, manutenção, sustentação e garantia da qualidade de soluções de software da ANCINE, com afer…
+💰 *R$ 5,69 mi* · 📦 *72 perfil profissional* (Implementação Ágil de Software Desenvolvedor de Software Sên)
+📅 Fecha seg 14/12 10:45 · 📍 465 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/04884574000120/2026/53
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20300305000782026
+
+*18. Martinópolis/SP* · Sustentação/manutenção
+Municipio De Martinopolis
+Contratação de empresa especializada para disponibilização, implantação, instalação, configuração, atualização e manutenção de sistema informatizado d…
+💰 *R$ 45.166,80* · 📦 *60 meses* (SISTEMA DE SENHA PARA ATENDIMENTO NA FARMACIA MUNICIPAL)
+📅 Fecha seg 14/12 07:45 · 📍 897 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/44855443000130/2026/151
+
+*19. São Paulo/SP* · Serviços técnicos de TI
+Fundacao Jorge Duprat Figueiredo, De Seguranca E Medicina Do Trabalho
+Contratação de serviços de sustentação de infraestrutura e service desk para a Sede/CTN e EAs
+💰 *R$ 16,22 mi* · 📦 *48 valor fixo mensal* (CENTRAL DE SERVIÇOS DE TIC Central de Serviços e atendimento)
+📅 Fecha ter 08/12 10:00 · 📍 633 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/62428073000136/2026/29
+🌐 Disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=26400105000062026
+
+*20. São José das Missões/RS* · UST/PF · UST · Horas
+Municipio De Sao Jose Das Missoes
+Contratação de empresa especializada para a prestação de serviços de sistemas informatizados, compreendendo a implantação, parametrização inicial, tre…
+💰 *R$ 502.819,46* · 📦 *40 h* (Hora técnica in loco – 40 horas (R$ 256,66/hora))
+📅 Fecha qui 03/12 08:59 ⚠️ · 📍 1415 km de Alvorada
+🔗 https://pncp.gov.br/app/editais/92410463000140/2026/92
