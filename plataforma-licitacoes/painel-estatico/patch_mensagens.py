@@ -113,7 +113,8 @@ JS = r"""
   }
   function render() {
     const G = grupos(); if (sel >= G.length) sel = 0;
-    $m("msg-chips").innerHTML = G.map(([n, cs], i) => `${i === 2 ? '<span class="sep"></span>' : ""}<button type="button" data-i="${i}" aria-pressed="${i === sel}">${esc(n)} · ${cs.length}</button>`).join("");
+    if (!G[sel][1].length) { const k = G.findIndex((g, i) => i >= 2 && g[1].length); if (k >= 0) sel = k; }
+    $m("msg-chips").innerHTML = G.map(([n, cs], i) => `${i === 2 ? '<span class="sep"></span>' : ""}<button type="button" data-i="${i}" aria-pressed="${i === sel}">${esc(n.split(" – ")[0])} · ${cs.length}</button>`).join("");
     const [nome, cs0] = G[sel]; const cs = ordenar(cs0);
     const soma = cs.reduce((s, c) => s + (M.reg[c].v || 0), 0);
     const perto = [...cs].sort((a, b) => (+M.reg[a].km || 9e9) - (+M.reg[b].km || 9e9))[0];
