@@ -45,10 +45,10 @@ CSS = """
 SEC = """
   <section class="panel" id="msg-sec" aria-labelledby="h-msg">
     <h2 id="h-msg">📲 Mensagens por palavra-chave</h2>
-    <p class="lede">Uma aba para cada palavra-chave, sem misturar. Cada licitação vem num cartão completo (valor, datas, distância, plataforma, itens e links) com botão para <b>copiar a mensagem de WhatsApp</b>. <span id="msg-gerado"></span></p>
+    <p class="lede"><b>⭐ Melhores</b> (nota de 0 a 100: valor, prazo para preparar, distância de Alvorada de Minas, métrica UST/PF/Sprint e foco) e <b>💰 Maiores</b> (acima de R$ 1 milhão) primeiro; depois uma aba para cada palavra-chave, sem misturar. Cada licitação vem num cartão completo (valor, datas, distância, plataforma, itens e links) com botão para <b>copiar a mensagem de WhatsApp</b>. <span id="msg-gerado"></span></p>
     <div class="msg-chips" id="msg-chips" role="group" aria-label="Palavra-chave"></div>
     <div class="msg-top">
-      <label>Ordenar <select id="msg-ordem"><option value="fe">Fecha primeiro</option><option value="v">Maior valor</option><option value="km">Mais perto de Alvorada de Minas</option></select></label>
+      <label>Ordenar <select id="msg-ordem"><option value="nota">Melhor nota ⭐</option><option value="fe">Fecha primeiro</option><option value="v">Maior valor</option><option value="km">Mais perto de Alvorada de Minas</option></select></label>
       <button type="button" class="mais" id="msg-copiar-tudo">📋 Copiar mensagem da palavra inteira</button>
       <button type="button" class="mais" id="msg-ver-texto">Ver texto da mensagem</button>
       <span class="msg-ok" id="msg-ok" aria-live="polite"></span>
@@ -72,21 +72,36 @@ JS = r"""
   const agora = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16);
   const amanha = () => new Date(Date.now() - 3 * 3600e3 + 864e5).toISOString().slice(0, 10);
   let M = null, sel = 0;
-  let ordem = "fe";
-  try { sel = +(localStorage.getItem("msg-sel") || 0); ordem = localStorage.getItem("msg-ordem") || "fe"; } catch (e) { /* sem storage */ }
+  let ordem = "nota";
+  try { sel = +(localStorage.getItem("msg-sel2") || 0); ordem = localStorage.getItem("msg-ordem2") || "nota"; } catch (e) { /* sem storage */ }
 
+  // nota 0-100: valor (até 40), prazo para preparar (até 15), distância de Alvorada de Minas (até 20), métrica UST/PF/Sprint (15), foco doc/desenvolvimento (até 10)
+  function nota(r) {
+    let s = r.v ? Math.min(40, Math.max(0, 10 * Math.log10(r.v / 2e4))) : 0;
+    const d = (new Date(r.fe + ":00-03:00") - Date.now()) / 864e5;
+    s += d >= 5 && d <= 30 ? 15 : d >= 3 ? 8 : 0;
+    const k = typeof r.km === "number" ? r.km : 9999;
+    s += k <= 300 ? 20 : k <= 600 ? 12 : k <= 1000 ? 6 : 0;
+    if (r.m.some((x) => ["UST", "PF", "Sprint"].includes(x))) s += 15;
+    s += r.cat === "Digitalização/GED" ? 10 : ["Desenvolvimento", "UST/PF"].includes(r.cat) ? 8 : 0;
+    return Math.round(s);
+  }
+  function semRepetir(cs) {  // mesma licitação publicada em dobro (mesmo município e valor)
+    const vis = new Set(); return cs.filter((c) => { const r = M.reg[c], k = r.uf + r.mun + r.v; if (r.v && vis.has(k)) return false; vis.add(k); return true; });
+  }
   function grupos() {
     const ab = Object.keys(M.reg).filter((c) => M.reg[c].fe > agora());
-    const G = [["🆕 Novas", ab.filter((c) => M.reg[c].nova)], ["⏰ Fecham até amanhã", ab.filter((c) => M.reg[c].fe.slice(0, 10) <= amanha())]];
+    const G = [["⭐ Melhores", semRepetir([...ab].sort((a, b) => nota(M.reg[b]) - nota(M.reg[a]))).slice(0, 15)],
+      ["💰 Maiores", semRepetir(ab.filter((c) => M.reg[c].v >= 1e6).sort((a, b) => M.reg[b].v - M.reg[a].v)).slice(0, 15)], ["🆕 Novas", ab.filter((c) => M.reg[c].nova)], ["⏰ Fecham até amanhã", ab.filter((c) => M.reg[c].fe.slice(0, 10) <= amanha())]];
     for (const [nome, cs] of M.palavras) G.push([nome, cs.filter((c) => M.reg[c] && M.reg[c].fe > agora())]);
     return G;
   }
   function ordenar(cs) {
     const k = (c) => M.reg[c];
-    return [...cs].sort((a, b) => ordem === "v" ? (k(b).v || 0) - (k(a).v || 0) : ordem === "km" ? (+k(a).km || 9e9) - (+k(b).km || 9e9) : k(a).fe.localeCompare(k(b).fe));
+    return [...cs].sort((a, b) => ordem === "nota" ? nota(k(b)) - nota(k(a)) : ordem === "v" ? (k(b).v || 0) - (k(a).v || 0) : ordem === "km" ? (+k(a).km || 9e9) - (+k(b).km || 9e9) : k(a).fe.localeCompare(k(b).fe));
   }
   function textoUm(r, i) {
-    const L = [`*${i}. ${r.mun}/${r.uf}*${r.nova ? " 🆕" : ""} · ${r.cat}`, `🏛️ *Órgão:* ${r.org}${r.un && r.un.toLowerCase() !== r.org.toLowerCase() ? " — " + r.un : ""}`,
+    const L = [`*${i}. ${r.mun}/${r.uf}*${r.nova ? " 🆕" : ""} · ${r.cat} · ⭐ nota ${nota(r)}/100`, `🏛️ *Órgão:* ${r.org}${r.un && r.un.toLowerCase() !== r.org.toLowerCase() ? " — " + r.un : ""}`,
       `📌 *Modalidade:* ${r.mod}${r.num ? " nº " + r.num : ""}${r.disp ? " · " + r.disp : ""}${r.srp ? " · Registro de Preços" : ""}${r.proc ? " · Processo " + r.proc : ""}`,
       `💰 *Valor estimado:* ${brl(r.v)}${r.m.length ? " · 📏 Métrica: " + r.m.join(", ") : ""}`, `🟢 *Abre:* ${dt(r.ab)}`, `🔴 *Fecha:* ${dt(r.fe)}`,
       `📍 *Distância:* ${r.km} km de Alvorada de Minas/MG`, `🖥️ *Plataforma:* ${r.plat || "NÃO LOCALIZADO"}`, `📝 *Objeto:* ${r.obj.slice(0, 500)}`];
@@ -113,8 +128,8 @@ JS = r"""
   }
   function render() {
     const G = grupos(); if (sel >= G.length) sel = 0;
-    if (!G[sel][1].length) { const k = G.findIndex((g, i) => i >= 2 && g[1].length); if (k >= 0) sel = k; }
-    $m("msg-chips").innerHTML = G.map(([n, cs], i) => `${i === 2 ? '<span class="sep"></span>' : ""}<button type="button" data-i="${i}" aria-pressed="${i === sel}">${esc(n.split(" – ")[0])} · ${cs.length}</button>`).join("");
+    if (!G[sel][1].length) { const k = G.findIndex((g) => g[1].length); if (k >= 0) sel = k; }
+    $m("msg-chips").innerHTML = G.map(([n, cs], i) => `${i === 2 || i === 4 ? '<span class="sep"></span>' : ""}<button type="button" data-i="${i}" aria-pressed="${i === sel}">${esc(n.split(" – ")[0])} · ${cs.length}</button>`).join("");
     const [nome, cs0] = G[sel]; const cs = ordenar(cs0);
     const soma = cs.reduce((s, c) => s + (M.reg[c].v || 0), 0);
     const perto = [...cs].sort((a, b) => (+M.reg[a].km || 9e9) - (+M.reg[b].km || 9e9))[0];
@@ -122,7 +137,7 @@ JS = r"""
     $m("msg-resumo").innerHTML = cs.length ? `<b>${esc(nome)}</b> · <b>${cs.length}</b> licitação(ões) abertas · soma estimada <b>${brl(soma)}</b> · ${cs.filter((c) => M.reg[c].nova).length} 🆕<br>⏰ Fecha primeiro: <b>${esc(M.reg[prim].mun)}/${M.reg[prim].uf}</b> em ${dt(M.reg[prim].fe)} · 📍 Mais perto: <b>${esc(M.reg[perto].mun)}/${M.reg[perto].uf}</b> (${M.reg[perto].km} km)` : `<b>${esc(nome)}</b>: nenhuma licitação aberta agora (NÃO LOCALIZADO).`;
     const am = amanha();
     $m("msg-lista").innerHTML = cs.map((c, i) => { const r = M.reg[c]; return `<article class="msg-card${r.fe.slice(0, 10) <= am ? " urg" : ""}">
-      <h3>${i + 1}. ${esc(r.mun)}/${r.uf}${r.nova ? '<span class="tag nova">🆕 nova</span>' : ""}<span class="tag">${esc(r.cat)}</span>${r.m.map((x) => `<span class="tag met">📏 ${esc(x)}</span>`).join("")}</h3>
+      <h3>${i + 1}. ${esc(r.mun)}/${r.uf}${r.nova ? '<span class="tag nova">🆕 nova</span>' : ""}<span class="tag met">⭐ nota ${nota(r)}</span><span class="tag">${esc(r.cat)}</span>${r.m.map((x) => `<span class="tag met">📏 ${esc(x)}</span>`).join("")}</h3>
       <div class="val">${brl(r.v)}</div>
       <dl><dt>Órgão</dt><dd>${esc(r.org)}${r.un && r.un.toLowerCase() !== r.org.toLowerCase() ? " — " + esc(r.un) : ""}</dd>
       <dt>Modalidade</dt><dd>${esc(r.mod)}${r.num ? " nº " + esc(r.num) : ""}${r.disp ? " · " + esc(r.disp) : ""}${r.srp ? " · Registro de Preços" : ""}</dd>
@@ -142,8 +157,8 @@ JS = r"""
     $m("msg-ordem").value = ordem;
     render();
   }
-  $m("msg-chips").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; sel = +b.dataset.i; try { localStorage.setItem("msg-sel", sel); } catch (e) { /* */ } render(); });
-  $m("msg-ordem").addEventListener("change", (ev) => { ordem = ev.target.value; try { localStorage.setItem("msg-ordem", ordem); } catch (e) { /* */ } render(); });
+  $m("msg-chips").addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return; sel = +b.dataset.i; try { localStorage.setItem("msg-sel2", sel); } catch (e) { /* */ } render(); });
+  $m("msg-ordem").addEventListener("change", (ev) => { ordem = ev.target.value; try { localStorage.setItem("msg-ordem2", ordem); } catch (e) { /* */ } render(); });
   $m("msg-lista").addEventListener("click", (ev) => { const b = ev.target.closest("button.copiar"); if (b) copiar(textoUm(M.reg[b.dataset.c], b.dataset.i)); });
   $m("msg-copiar-tudo").addEventListener("click", () => copiar($m("msg-txt").value));
   $m("msg-ver-texto").addEventListener("click", () => { const ta = $m("msg-txt"); ta.hidden = !ta.hidden; $m("msg-ver-texto").textContent = ta.hidden ? "Ver texto da mensagem" : "Esconder texto"; });
