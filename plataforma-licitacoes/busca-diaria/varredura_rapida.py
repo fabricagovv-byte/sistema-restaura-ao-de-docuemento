@@ -18,7 +18,7 @@ OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 ANTES = set(re.findall(r"editais/(\d+/\d+/\d+)", "".join(open(f).read() for f in sys.argv[2:] if os.path.exists(f))))
 TERMOS = ["digitalizacao", "gestao documental", "gestao eletronica de documentos", "ponto de funcao", "unidade de servico tecnico", "fabrica de software",
           "desenvolvimento de software", "sustentacao de sistemas", "manutencao de sistemas", "locacao de sistema", "locacao de software", "service desk", "sprint", "software de saude"]
-RUIDO = re.compile(r"rede privada de dados|netbackup|veritas|backup|link de (dados|internet)|telefonia", re.I)
+RUIDO = re.compile(r"rede privada de dados|netbackup|veritas|backup|link de (dados|internet)|telefonia|f[uú]nebr|funer[aá]ri|etiquetas? de seguran", re.I)
 NOME = {"doc": "Digitalização/GED", "ust": "UST/PF", "dev": "Desenvolvimento", "sus": "Sustentação", "tic": "TI"}
 T = datetime.now(timezone.utc) - timedelta(hours=3); AGORA = T.strftime("%Y-%m-%dT%H:%M"); AMANHA = (T + timedelta(days=1)).strftime("%Y-%m-%d")
 nm = lambda s: unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()  # noqa: E731
