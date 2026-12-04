@@ -170,6 +170,18 @@ for n, termo in enumerate(TERMOS, 1):
         t += [f"🔗 *Edital (PNCP):* https://pncp.gov.br/app/editais/{lk(x['c'])}"] + ([f"🔗 *Disputa:* {d['linkSistemaOrigem']}"] if d.get("linkSistemaOrigem") else []) + ["", "━━━━━━━━━━━━━━━", ""]
     t.append("_DigitalGov · dados oficiais do PNCP · confira sempre o edital_")
     out.append("\n".join(t))
+# 4. dados estruturados para o app (seção "Mensagens por palavra-chave")
+REG = {}
+for x in X:
+    e, d = x["e"], x["d"]; u = d.get("unidadeOrgao") or {}
+    REG[x["c"]] = dict(lp=f"https://pncp.gov.br/app/editais/{lk(x['c'])}", ld=d.get("linkSistemaOrigem") or "", mun=e["municipio_nome"], uf=e["uf"], org=e["orgao_nome"],
+                       un=u.get("nomeUnidade") or "", mod=d.get("modalidadeNome") or e.get("modalidade_licitacao_nome") or "", num=f"{d.get('numeroCompra') or ''}/{d.get('anoCompra') or ''}".strip("/"),
+                       disp=d.get("modoDisputaNome") or "", srp=bool(d.get("srp")), proc=d.get("processo") or "", v=x["v"] or 0, m=x["m"], cat=NOME[x["k"]],
+                       ab=(d.get("dataAberturaProposta") or e.get("data_inicio_vigencia") or "")[:16], fe=e["data_fim_vigencia"][:16], km=km(e.get("codigo_ibge")),
+                       plat=d.get("usuarioNome") or "", obj=" ".join(x["ob"].split()), nova=x["nova"],
+                       it=[[i.get("quantidade"), i.get("unidadeMedida") or "", " ".join((i.get("descricao") or "").split())[:160], i.get("valorUnitarioEstimado"), i.get("valorTotal")] for i in x["it"][:12]], nit=len(x["it"]))
+json.dump({"gerado": T.strftime("%Y-%m-%dT%H:%M"), "reg": REG, "palavras": [[ROT[k], sorted(set(PAL.get(k, [])) & set(REG), key=lambda c: REG[c]["fe"])] for k in TERMOS],
+           "temas": [[g, [x["c"] for x in L]] for g, L in G.items()]}, open(os.path.join(OUT, "mensagens.json"), "w"), ensure_ascii=False)
 open(os.path.join(OUT, "palavras.txt"), "w").write("\n\n".join(out) + "\n")
 
 print(f"{len(X)} abertas no foco · {len(N)} novas · {len(F)} fecham até amanhã")
