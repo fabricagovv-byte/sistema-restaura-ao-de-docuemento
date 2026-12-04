@@ -3,19 +3,21 @@ em relação aos relatórios anteriores e gera 2 textos de WhatsApp:
   varredura.txt   -> novas (com valor, itens, distância, links) + as que fecham até amanhã
   palavras.txt    -> 1 mensagem COMPLETA por palavra-chave (todas as licitações, itens, datas, plataforma, links)
   mensagens.txt   -> 9 mensagens por tema (digitalização, GED, UST, PF, sprint, desenvolvimento, sustentação, manutenção, TIC)
-Uso: python3 varredura_rapida.py PASTA_SAIDA [relatorios_anteriores.txt ...]"""
+Uso: python3 varredura_rapida.py PASTA_SAIDA [relatorios_anteriores.txt ...]
+Varredura TOTAL (todas as cidades): TODAS=todas.json (de todas_abertas.py) python3 varredura_rapida.py PASTA_SAIDA ...
+  -> usa todas as licitações abertas do Brasil; lê os itens das candidatas (UST/PF/Sprint aparecem nos itens)."""
 import csv, glob, json, math, os, re, subprocess, sys, unicodedata, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from categorias_ti import categoria, metricas  # noqa: E402
+from categorias_ti import candidata, categoria, metricas  # noqa: E402
 
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 ANTES = set(re.findall(r"editais/(\d+/\d+/\d+)", "".join(open(f).read() for f in sys.argv[2:] if os.path.exists(f))))
 TERMOS = ["digitalizacao", "gestao documental", "gestao eletronica de documentos", "ponto de funcao", "unidade de servico tecnico", "fabrica de software",
-          "desenvolvimento de software", "sustentacao de sistemas", "manutencao de sistemas", "locacao de sistema", "locacao de software", "service desk", "sprint"]
+          "desenvolvimento de software", "sustentacao de sistemas", "manutencao de sistemas", "locacao de sistema", "locacao de software", "service desk", "sprint", "software de saude"]
 RUIDO = re.compile(r"rede privada de dados|netbackup|veritas|backup|link de (dados|internet)|telefonia", re.I)
 NOME = {"doc": "Digitalização/GED", "ust": "UST/PF", "dev": "Desenvolvimento", "sus": "Sustentação", "tic": "TI"}
 T = datetime.now(timezone.utc) - timedelta(hours=3); AGORA = T.strftime("%Y-%m-%dT%H:%M"); AMANHA = (T + timedelta(days=1)).strftime("%Y-%m-%d")
@@ -34,17 +36,6 @@ def buscar(t):
     return f
 
 
-E = {}; PAL = {}
-for termo, f in zip(TERMOS, ThreadPoolExecutor(13).map(buscar, TERMOS)):
-    for linha in open(f):
-        try:
-            e = json.loads(linha)
-        except Exception:  # noqa: BLE001
-            continue
-        if (e.get("data_fim_vigencia") or "")[:16] > AGORA and (k := categoria(e.get("description") or "")) and not RUIDO.search(e.get("description") or ""):
-            E[e["numero_controle_pncp"]] = (k, e); PAL.setdefault(termo, []).append(e["numero_controle_pncp"])
-
-
 def get(u):
     for _ in range(3):
         try:
@@ -59,7 +50,43 @@ def det(c):
     return c, get(f"{b}/consulta/v1/orgaos/{cnpj}/compras/{a}/{s}") or {}, get(f"{b}/pncp/v1/orgaos/{cnpj}/compras/{a}/{s}/itens?pagina=1&tamanhoPagina=500") or []
 
 
-D = {c: (d, it) for c, d, it in ThreadPoolExecutor(10).map(det, E)}
+RX_PAL = {"digitalizacao": r"digitaliz|microfilm", "gestao documental": r"gestao documental|gestao de documentos", "gestao eletronica de documentos": r"gestao eletronica de documentos|\bged\b|gerenciamento eletronico de documentos",
+          "ponto de funcao": r"pontos? de funcao|\bpf\b", "unidade de servico tecnico": r"unidades? de servicos? tecnicos?|\bust\b", "fabrica de software": r"fabrica de software",
+          "desenvolvimento de software": r"desenvolvimento de (software|sistemas?|aplicativ|solu)", "sustentacao de sistemas": r"sustentacao", "manutencao de sistemas": r"manutenc[a-z]* (corretiva|evolutiva|adaptativa|de (software|sistemas?))|manutencao e suporte",
+          "locacao de sistema": r"locacao de (sistemas?|licenc)|licenciamento de uso", "locacao de software": r"locacao de (software|programas)|cessao (temporaria )?de (direito|uso)", "service desk": r"service ?desk|help ?desk|central de servicos",
+          "sprint": r"\bsprints?\b|scrum", "software de saude": r"(saude|prontuario|e-?sus|hospital|ubs\b|regulacao).{0,80}(sistema|software|solucao)|(sistema|software|solucao).{0,80}(saude|prontuario|e-?sus|hospital)"}
+TODAS = os.environ.get("TODAS")
+E = {}; PAL = {}; D = {}
+if TODAS:
+    UFC = dict(zip("11 12 13 14 15 16 17 21 22 23 24 25 26 27 28 29 31 32 33 35 41 42 43 50 51 52 53".split(), "RO AC AM RR PA AP TO MA PI CE RN PB PE AL SE BA MG ES RJ SP PR SC RS MS MT GO DF".split()))
+    IBGE = {(nm(r[1]), UFC.get(r[5], "")): r[0] for r in csv.reader(open(os.path.join(AQUI, "..", "painel-estatico", "geo", "municipios.csv"))) if r[0].isdigit()}
+    CAND = {}
+    for r in json.load(open(TODAS))["registros"]:
+        ob = r[8] or ""
+        if (r[7] or "")[:16] > AGORA and not RUIDO.search(ob) and candidata(ob):
+            CAND[r[0]] = {"numero_controle_pncp": r[0], "description": ob, "orgao_nome": r[1], "municipio_nome": r[2], "uf": r[3], "modalidade_licitacao_nome": r[4],
+                          "data_fim_vigencia": r[7], "data_inicio_vigencia": r[12] if len(r) > 12 else "", "codigo_ibge": IBGE.get((nm(r[2]), r[3]))}
+    print(f"varredura total: {len(CAND)} candidatas; lendo os itens…", flush=True)
+    D = {c: (d, it) for c, d, it in ThreadPoolExecutor(12).map(det, CAND)}
+    for c, e in CAND.items():
+        d, it = D[c]; itx = " ".join(i.get("descricao") or "" for i in it)
+        if (k := categoria(e["description"], itx)):
+            E[c] = (k, e)
+            alvo = nm(e["description"] + " " + itx)
+            for termo, rx in RX_PAL.items():
+                if re.search(rx, alvo): PAL.setdefault(termo, []).append(c)
+else:
+    for termo, f in zip(TERMOS, ThreadPoolExecutor(14).map(buscar, TERMOS)):
+        for linha in open(f):
+            try:
+                e = json.loads(linha)
+            except Exception:  # noqa: BLE001
+                continue
+            if (e.get("data_fim_vigencia") or "")[:16] > AGORA and (k := categoria(e.get("description") or "")) and not RUIDO.search(e.get("description") or ""):
+                E[e["numero_controle_pncp"]] = (k, e); PAL.setdefault(termo, []).append(e["numero_controle_pncp"])
+
+
+D = D or {c: (d, it) for c, d, it in ThreadPoolExecutor(10).map(det, E)}
 GEO = {r[0]: (float(r[2]), float(r[3])) for r in csv.reader(open(os.path.join(AQUI, "..", "painel-estatico", "geo", "municipios.csv"))) if r[0].isdigit()}
 
 
@@ -134,7 +161,7 @@ open(os.path.join(OUT, "mensagens.txt"), "w").write("\n\n".join(out) + "\n")
 ROT = {"digitalizacao": "DIGITALIZAÇÃO", "gestao documental": "GESTÃO DOCUMENTAL", "gestao eletronica de documentos": "GED – GESTÃO ELETRÔNICA DE DOCUMENTOS",
        "ponto de funcao": "PONTO DE FUNÇÃO (PF)", "unidade de servico tecnico": "UST – UNIDADE DE SERVIÇO TÉCNICO", "fabrica de software": "FÁBRICA DE SOFTWARE",
        "desenvolvimento de software": "DESENVOLVIMENTO DE SOFTWARE", "sustentacao de sistemas": "SUSTENTAÇÃO DE SISTEMAS", "manutencao de sistemas": "MANUTENÇÃO DE SISTEMAS",
-       "locacao de sistema": "LOCAÇÃO DE SISTEMA", "locacao de software": "LOCAÇÃO DE SOFTWARE", "service desk": "SERVICE DESK", "sprint": "SPRINT"}
+       "locacao de sistema": "LOCAÇÃO DE SISTEMA", "locacao de software": "LOCAÇÃO DE SOFTWARE", "service desk": "SERVICE DESK", "sprint": "SPRINT", "software de saude": "SOFTWARE DE SAÚDE"}
 PX = {x["c"]: x for x in X}
 dt = lambda s: f"{s[8:10]}/{s[5:7]}/{s[:4]} {s[11:16]}" if s else "NÃO INFORMADO"  # noqa: E731
 out = []
