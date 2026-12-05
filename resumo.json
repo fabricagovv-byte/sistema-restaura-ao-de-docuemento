@@ -1,0 +1,83 @@
+{
+ "inicio": "2026-12-05T08:07:20.149665",
+ "execucao": "47497303325",
+ "passos": {
+  "ibge": 5571,
+  "pncp_propostas_abertas": {
+   "status": "parcial",
+   "lidos": 10951,
+   "novos": 10951,
+   "atualizados": 0,
+   "chamadas": 226,
+   "mensagem": "interrompida pelo limite de tempo da coleta"
+  },
+  "pncp_publicados_e_alterados": {
+   "status": "parcial",
+   "lidos": 1301,
+   "novos": 1301,
+   "atualizados": 0,
+   "chamadas": 28,
+   "mensagem": "interrompida pelo limite de tempo da coleta"
+  },
+  "pncp_pregoes_30_dias": {
+   "status": "parcial",
+   "lidos": 3201,
+   "novos": 3042,
+   "atualizados": 0,
+   "chamadas": 67,
+   "mensagem": "interrompida pelo limite de tempo da coleta"
+  },
+  "comprasgov": {
+   "status": "ok",
+   "lidos": 6614,
+   "novos": 6225,
+   "atualizados": 2,
+   "chamadas": 24,
+   "mensagem": null
+  },
+  "pacote_anterior": {
+   "editais": 10150,
+   "documentos": 2736,
+   "textos": 1343
+  },
+  "documentos_relevantes": {
+   "editais": 120,
+   "itens": 1040,
+   "documentos": 492,
+   "baixados": 491,
+   "falhas": []
+  },
+  "itens_e_documentos_listados": {
+   "alvo": 742,
+   "com_indicio": 185,
+   "ja_detalhados": 696,
+   "detalhados": 46,
+   "itens": 177,
+   "documentos": 127,
+   "falhas": 0
+  },
+  "itens_de_todos_os_editais": {
+   "sem_itens": 4017,
+   "alvo": 603,
+   "lidos": 603,
+   "itens": 8525,
+   "viraram_ti_ou_documental": 9,
+   "falhas": 0,
+   "restam": 0
+  },
+  "querido_diario": {
+   "status": "ok",
+   "lidos": 225257,
+   "novos": 8175,
+   "atualizados": 6309,
+   "chamadas": 691,
+   "mensagem": null
+  }
+ },
+ "orcamento_minutos": 280.0,
+ "fim": "2026-12-05T12:16:51.681855",
+ "editais_exportados": 29694,
+ "editais_detalhados": 10841,
+ "municipios": 5571,
+ "exportado_em": "2026-12-05T12:19:28.525375"
+}
