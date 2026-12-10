@@ -162,7 +162,7 @@
 
 **20. Belém/PA, Secretaria De Estado De Educacao**: **valor sigiloso/não informado** · fecha **08/06 11:00**
   Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende serviço especializado de suporte técnico avançado (fixo mensal) e s… _(customização/desenvolvimento contínuo + suporte fixo mensal)_
-  - 1 1: Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende se… (None/un · total None)
+  - 1 1: Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende se… (R$ 1,00/un · total R$ 1,00)
   🔗 https://pncp.gov.br/app/editais/05054937000163/2026/41
 
 **21. Palmas/TO, Secretaria Da Fazenda**: **valor sigiloso/não informado** · fecha **16/12 09:00**
@@ -244,15 +244,15 @@
 
 **3. Fazenda Rio Grande/PR, Municipio De Fazenda Rio Grande**: **R$ 5.510.670** · fecha **11/01 09:00**
   Contratação de empresa especializada para fornecimento de solução de Tecnologia da Informação e Comunicação (TIC) em modalidade XaaS (Tudo como Serviç… _(digitalização + indexação + OCR)_
-  - 4.000.000 unidade: Higienização de Documentação Arquivístico / Acervo Bibliográfico Higienização de Docu… (None/un · total R$ 360.000,00)
-  - 2.000.000 unidade: Serviços de Digitalização / Indexação de Documentos Serviços de Digitalização / Index… (None/un · total R$ 740.000,00)
+  - 4.000.000 unidade: Higienização de Documentação Arquivístico / Acervo Bibliográfico Higienização de Docu… (R$ 0,09/un · total R$ 360.000,00)
+  - 2.000.000 unidade: Serviços de Digitalização / Indexação de Documentos Serviços de Digitalização / Index… (R$ 0,37/un · total R$ 740.000,00)
   - _+13 outros itens no edital_
   🔗 https://pncp.gov.br/app/editais/95422986000102/2026/340
 
 **4. Fazenda Rio Grande/PR, Municipio De Fazenda Rio Grande**: **R$ 5.510.670** · fecha **11/01 09:00**
   Contratação de empresa especializada para fornecimento de solução de Tecnologia da Informação e Comunicação (TIC) em modalidade XaaS (Tudo como Serviç… _(digitalização + indexação + OCR)_
-  - 4.000.000 unidade: Higienização de Documentação Arquivístico / Acervo Bibliográfico Higienização de Docu… (None/un · total R$ 360.000,00)
-  - 2.000.000 unidade: Serviços de Digitalização / Indexação de Documentos Serviços de Digitalização / Index… (None/un · total R$ 740.000,00)
+  - 4.000.000 unidade: Higienização de Documentação Arquivístico / Acervo Bibliográfico Higienização de Docu… (R$ 0,09/un · total R$ 360.000,00)
+  - 2.000.000 unidade: Serviços de Digitalização / Indexação de Documentos Serviços de Digitalização / Index… (R$ 0,37/un · total R$ 740.000,00)
   - _+13 outros itens no edital_
   🔗 https://pncp.gov.br/app/editais/95422986000102/2026/339
 
@@ -288,7 +288,7 @@
   - 26.964 unidade: Tratamento e digitalização de ampliações fotográficas, com catalogação, TIFF e PNG, p… (R$ 12,74/un · total R$ 343.521,36)
   - 9.167 unidade: Tratamento e digitalização de negativos e diapositivos 35 mm, com catalogação, TIFF e… (R$ 21,74/un · total R$ 199.290,58)
   - 950 unidade: Tratamento e digitalização de folhas de contato, em PNG sem perda, por unidade aceita (R$ 16,10/un · total R$ 15.295,00)
-  - 270.000 unidade: Tratamento e digitalização dos prontuários de RH (aprox. 3.500 dossiês), com PDF/A as… (None/un · total R$ 81.000,00)
+  - 270.000 unidade: Tratamento e digitalização dos prontuários de RH (aprox. 3.500 dossiês), com PDF/A as… (R$ 0,30/un · total R$ 81.000,00)
   - _+7 outros itens no edital_
   🔗 https://pncp.gov.br/app/editais/43307008000108/2026/49
 
@@ -331,8 +331,8 @@
   - 12 unidade: Documento - guarda / transporte Documento - guarda / transporte (R$ 14.135,00/un · total R$ 169.620,00)
   - 5.500 unidade: Caixa Arquivo características adicionais: com dados de identificacao do produto a mar… (R$ 11,00/un · total R$ 60.500,00)
   - 1 unidade: Veículo Transporte capacidade transporte passageiros: 16, características adicionais:… (R$ 3.300,00/un · total R$ 3.300,00)
-  - 17.481 unidade: Serviços de digitalização / indexação de documentos Serviços de digitalização / index… (None/un · total R$ 20.103,15)
-  - 17.481 unidade: Emissão de certificado digital a3, sem token pessoa jurídica Emissão de certificado d… (None/un · total R$ 20.627,58)
+  - 17.481 unidade: Serviços de digitalização / indexação de documentos Serviços de digitalização / index… (R$ 1,15/un · total R$ 20.103,15)
+  - 17.481 unidade: Emissão de certificado digital a3, sem token pessoa jurídica Emissão de certificado d… (R$ 1,18/un · total R$ 20.627,58)
   - 12 unidade: "Software" aplicação: informática, tipo: client server suite, características adicion… (R$ 1.233,33/un · total R$ 14.799,96)
   🔗 https://pncp.gov.br/app/editais/03979572000152/2026/37
 
@@ -395,8 +395,8 @@
 
 **21. Brejo dos Santos/PB, Municipio De Brejo Dos Santos**: **R$ 217.880** · fecha **14/09 00:00**
   [Portal de Compras Públicas] - CREDENCIAMENTO ELETRÔNICO DE PESSOAS JURÍDICAS PARA A PRESTAÇÃO DE SERVIÇOS GRÁFICOS EM GERAL, DESTINADOS AO ATENDIMENT…
-  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A3 (None/un · total R$ 12.200,00)
-  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A4 (None/un · total R$ 12.200,00)
+  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A3 (R$ 1,22/un · total R$ 12.200,00)
+  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A4 (R$ 1,22/un · total R$ 12.200,00)
   - _+29 outros itens no edital_
   🔗 https://pncp.gov.br/app/editais/09164716000107/2026/43
 
@@ -407,21 +407,21 @@
 
 **23. Campo Grande/MS, Justica Federal De Primeira Instancia**: **R$ 180.363** · fecha **16/12 11:00**
   O objeto da presente licitação é a escolha da proposta mais vantajosa para a prestação de serviços de gestão documental de processos judiciais e docum…
-  - 480.000 unidade: Serviços de Digitalização / Indexação de Documentos Retirada, análise, separação, for… (None/un · total R$ 96.000,00)
-  - 480.000 unidade: Serviços de Digitalização / Indexação de Documentos Digitalização das pastas/processo… (None/un · total R$ 48.000,00)
-  - 13.500 unidade: Serviços de Digitalização / Indexação de Documentos Fragmentação dos documentos após … (None/un · total R$ 17.010,00)
-  - 30.000 unidade: Serviços de Digitalização / Indexação de Documentos Retirada, limpeza, higienização, … (None/un · total R$ 19.200,00)
-  - 300 unidade: Serviços de Digitalização / Indexação de Documentos Digitalização com scanner planetá… (None/un · total R$ 153,00)
+  - 480.000 unidade: Serviços de Digitalização / Indexação de Documentos Retirada, análise, separação, for… (R$ 0,20/un · total R$ 96.000,00)
+  - 480.000 unidade: Serviços de Digitalização / Indexação de Documentos Digitalização das pastas/processo… (R$ 0,10/un · total R$ 48.000,00)
+  - 13.500 unidade: Serviços de Digitalização / Indexação de Documentos Fragmentação dos documentos após … (R$ 1,26/un · total R$ 17.010,00)
+  - 30.000 unidade: Serviços de Digitalização / Indexação de Documentos Retirada, limpeza, higienização, … (R$ 0,64/un · total R$ 19.200,00)
+  - 300 unidade: Serviços de Digitalização / Indexação de Documentos Digitalização com scanner planetá… (R$ 0,51/un · total R$ 153,00)
   🔗 https://pncp.gov.br/app/editais/00508903000188/2026/2325
 
 **24. Brasília/DF, Conselho Federal De Biologia**: **R$ 145.000** · fecha **29/12 08:59**
   Contratação de empresa especializada para a prestação de serviços de digitalização de documentos, com certificação digital no padrão da Infraestrutura…
-  - 500.000 unidade: SERVIÇOS DE DIGITALIZAÇÃO / INDEXAÇÃO DE DOCUMENTOS SERVIÇOS DE DIGITALIZAÇÃO / INDEX… (None/un · total R$ 145.000,00)
+  - 500.000 unidade: SERVIÇOS DE DIGITALIZAÇÃO / INDEXAÇÃO DE DOCUMENTOS SERVIÇOS DE DIGITALIZAÇÃO / INDEX… (R$ 0,29/un · total R$ 145.000,00)
   🔗 https://pncp.gov.br/app/editais/00720532000101/2026/30
 
 **25. Paraguaçu/MG, Camara Municipal De Paraguacu**: **R$ 57.288** · fecha **11/12 13:00** ⚠️ AMANHÃ
   Contratação de empresa especializada para a prestação de serviços técnicos de organização física e digital do acervo documental da Câmara Municipal de…
-  - 151.280 unidade: Digitalização, organização digital e indexação do acervo documental: digitalização de… (None/un · total R$ 34.794,40)
+  - 151.280 unidade: Digitalização, organização digital e indexação do acervo documental: digitalização de… (R$ 0,23/un · total R$ 34.794,40)
   - 450 unidade: Organização e preparação do acervo físico: organização, classificação e acondicioname… (R$ 27,43/un · total R$ 12.343,50)
   - 1 serviço: Elaboração de proposta de Plano de Classificação Documental e de Tabela de Temporalid… (R$ 10.150,00/un · total R$ 10.150,00)
   🔗 https://pncp.gov.br/app/editais/07480746000199/2026/17
@@ -438,12 +438,12 @@
 
 **28. Mogi Mirim/SP, Municipio De Mogi-Mirim**: **R$ 10.400** · fecha **11/12 08:00** ⚠️ AMANHÃ
   Contratação de empresa especializada para prestação de serviços de digitalização documentos históricos CEDOCH para proteger documentos frágeis e antig…
-  - 40.000 unidade: Serviços de digitalização / indexação de documentos JORNAIS ENCADERNADOS: “A Comarca”… (None/un · total R$ 10.400,00)
+  - 40.000 unidade: Serviços de digitalização / indexação de documentos JORNAIS ENCADERNADOS: “A Comarca”… (R$ 0,26/un · total R$ 10.400,00)
   🔗 https://pncp.gov.br/app/editais/45332095000189/2026/201
 
 **29. Brumado/BA, Municipio De Brumado**: **valor sigiloso/não informado** · fecha **28/04 00:00**
   Credenciamento de empresa(s) especializada(s) na prestação de serviços técnicos de captação de recursos, elaboração de projetos culturais e gestão doc…
-  - 1 un: Credenciamento de empresa(s) especializada(s) na prestação de serviços técnicos de ca… (None/un · total None)
+  - 1 un: Credenciamento de empresa(s) especializada(s) na prestação de serviços técnicos de ca… (R$ 0,15/un · total R$ 0,15)
   🔗 https://pncp.gov.br/app/editais/14105704000133/2026/58
 
 **30. Fortaleza/CE, Estado Do Ceara**: **valor sigiloso/não informado** · fecha **18/12 09:00**
