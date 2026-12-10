@@ -284,3 +284,123 @@
 - DA PROVA DE CONCEITO (2).pdf: https://pncp.gov.br/pncp-api/v1/orgaos/01674973000179/compras/2026/39/arquivos/11
 - EDITAL - PE 045-2026 - 2 RETIFICACAO (Certame 22-12-2026).pd: https://pncp.gov.br/pncp-api/v1/orgaos/01674973000179/compras/2026/39/arquivos/12
 
+**41. Brasília/DF, Ministerio De Minas E Energia**: R$ 2,52 mi, fecha 15/12
+- Edital: https://pncp.gov.br/app/editais/37115383000153/2026/172
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=32000405003432026
+- SEI_48340.004981_2026_87.zip: https://pncp.gov.br/pncp-api/v1/orgaos/37115383000153/compras/2026/172/arquivos/1
+- Pllanilhas_de_Custo_e_Formacao_de_Precos__.xlsx: https://pncp.gov.br/pncp-api/v1/orgaos/37115383000153/compras/2026/172/arquivos/2
+- 26/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/37115383000153/compras/2026/172/arquivos/3
+- 41/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/37115383000153/compras/2026/172/arquivos/4
+- IMR_Gestao_Documental_COMPLETO.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/37115383000153/compras/2026/172/arquivos/5
+- 64/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/37115383000153/compras/2026/172/arquivos/6
+
+**42. Aracaju/SE, Tribunal Superior Eleitoral**: R$ 2,00 mi, fecha 22/12
+- Edital: https://pncp.gov.br/app/editais/00509018000113/2026/2689
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07001205001552026
+- TRE-PE-155-2026-Edital_de_Procedimento_Licitatorio.zip: https://pncp.gov.br/pncp-api/v1/orgaos/00509018000113/compras/2026/2689/arquivos/1
+
+**43. Brasília/DF, Ministerio Publico Da Uniao**: R$ 919.003, fecha 09/04
+- Edital: https://pncp.gov.br/app/editais/26989715000102/2027/9
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20010005000082027
+- EDITAL - TR-53-2026 Servicos de tratamento de acervo.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2027/9/arquivos/1
+- ETP - ASSAPCON_SA - PGR-00491859_2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2027/9/arquivos/2
+
+**44. Brasília/DF, Ministerio Publico Da Uniao**: R$ 668.217, fecha 15/04
+- Edital: https://pncp.gov.br/app/editais/26989715000102/2026/2054
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=20010005001582026
+- EDITAL - TR-53-2026 Servicos de tratamento de acervo.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1
+
+**45. Campo Grande/MS, Inst. Nac. Colon. Reforma Agraria - Incra**: R$ 782.694, fecha 18/12
+- Edital: https://pncp.gov.br/app/editais/03204421000122/2026/326
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=37305805000282026
+- LICITACAO_PREGAO_ARQUIVO_FISICO_INCRA_MS (1).zip: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/1
+- 16/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/2
+- 23/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/3
+- 1/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/4
+- NOVO TR ARQUIVO FISICO PADRAO AGU.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/5
+- NOVO TR ARQUIVO FISICO PADRAO AGU.pdf-01122026-112909.zip: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/6
+- NOVO TR ARQUIVO FISICO PADRAO AGU.pdf-01122026-114309.zip: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/7
+- NOVO TR ARQUIVO FISICO PADRAO AGU.pdf-01122026-115011.zip: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/8
+- NOVO ETP ARQUIVO FISICO PADRAO AGU.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/9
+- NOVO MINUTA DE CONTRATO ARQUIVO FISICO PADRAO AGU.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/10
+- NOVA ATA DE REG ARQUIVO FISICO PADRAO AGU.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/11
+- 5/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/12
+- 11/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/03204421000122/compras/2026/326/arquivos/13
+
+**46. Rio de Janeiro/RJ, Fundacao Oswaldo Cruz**: R$ 491.257, fecha 12/01
+- Edital: https://pncp.gov.br/app/editais/33781055000135/2026/2101
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=25443105001752026
+- SEI_6945754_Autorizacao_de_Contratacao.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/1
+- CHECK-LIST_VISTORIA_TECNICA_ANEXO_ETP.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/2
+- Modelo_de_Proposta.xls: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/3
+- Fotos do arquivo atual.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/4
+- 26/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/5
+- INSTRUMENTO DE MEDICAO DE RESULTADO.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/6
+- 31/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/7
+- Termo_de_Ciencia_e_Concordancia.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/8
+- CHECK_LIST_DE_VISTORIA_TECNICA_ com data.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/9
+- Modelo de Proposta.zip: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/10
+- SEI_6912362_Minuta_de_Contrato (1).pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/11
+- 6/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/33781055000135/compras/2026/2101/arquivos/12
+
+**47. São Paulo/SP, Universidade Estadual Paulista Julio De Mesqu**: R$ 226.666, fecha 11/12
+- Edital: https://pncp.gov.br/app/editais/48031918000124/2026/3602
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=10230105006602026
+- Divulgacao Edital.zip: https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3602/arquivos/1
+- 401/2026.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/48031918000124/compras/2026/3602/arquivos/2
+
+**48. Aquiraz/CE, Municipio De Aquiraz - Camara Municipal**: R$ 237.160, fecha 23/12
+- Edital: https://pncp.gov.br/app/editais/00133185000102/2026/30
+- Portal de disputa: http://precodereferencia.m2atecnologia.com.br/c/qHS1amdiTwKc73F_RiLZ_Q.GdM-j44IMKj2/
+- Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/1
+- Estudo Técnico Preliminar: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/4
+- Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/5
+- Minuta de contrato: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/6
+- Termo de referência: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/7
+
+**49. Rio Branco/AC, Secretaria De Estado De Industria, Ciencia E **: sigiloso, fecha 23/12
+- Edital: https://pncp.gov.br/app/editais/16958425000148/2026/110
+- Portal de disputa: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/landing?destino=acompanhamento-compra&compra=92799605900762026
+- 92799605900762026002: https://pncp.gov.br/pncp-api/v1/orgaos/16958425000148/compras/2026/110/arquivos/3
+
+**50. Sabinópolis/MG, Municipio De Sabinopolis**: R$ 35.942, fecha 15/12
+- Edital: https://pncp.gov.br/app/editais/18307454000175/2026/135
+- Portal de disputa: https://app2.licitardigital.com.br/pesquisa/120662
+- EDITAL_CONC_ELETR_08_2026_ASSESSORIA_PATR_CULTURAL.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/18307454000175/compras/2026/135/arquivos/1
+- TRVALOR_MEDIO.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/18307454000175/compras/2026/135/arquivos/2
+
+**51. Piraí/RJ, Camara Municipal De Pirai**: R$ 34.200, fecha 14/12
+- Edital: https://pncp.gov.br/app/editais/28084705000153/2026/56
+- Portal de disputa: https://bnccompras.com/Process/ProcessView?param1=[gkz]6taOYN4guCFqhbNV_Av5Mka/HINEYtkXPUxom7Xe04gm2w7nT7flo9XbDIAbwyIK/lSwRnH_90QXaN_VeUpJ8YLdJT_lQpprvwfbGWlyySM=
+- EDITAL_PE_04_2026__TRATAMENTO_DOCUMENTAL: https://pncp.gov.br/pncp-api/v1/orgaos/28084705000153/compras/2026/56/arquivos/1
+- ESTUDO_TCNICO_PRELIMINAR: https://pncp.gov.br/pncp-api/v1/orgaos/28084705000153/compras/2026/56/arquivos/2
+
+**52. Santa Rita/PB, Iprev - Instituto De Previdencia Do Municipio**: sigiloso, fecha 14/12
+- Edital: https://pncp.gov.br/app/editais/08608754000130/2026/3
+- Aviso de Contratacao Direta: https://pncp.gov.br/pncp-api/v1/orgaos/08608754000130/compras/2026/3/arquivos/1
+
+**53. Tarumã/SP, Municipio De Taruma**: R$ 157.711, fecha 23/12
+- Edital: https://pncp.gov.br/app/editais/64614449000122/2026/4106
+- 661567b860514aff94560ce74d40f926EditalSistemadeGestaoDocumen: https://pncp.gov.br/pncp-api/v1/orgaos/64614449000122/compras/2026/4106/arquivos/1
+
+**54. São Joaquim da Barra/SP, Camara Municipal De Sao Joaquim Da Barra**: R$ 100.553, fecha 21/12
+- Edital: https://pncp.gov.br/app/editais/68326016000122/2026/26
+- Portal de disputa: https://bllcompras.com/Process/ProcessView?param1=[gkz]uIdrpZ7AZkdGoEoGLkca9g1ZzeeiLfHtMIXbGG__BPBpP2SbiqZdZ4zsNF4228Tjpj_JEGiG/D6h1afPPicp7RCoYL9iztUpIxfoSI9QsGQ=
+- EDITAL_PREGO_ELETRNICO_004__2026__CONTRATAO_DE_EMPRESA_PARA_: https://pncp.gov.br/pncp-api/v1/orgaos/68326016000122/compras/2026/26/arquivos/1
+
+**55. Rio Branco/AC, Estado Do Acre**: R$ 614.173, fecha 17/03
+- Edital: https://pncp.gov.br/app/editais/63606479000124/2026/440
+- Portal de disputa: http://licitacao.ac.gov.br
+- Minuta de Termo de Referencia N 702025SEICT: https://pncp.gov.br/pncp-api/v1/orgaos/63606479000124/compras/2026/440/arquivos/1
+- TERMO DE REFERENCIA N 202026SEICT COMPRAC: https://pncp.gov.br/pncp-api/v1/orgaos/63606479000124/compras/2026/440/arquivos/2
+- ESTUDO TECNICO PRELIMINAR DA CONTRATACAO N 00178533482025SEI: https://pncp.gov.br/pncp-api/v1/orgaos/63606479000124/compras/2026/440/arquivos/3
+- Mapa de Risco: https://pncp.gov.br/pncp-api/v1/orgaos/63606479000124/compras/2026/440/arquivos/4
+- DOCUMENTO DE OFICIALIZACAO DA DEMANDA DOD: https://pncp.gov.br/pncp-api/v1/orgaos/63606479000124/compras/2026/440/arquivos/5
+- EDITAL DE CHAMAMENTO PUBLICO N 0012026: https://pncp.gov.br/pncp-api/v1/orgaos/63606479000124/compras/2026/440/arquivos/6
+
+**56. Novo Hamburgo/RS, Consorcio Publico Da Associacao Dos Municipio**: R$ 14,33 mi, fecha 02/01
+- Edital: https://pncp.gov.br/app/editais/26646188000133/2025/23
+- Portal de disputa: https://portal.tce.rs.gov.br/aplicprod/f?p=50500:10:::NO:10:P10_ID_LICITACAO,P10_PAG_RETORNO,F50500_CD_ORGAO:1470802,14,88375&cs=1hNOyeLrrEv9yFn-1QdY79MWpTnM
+- Edital Credenciamento 03.2025.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/26646188000133/compras/2025/23/arquivos/1
+- ETP Credenciamento 03.2025 At..pdf: https://pncp.gov.br/pncp-api/v1/orgaos/26646188000133/compras/2025/23/arquivos/2
+- Aviso Credenciamento 03.2025.pdf: https://pncp.gov.br/pncp-api/v1/orgaos/26646188000133/compras/2025/23/arquivos/3
