@@ -160,9 +160,9 @@
   - 100 hora: Serviços de Consultoria em Tecnologia da Informação e Comunicação (TIC) Serviços de C… (R$ 498,00/un · total R$ 49.800,00)
   🔗 https://pncp.gov.br/app/editais/05955085000185/2026/100
 
-**20. Belém/PA, Secretaria De Estado De Educacao**: **R$ 1** · fecha **08/06 11:00**
+**20. Belém/PA, Secretaria De Estado De Educacao**: **valor sigiloso/não informado** · fecha **08/06 11:00**
   Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende serviço especializado de suporte técnico avançado (fixo mensal) e s… _(customização/desenvolvimento contínuo + suporte fixo mensal)_
-  - 1 1: Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende se… (R$ 1,00/un · total R$ 1,00)
+  - 1 1: Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende se… (None/un · total None)
   🔗 https://pncp.gov.br/app/editais/05054937000163/2026/41
 
 **21. Palmas/TO, Secretaria Da Fazenda**: **valor sigiloso/não informado** · fecha **16/12 09:00**
@@ -331,8 +331,8 @@
   - 12 unidade: Documento - guarda / transporte Documento - guarda / transporte (R$ 14.135,00/un · total R$ 169.620,00)
   - 5.500 unidade: Caixa Arquivo características adicionais: com dados de identificacao do produto a mar… (R$ 11,00/un · total R$ 60.500,00)
   - 1 unidade: Veículo Transporte capacidade transporte passageiros: 16, características adicionais:… (R$ 3.300,00/un · total R$ 3.300,00)
-  - 17.481 unidade: Serviços de digitalização / indexação de documentos Serviços de digitalização / index… (R$ 1,15/un · total R$ 20.103,15)
-  - 17.481 unidade: Emissão de certificado digital a3, sem token pessoa jurídica Emissão de certificado d… (R$ 1,18/un · total R$ 20.627,58)
+  - 17.481 unidade: Serviços de digitalização / indexação de documentos Serviços de digitalização / index… (None/un · total R$ 20.103,15)
+  - 17.481 unidade: Emissão de certificado digital a3, sem token pessoa jurídica Emissão de certificado d… (None/un · total R$ 20.627,58)
   - 12 unidade: "Software" aplicação: informática, tipo: client server suite, características adicion… (R$ 1.233,33/un · total R$ 14.799,96)
   🔗 https://pncp.gov.br/app/editais/03979572000152/2026/37
 
@@ -395,8 +395,8 @@
 
 **21. Brejo dos Santos/PB, Municipio De Brejo Dos Santos**: **R$ 217.880** · fecha **14/09 00:00**
   [Portal de Compras Públicas] - CREDENCIAMENTO ELETRÔNICO DE PESSOAS JURÍDICAS PARA A PRESTAÇÃO DE SERVIÇOS GRÁFICOS EM GERAL, DESTINADOS AO ATENDIMENT…
-  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A3 (R$ 1,22/un · total R$ 12.200,00)
-  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A4 (R$ 1,22/un · total R$ 12.200,00)
+  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A3 (None/un · total R$ 12.200,00)
+  - 10.000 unidade: DIGITALIZAÇÃO DE DOCUMENTOS TAMANHO A4 (None/un · total R$ 12.200,00)
   - _+29 outros itens no edital_
   🔗 https://pncp.gov.br/app/editais/09164716000107/2026/43
 
@@ -409,7 +409,7 @@
   O objeto da presente licitação é a escolha da proposta mais vantajosa para a prestação de serviços de gestão documental de processos judiciais e docum…
   - 480.000 unidade: Serviços de Digitalização / Indexação de Documentos Retirada, análise, separação, for… (None/un · total R$ 96.000,00)
   - 480.000 unidade: Serviços de Digitalização / Indexação de Documentos Digitalização das pastas/processo… (None/un · total R$ 48.000,00)
-  - 13.500 unidade: Serviços de Digitalização / Indexação de Documentos Fragmentação dos documentos após … (R$ 1,26/un · total R$ 17.010,00)
+  - 13.500 unidade: Serviços de Digitalização / Indexação de Documentos Fragmentação dos documentos após … (None/un · total R$ 17.010,00)
   - 30.000 unidade: Serviços de Digitalização / Indexação de Documentos Retirada, limpeza, higienização, … (None/un · total R$ 19.200,00)
   - 300 unidade: Serviços de Digitalização / Indexação de Documentos Digitalização com scanner planetá… (None/un · total R$ 153,00)
   🔗 https://pncp.gov.br/app/editais/00508903000188/2026/2325
