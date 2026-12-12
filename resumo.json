@@ -1,0 +1,83 @@
+{
+ "inicio": "2026-12-12T09:48:01.404116",
+ "execucao": "48959550224",
+ "passos": {
+  "ibge": 5571,
+  "pncp_propostas_abertas": {
+   "status": "ok",
+   "lidos": 28312,
+   "novos": 28312,
+   "atualizados": 0,
+   "chamadas": 567,
+   "mensagem": null
+  },
+  "pncp_publicados_e_alterados": {
+   "status": "ok",
+   "lidos": 34112,
+   "novos": 18866,
+   "atualizados": 0,
+   "chamadas": 701,
+   "mensagem": null
+  },
+  "pncp_pregoes_30_dias": {
+   "status": "ok",
+   "lidos": 36956,
+   "novos": 16628,
+   "atualizados": 0,
+   "chamadas": 740,
+   "mensagem": null
+  },
+  "comprasgov": {
+   "status": "ok",
+   "lidos": 4696,
+   "novos": 1327,
+   "atualizados": 19,
+   "chamadas": 21,
+   "mensagem": null
+  },
+  "pacote_anterior": {
+   "editais": 18090,
+   "documentos": 5160,
+   "textos": 2748
+  },
+  "documentos_relevantes": {
+   "editais": 120,
+   "itens": 1205,
+   "documentos": 327,
+   "baixados": 327,
+   "falhas": []
+  },
+  "itens_e_documentos_listados": {
+   "alvo": 1633,
+   "com_indicio": 458,
+   "ja_detalhados": 1574,
+   "detalhados": 59,
+   "itens": 330,
+   "documentos": 130,
+   "falhas": 0
+  },
+  "itens_de_todos_os_editais": {
+   "sem_itens": 9036,
+   "alvo": 719,
+   "lidos": 719,
+   "itens": 8322,
+   "viraram_ti_ou_documental": 4,
+   "falhas": 0,
+   "restam": 0
+  },
+  "querido_diario": {
+   "status": "ok",
+   "lidos": 221066,
+   "novos": 8041,
+   "atualizados": 4038,
+   "chamadas": 668,
+   "mensagem": null
+  }
+ },
+ "orcamento_minutos": 280.0,
+ "fim": "2026-12-12T12:51:51.445459",
+ "editais_exportados": 73174,
+ "editais_detalhados": 18895,
+ "municipios": 5571,
+ "exportado_em": "2026-12-12T12:53:30.191769"
+}

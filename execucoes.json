@@ -1,0 +1,157 @@
+[
+ {
+  "fonte": "pncp",
+  "inicio": "2026-12-12T09:48:03.517604",
+  "fim": "2026-12-12T10:26:11.995137",
+  "status": "ok",
+  "parametros": {
+   "modo": "propostas",
+   "dias": 1,
+   "modalidades": [
+    6,
+    4,
+    8,
+    7,
+    5,
+    12,
+    9,
+    1,
+    3,
+    2,
+    10,
+    11,
+    13
+   ],
+   "ufs": null,
+   "so_publicacao": false
+  },
+  "lidos": 28312,
+  "novos": 28312,
+  "atualizados": 0,
+  "erros": 0,
+  "chamadas": 567,
+  "mensagem": null
+ },
+ {
+  "fonte": "pncp",
+  "inicio": "2026-12-12T10:26:12.001410",
+  "fim": "2026-12-12T11:12:52.850125",
+  "status": "ok",
+  "parametros": {
+   "modo": "diario",
+   "dias": 3,
+   "modalidades": [
+    6,
+    4,
+    8,
+    7,
+    5,
+    12,
+    9,
+    1,
+    3,
+    2,
+    10,
+    11,
+    13
+   ],
+   "ufs": null,
+   "so_publicacao": false
+  },
+  "lidos": 34112,
+  "novos": 18866,
+  "atualizados": 0,
+  "erros": 0,
+  "chamadas": 701,
+  "mensagem": null
+ },
+ {
+  "fonte": "pncp",
+  "inicio": "2026-12-12T11:12:52.855894",
+  "fim": "2026-12-12T12:03:42.719640",
+  "status": "ok",
+  "parametros": {
+   "modo": "diario",
+   "dias": 30,
+   "modalidades": [
+    6,
+    4,
+    7,
+    5
+   ],
+   "ufs": null,
+   "so_publicacao": true
+  },
+  "lidos": 36956,
+  "novos": 16628,
+  "atualizados": 0,
+  "erros": 0,
+  "chamadas": 740,
+  "mensagem": null
+ },
+ {
+  "fonte": "comprasgov",
+  "inicio": "2026-12-12T12:03:42.725408",
+  "fim": "2026-12-12T12:04:26.188073",
+  "status": "ok",
+  "parametros": {
+   "dias": 7
+  },
+  "lidos": 4696,
+  "novos": 1327,
+  "atualizados": 19,
+  "erros": 0,
+  "chamadas": 21,
+  "mensagem": null
+ },
+ {
+  "fonte": "querido_diario",
+  "inicio": "2026-12-12T12:38:12.746408",
+  "fim": "2026-12-12T12:51:51.444241",
+  "status": "ok",
+  "parametros": {
+   "termos": [
+    "digitalização",
+    "indexação",
+    "gestão documental",
+    "fábrica de software",
+    "sustentação de sistemas",
+    "desenvolvimento de software",
+    "tratamento de dados",
+    "manutenção de software",
+    "licença de uso de software",
+    "sistema de gestão",
+    "inteligência artificial",
+    "arquivo",
+    "microfilmagem",
+    "educação a distância",
+    "EAD",
+    "plataforma educacional",
+    "pesquisa de opinião",
+    "pesquisa de satisfação",
+    "inovação",
+    "ponto de função",
+    "unidade de serviço técnico",
+    "digitalização de documentos",
+    "gestão eletrônica de documentos",
+    "digitalização de acervo",
+    "digitalização de prontuários",
+    "indexação de documentos",
+    "processamento de documentos",
+    "tratamento documental",
+    "locação de software",
+    "computação em nuvem",
+    "outsourcing",
+    "sustentação",
+    "registro de preços tecnologia"
+   ],
+   "dias": 15
+  },
+  "lidos": 221066,
+  "novos": 8041,
+  "atualizados": 4038,
+  "erros": 0,
+  "chamadas": 668,
+  "mensagem": null
+ }
+]
