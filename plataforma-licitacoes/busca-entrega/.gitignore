@@ -1,0 +1,6 @@
+# Coletas, documentos baixados e caches ficam só na máquina.
+# A revisão manual (revisao.json) e os resumos escritos à mão (resumos.json) vão para o git.
+dados/*
+!dados/revisao.json
+!dados/resumos.json
+__pycache__/
