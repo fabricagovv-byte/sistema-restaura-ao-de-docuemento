@@ -19,12 +19,12 @@ flowchart LR
 
 | Etapa | O que faz | Onde grava |
 |---|---|---|
-| `coletar` | Percorre `/api/consulta/v1/contratacoes/proposta` para cada UF e modalidade (pregão, concorrência, dispensa, credenciamento...). Guarda só as que ainda recebem proposta. Busca os itens das que parecem do ramo (cache em `itens_cache.json`). | `dados/AAAA-MM-DD_HHMM/abertas.json` |
+| `coletar` | Percorre `/api/consulta/v1/contratacoes/proposta` para cada UF e modalidade (pregão, concorrência, dispensa, credenciamento...). **Confere a coleta:** página que falha é refeita, e cada UF × modalidade tem de trazer o total que o próprio PNCP informa; o que vier incompleto é refeito até 3 vezes e, se ainda faltar, aparece em `meta.json` (`incompletas`). Busca os itens das que parecem do ramo ou têm objeto genérico (cache em `itens_cache.json`). | `dados/AAAA-MM-DD_HHMM/abertas.json` |
 | `filtrar` | Aplica `regras.py`: marca palavras-chave, métricas (UST, PF, Sprint, fixo mensal, horas técnicas), grupo e ⭐. Compara com a coleta anterior (novas, saíram, datas mudaram). | `relevantes.json`, `selecionadas.json`, `mudancas.json` |
 | `documentos` | Baixa todos os arquivos do edital no PNCP (`/pncp-api/v1/.../arquivos`). Baixa só o que falta. | `dados/docs/<data>_<cidade>-<UF>_<seq>-<ano>/` |
 | `ficha` | Atualiza os dados no PNCP, lista **todos** os itens e arquivos, extrai o texto dos documentos (PDF, OCR, ZIP, DOCX/ODT/XLSX) e mostra trechos por assunto: sessão, impugnação, julgamento, ME/EPP, vigência, atestados, índices, garantia, visita, prova de conceito, equipe, SLA, pagamento, proposta, local e subcontratação. | `entrega/ficha_<quando>.html` e `.zip` |
 | `entregar` | Relatório HTML por dia, planilha CSV (abre no Excel), calendário `.ics` com alarmes 1 dia e 2 h antes, e ZIPs com os documentos por período (2 dias, 7 dias, 30 dias...). | `entrega/` |
-| `painel` | Página única com todos os resultados e filtros: ⭐, amanhã, semana, fixo mensal, guardadas, grupos e busca. | `painel.html` |
+| `painel` | **App com três opções: 📅 Hoje, 📌 Amanhã e 🔎 Buscar.** Em cada uma dá para ver só ⭐ nossos interesses, 🖥️ toda a tecnologia ou 🌎 tudo (todas as abertas do Brasil), com busca por palavras, UF, fixo mensal, UST/PF, grupos e “guardar”. Código em `app_painel.py`. | `painel.html` (e `todas.json` com `--separar`) |
 | `tudo` | Faz tudo acima: coleta, filtra, entrega a semana com ZIP, ficha de amanhã e painel. | — |
 
 ## O que vira ⭐ (regras em `regras.py`)
@@ -75,7 +75,8 @@ python3 busca_entrega.py filtrar
 python3 busca_entrega.py entregar --quando semana --zip
 python3 busca_entrega.py ficha --quando amanha
 python3 busca_entrega.py ficha --ids 18715383000140-1-000123/2026
-python3 busca_entrega.py painel
+python3 busca_entrega.py painel                      # app: Hoje / Amanhã / Buscar (um arquivo só)
+python3 busca_entrega.py painel --separar           # app leve + todas.json (para publicar num servidor)
 
 python3 test_regras.py                              # exemplos das regras (deve imprimir ok)
 ```

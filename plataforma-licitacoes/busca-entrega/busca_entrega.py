@@ -6,7 +6,7 @@
     documentos baixa todos os arquivos do edital de cada licitação escolhida (só o que faltar)
     ficha      ficha completa: dados atualizados do PNCP, todos os itens, arquivos e trechos do edital
     entregar   relatório HTML, planilha CSV, calendário .ics e ZIPs com os documentos por período
-    painel     painel HTML com filtros (⭐, amanhã, semana, fixo mensal, grupos, busca, guardar)
+    painel     app com três opções: 📅 Hoje, 📌 Amanhã e 🔎 Buscar (nossos interesses, tecnologia ou tudo)
     tudo       coletar -> filtrar -> documentos -> entregar -> painel -> ficha de amanhã
 
 Exemplos:
@@ -62,8 +62,12 @@ def log(*a):
 # ============================================================================
 # HTTP
 # ============================================================================
-def http(url, binario=False, tentativas=4, timeout=60):
-    """GET com novas tentativas. Devolve JSON (ou bytes), ou None quando não há conteúdo."""
+FALHA = object()  # devolvido por http(..., avisar_falha=True) quando todas as tentativas falham
+
+
+def http(url, binario=False, tentativas=4, timeout=60, avisar_falha=False):
+    """GET com novas tentativas. Devolve JSON (ou bytes), ou None quando não há conteúdo.
+    Com avisar_falha=True, devolve FALHA (em vez de None) se o servidor não respondeu, para a coleta refazer."""
     for k in range(tentativas):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*" if binario else "application/json"})
@@ -78,7 +82,7 @@ def http(url, binario=False, tentativas=4, timeout=60):
             time.sleep(2 * (k + 1))
         except Exception:
             time.sleep(2 * (k + 1))
-    return None
+    return FALHA if avisar_falha else None
 
 
 def ler(p, padrao=None):
@@ -137,21 +141,28 @@ def dt_br(s):
 def _pagina_proposta(uf, mod, pagina, data_final):
     q = urllib.parse.urlencode({"dataFinal": data_final, "codigoModalidadeContratacao": mod, "uf": uf,
                                 "pagina": pagina, "tamanhoPagina": 50})
-    return http(f"{PNCP}/api/consulta/v1/contratacoes/proposta?{q}")
+    return http(f"{PNCP}/api/consulta/v1/contratacoes/proposta?{q}", tentativas=6, avisar_falha=True)
 
 
 def _coleta_uf_mod(par):
+    """Todas as páginas de uma UF x modalidade. Página que falha não interrompe: fica marcada para refazer.
+    Devolve (uf, mod, registros, total_informado_pelo_pncp, completo?)."""
     uf, mod, data_final = par
-    out, p = [], 1
-    while True:
-        r = _pagina_proposta(uf, mod, p, data_final)
-        if not r or not r.get("data"):
-            break
-        out += r["data"]
-        if r.get("paginasRestantes", 0) <= 0 or p >= 400:
-            break
-        p += 1
-    return uf, mod, out
+    r = _pagina_proposta(uf, mod, 1, data_final)
+    if r is FALHA:
+        return uf, mod, [], None, False
+    if not r or not r.get("data"):
+        return uf, mod, [], 0, True
+    total = r.get("totalRegistros") or len(r["data"])
+    paginas = r.get("totalPaginas") or (1 + (r.get("paginasRestantes") or 0))
+    out, completo = list(r["data"]), True
+    for p in range(2, min(paginas, 400) + 1):
+        rp = _pagina_proposta(uf, mod, p, data_final)
+        if rp is FALHA:
+            completo = False
+        elif rp and rp.get("data"):
+            out += rp["data"]
+    return uf, mod, out, total, completo
 
 
 def _normaliza(c):
@@ -196,13 +207,35 @@ def cmd_coletar(a):
     data_final = (agora() + datetime.timedelta(days=900)).strftime("%Y%m%d")
     pares = [(uf, m, data_final) for uf in ufs for m in MODALIDADES]
     brutos, por_uf = {}, Counter()
-    with ThreadPoolExecutor(a.threads) as ex:
-        for uf, mod, lista in ex.map(_coleta_uf_mod, pares):
+
+    def junta(resultados):
+        """Soma os registros e devolve os pares UF x modalidade que vieram incompletos."""
+        refazer = []
+        for uf, mod, lista, total, completo in resultados:
+            ids = set()
             for c in lista:
                 x = _normaliza(c)
-                if x["id"] and x["id"] not in brutos:
-                    brutos[x["id"]] = x
-                    por_uf[uf] += 1
+                if x["id"]:
+                    ids.add(x["id"])
+                    if x["id"] not in brutos:
+                        brutos[x["id"]] = x
+                        por_uf[uf] += 1
+            # incompleto: página falhou, ou vieram menos registros que o total informado (ordem instável entre páginas)
+            if not completo or (total and len(ids) < total):
+                refazer.append((uf, mod, data_final))
+        return refazer
+
+    with ThreadPoolExecutor(a.threads) as ex:
+        refazer = junta(ex.map(_coleta_uf_mod, pares))
+    # Conferência: refaz (com menos conexões) o que veio incompleto, somando ao que já veio
+    for rodada in (1, 2, 3):
+        if not refazer:
+            break
+        log(f"conferência {rodada}: refazendo {len(refazer)} combinações UF x modalidade incompletas")
+        with ThreadPoolExecutor(max(2, a.threads // 2)) as ex:
+            refazer = junta(ex.map(_coleta_uf_mod, refazer))
+    if refazer:
+        log("ATENÇÃO: ainda incompletas: " + ", ".join(f"{u}/{MODALIDADES[m]}" for u, m, _ in refazer))
     agora_s = agora().strftime("%Y-%m-%dT%H:%M")
     abertas = [x for x in brutos.values() if x["fe"] > agora_s]
     log(f"coletadas {len(brutos)} | ainda abertas {len(abertas)} | " + " ".join(f"{u}:{por_uf[u]}" for u in ufs))
@@ -232,14 +265,15 @@ def cmd_coletar(a):
     abertas.sort(key=lambda x: x["fe"])
     gravar(os.path.join(saida, "abertas.json"), abertas)
     gravar(os.path.join(saida, "meta.json"), {"quando": agora().isoformat(timespec="minutes"), "ufs": ufs,
-                                               "abertas": len(abertas), "segundos": round(time.time() - t0)})
+                                               "abertas": len(abertas), "segundos": round(time.time() - t0),
+                                               "incompletas": [f"{u}/{MODALIDADES[m]}" for u, m, _ in refazer]})
     log(f"OK {saida}/abertas.json ({len(abertas)} abertas, {round(time.time() - t0)} s)")
     return saida
 
 
 def _pre_relevante(x):
     o = R.norm(x["obj"])
-    return bool(R.grupo(o) or any(re.search(p, o) for p, _ in R.PALAVRAS))
+    return bool(R.grupo(o) or R.objeto_generico(o) or any(re.search(p, o) for p, _ in R.PALAVRAS))
 
 
 # ============================================================================
@@ -266,7 +300,7 @@ def classificar(x, revisao):
     v_t = sum(float(i[4] or 0) for i in its)
     n_m = sum(1 for i in its if material(i))
     prod = (v_m / v_t > 0.5) if v_t > 0 else (n_m > len(its) / 2 if its else False)
-    mensais = [i for i in its if R.UNID_MENSAL.search(i[1] or "") and not (len(i) > 5 and i[5] == "M")]
+    mensais = [i for i in its if (R.UNID_MENSAL.search(i[1] or "") or R.PERFIL_MENSAL(i)) and not material(i)]
     fm = ""
     if not prod and mensais:
         def unid(i):
@@ -745,55 +779,15 @@ def cmd_entregar(a):
 # ============================================================================
 # 6) PAINEL
 # ============================================================================
-PAINEL_JS = r"""
-const D=JSON.parse(document.getElementById('dados').textContent);
-const G=JSON.parse(document.getElementById('grupos').textContent);
-const hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
-const add=(d,n)=>{const t=new Date(d+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)};
-const amanha=add(hoje,1), sem=add(hoje,7);
-let salvos=new Set();try{salvos=new Set(JSON.parse(localStorage.getItem('guardadas')||'[]'))}catch(e){}
-const guardar=()=>{try{localStorage.setItem('guardadas',JSON.stringify([...salvos]))}catch(e){}};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const brl=v=>v?v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):'sigiloso / não informado';
-const F=[['sel','⭐ Filtradas'],['amanha','📌 Amanhã'],['semana','📆 Próximos 7 dias'],['fm','💰 Fixo mensal'],['gd','★ Guardadas'],['','Todas'],...Object.entries(G)];
-const teste={sel:x=>x.sel,amanha:x=>x.sel&&x.fe.slice(0,10)===amanha,semana:x=>x.sel&&x.fe.slice(0,10)<=sem,fm:x=>!!x.fm,gd:x=>salvos.has(x.id),'':()=>true};
-let f='sel',q='';
-function lista(){const t=q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
- return D.filter(x=>(teste[f]||(y=>y.g===f))(x)&&(!t||x.busca.includes(t)))}
-function desenha(){
- document.getElementById('f').innerHTML=F.map(([k,n])=>`<button data-f="${k}" aria-pressed="${k===f}">${n} <b>${D.filter(teste[k]||(y=>y.g===k)).length}</b></button>`).join('');
- const L=lista();document.getElementById('n').textContent=L.length+' licitações';
- document.getElementById('l').innerHTML=L.slice(0,400).map(x=>`<article class=card><div class=hd><span class=hr>${esc(x.fe.slice(8,10)+'/'+x.fe.slice(5,7)+' '+x.fe.slice(11,16))}</span><div><h3>${esc(x.mun)}/${esc(x.uf)}: ${esc(x.org)}</h3><p class=mut>${esc(G[x.g]||'')}${x.sel?' · ⭐':''}</p></div></div>
- <p>${esc(x.obj)}</p><p><b>${brl(x.v)}</b>${x.fm?' · 💰 '+esc(x.fm):''}${x.m.length?' · '+esc(x.m.join(', ')):''}</p>
- <p><a href="${esc(x.lp)}" target=_blank rel=noopener>PNCP</a>${x.ld?` · <a href="${esc(x.ld)}" target=_blank rel=noopener>disputa</a>`:''} · <button class=gd data-id="${esc(x.id)}">${salvos.has(x.id)?'★ Guardada':'☆ Guardar'}</button></p></article>`).join('')+(L.length>400?`<p class=mut>Mostrando 400 de ${L.length}. Use a busca.</p>`:'')}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.f!==undefined){f=b.dataset.f;desenha()} else if(b.dataset.id){const k=b.dataset.id;salvos.has(k)?salvos.delete(k):salvos.add(k);guardar();desenha()}});
-document.getElementById('q').addEventListener('input',e=>{q=e.target.value;desenha()});
-desenha();
-"""
-
-
 def cmd_painel(a):
+    """App com três opções (📅 Hoje, 📌 Amanhã, 🔎 Buscar) — o código está em app_painel.py."""
+    import app_painel
     base = a.base or ultima_coleta(a.dados)
     rel = ler(os.path.join(base, "relevantes.json"), [])
-    dados = [{"id": x["id"], "g": x["g"], "sel": x["sel"], "fm": x.get("fm", ""), "m": x.get("m", []), "mun": x["mun"], "uf": x["uf"],
-              "org": x["org"], "obj": x["obj"][:420], "v": x.get("v"), "fe": x["fe"], "lp": x["lp"], "ld": x.get("ld", ""),
-              "busca": R.norm(f"{x['mun']} {x['uf']} {x['org']} {x['obj']} {' '.join(x.get('k', []))}")} for x in rel]
+    abertas = ler(os.path.join(base, "abertas.json"), [])
     meta = ler(os.path.join(base, "meta.json"), {})
-    fichas = sorted(glob.glob(os.path.join(base, "entrega", "ficha_*.html")))
-    link = f"<p class=card><a href='entrega/{E(os.path.basename(fichas[-1]))}'>📋 Ficha completa dos pregões de amanhã</a></p>" if fichas else ""
-    seguro = json.dumps(dados, ensure_ascii=False).replace("</", "<\\/")
-    corpo = (f"<h1>Painel de licitações</h1><p class=mut>Coleta de {E(meta.get('quando', ''))}: {meta.get('abertas', '?')} abertas no PNCP, "
-             f"{len(rel)} nas nossas linhas. ⭐ = serviço, sem produto e sem locação.</p>{link}"
-             "<input id=q type=search placeholder='Buscar cidade, órgão, serviço…' style='width:100%;padding:10px;margin:12px 0;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)'>"
-             "<div id=f style='display:flex;flex-wrap:wrap;gap:6px'></div><p id=n class=mut></p><div id=l></div>"
-             f"<script type=application/json id=dados>{seguro}</script><script type=application/json id=grupos>{json.dumps(R.GRUPOS, ensure_ascii=False)}</script>"
-             f"<style>#f button{{font:inherit;font-size:.85rem;border:1px solid var(--line);border-radius:99px;padding:4px 10px;background:var(--card);color:var(--fg);cursor:pointer}}"
-             f"#f button[aria-pressed=true]{{background:var(--acc);color:var(--card)}}button.gd{{font:inherit;font-size:.85rem;cursor:pointer}}</style><script>{PAINEL_JS}</script>")
-    p = os.path.join(base, "painel.html")
-    with open(p, "w", encoding="utf-8") as fh:
-        fh.write(pagina_html("Painel de licitações", corpo))
-    log(f"OK {p} ({len(dados)} licitações)")
+    p = app_painel.gerar(rel, abertas, meta, base, separar=getattr(a, "separar", False))
+    log(f"OK {p} ({len(rel)} nas nossas linhas, {len(abertas)} abertas para a busca em tudo)")
     return p
 
 
@@ -828,7 +822,7 @@ def main():
         s = sp.add_parser(nome)
         s.add_argument("--ufs", help="ex.: MG,SP (padrão: todas)")
         s.add_argument("--itens", choices=["relevantes", "todas", "nenhuma"], default="relevantes")
-        s.add_argument("--threads", type=int, default=8)
+        s.add_argument("--threads", type=int, default=6)
         s.add_argument("--saida")
         s.set_defaults(fn=cmd_coletar if nome == "coletar" else cmd_tudo)
     s = sp.add_parser("filtrar")
@@ -847,6 +841,7 @@ def main():
     s.set_defaults(fn=cmd_entregar)
     s = sp.add_parser("painel")
     comum(s, False)
+    s.add_argument("--separar", action="store_true", help="grava as abertas em todas.json (página mais leve, precisa de http)")
     s.set_defaults(fn=cmd_painel)
     a = p.parse_args()
     a.fn(a)

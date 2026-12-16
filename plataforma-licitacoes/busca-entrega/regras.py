@@ -43,7 +43,7 @@ PALAVRAS = [
 
 # Métricas de cobrança procuradas no objeto, na unidade e na descrição dos itens
 METRICAS = [
-    (r"\bust\b|unidades? de servico tecnico", "UST"),
+    (r"\bust\b|unidades? de servico tecnico|\bund\.? servico tecnico", "UST"),  # "UND SERVIÇO TÉCNICO" = unidade do catálogo
     (r"pontos? de funcao|\bpf\b", "PF"),
     (r"\bsprints?\b", "SPRINT"),
     (r"fixo mensal|valor fixo mensal", "FIXO MENSAL"),
@@ -56,6 +56,11 @@ ITEM_SERVICO = re.compile(r"servic|prestacao|manutencao|suporte|hospedagem|impla
 
 # Unidade de item que indica cobrança por mês
 UNID_MENSAL = re.compile(r"\bm[eê]s\b|meses|mensal|/m[eê]s", re.I)
+
+
+def PERFIL_MENSAL(item):
+    """Item 'PERFIL PROFISSIONAL' cobrado por mês (ex.: '1 perfil x 12 meses', 'valor mensal')."""
+    return bool(re.search(r"perfil profissional", norm(item[1])) and re.search(r"mensal|meses", norm(item[2])))
 
 # ---------------------------------------------------------------------------
 # 2) FORA DO NOSSO RAMO — descarta antes de classificar
@@ -70,7 +75,8 @@ NAO_E_NOSSO = re.compile(
     r"dedetiza|lavanderia|brinquedo|esportiv|instrumentos musicais|protese|ortese|fisioterap|microfilm|servicos de saude|"
     r"consultas (medicas|oftalmolog|especializadas)|cirurgi|oftalmolog|sistema unico de saude|(?<!e-)\bsus\b|vitimas|acolhimento|"
     r"iluminacao publica|rede de energia|estrutura metalica|\bviga\b|seguros? (de|para) (responsabilidade|vida|veicul|frota|predial|patrimon)|"
-    r"turismo|agente de integracao|estagi|clipping|hotelaria|borracharia|toldos?\b|glicose"
+    r"turismo|agente de integracao|estagi|clipping|hotelaria|borracharia|toldos?\b|glicose|equipamentos? medic|mamograf|obras? de arte|"
+    r"regularizacao fundiaria|cadastr(o|al) imobiliari|diagnostico laborat|point.of.care"
 )
 # Palavras fortes que mantêm a licitação mesmo se NAO_E_NOSSO casar (ex.: "digitalização de prontuários")
 FORTES = re.compile(r"digitaliz|gestao documental|\bged\b|indexa|\bust\b|pontos? de funcao|\bsprint|fabrica de software|sustentacao de (sistema|software)|software|sistema de gestao")
@@ -96,7 +102,7 @@ PALAVRAS_K = {"DIGITALIZAÇÃO", "INDEXAÇÃO", "GESTÃO DOCUMENTAL", "GED", "US
               "SUSTENTAÇÃO", "SERVICE DESK", "SOFTWARE DE SAÚDE", "EAD", "PESQUISA", "CONSULTORIA TIC"}  # os que podem virar ⭐ (serviço). L, Q, F e P nunca viram ⭐.
 
 IMPRESSAO = re.compile(r"outsourcing de impress|impressao corporativa|(locacao|outsourcing)[^.;]{0,40}(multifuncion|impressora|copiadora)|copia, impressao|locacao de (impressoras|multifuncion|equipamentos de impressao|maquinas copiadoras)|servicos? (continuados? )?de impressao|reprografia")
-TELECOM = re.compile(r"telefonia|\bstfc\b|\bsmp\b|comunicacoes unificadas|\bucaas\b|acesso (dedicado |movel )?a internet|conectividade|\binternet\b|links? (dedicad|de dados|de internet|de comunica)|fibra optica|conectividade|telefonia|\bvoip\b|\bpabx\b|sip trunk|\bmpls\b|sd-?wan|banda larga|telecomunica|chips? de dados")
+TELECOM = re.compile(r"telefonia|\bstfc\b|\bsmp\b|comunicacoes unificadas|\bucaas\b|acesso (dedicado |movel )?a internet|conectividade|\binternet\b|links? (dedicad|de dados|de internet|de comunica)|fibras? opticas?|infovia|\bvoip\b|\bpabx\b|sip trunk|\bmpls\b|sd-?wan|banda larga|telecomunica|chips? de dados")
 EQUIPAMENTO = re.compile(
     r"certificad[oa]s? digita|e-?cpf|e-?cnpj|locacao de (equipamentos|computador|notebook|desktop|microcomputador|nobreak|tablet|servidor)|"
     r"(aquisicao|fornecimento|compra)[^.;]{0,90}(computador|notebook|desktop|microcomputador|\bservidor|servidores|storage|switch|roteador|"
@@ -111,7 +117,7 @@ LICENCA = re.compile(
 )
 DOCUMENTAL = re.compile(r"arquivolog|preservacao digital|armazenamento qualificado|digitaliz|gestao documental|gestao de documentos|\bged\b|indexacao|arquivistic|tratamento (tecnico|documental|de acervo)|organizacao (de|do) acervo|guarda (externa )?de documentos")
 # Licença/locação "forte": vence documental e software (salvo métrica de fábrica)
-LICENCA_FORTE = re.compile(r"licenca|licenciamento|subscri|\bsaas\b|software como servico|locacao[^.;]{0,30}(sistema|software|solucao)|cessao (temporaria )?de (uso|direito)|direito de uso|assinatura (de|anual)")
+LICENCA_FORTE = re.compile(r"licenca|licenciamento|subscri|\bsaas\b|software como servico|locacao[^.;]{0,70}(sistema|software|solucao)|cessao (temporaria )?de (uso|direito)|direito de uso|assinatura (de|anual)|google workspace|microsoft 365|office 365")
 # Software sob medida "forte": métrica ou fábrica — vence a regra de licença
 SOFTWARE_FORTE = re.compile(r"fabrica de software|desenvolvimento[^.;]{0,40}(sistema|software|aplicativ|aplicacao)|\bust\b|unidades? de servico tecnico|pontos? de funcao|\bsprint|implementacao agil")
 SOFTWARE = re.compile(r"desenvolvimento[^.;]{0,40}(sistema|software|aplicativ|aplicacao|portal|site|solucao|plataforma)|fabrica de software|sustentacao (de|dos|do) (sistema|software|aplica|solucao|ecossistema)|manutencao (evolutiva|corretiva|adaptativa)[^.;]{0,40}(sistema|software|aplica)|\bust\b|unidades? de servico tecnico|pontos? de funcao|\bsprint|implementacao agil")
