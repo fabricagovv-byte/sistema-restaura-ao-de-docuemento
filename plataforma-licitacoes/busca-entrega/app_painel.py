@@ -259,9 +259,10 @@ def _texto_itens(x):
     for i in (x.get("it") or [])[:40]:
         d = " ".join(str(i[2] or "").split())[:140]
         k = R.norm(d)
-        if d and k not in vistos and k not in obj and VOC_ITENS.search(k + " " + R.norm(i[1] or "")):
+        # a unidade não entra: há prefeituras que usam "UST" como unidade de pneu, poda, decoração...
+        if d and k not in vistos and k not in obj and VOC_ITENS.search(k):
             vistos.add(k)
-            out.append(f"{d} ({i[1]})" if i[1] else d)
+            out.append(d)
         if sum(len(o) for o in out) > 700:
             break
     return " · ".join(out)[:800]
