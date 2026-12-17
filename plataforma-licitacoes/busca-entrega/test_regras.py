@@ -25,6 +25,10 @@ def test_grupos():
     assert g("Pavimentação asfáltica e obras de drenagem") is None                    # fora do ramo
     assert g("Digitalização e microfilmagem de prontuários") == "D"                  # palavra forte vence
     assert g("Elaboração e implementação da BNCC Computação") == "E"
+    # "portaria" de serviço de portaria sai; citação de portaria do governo não tira a licitação
+    assert g("Serviços de portaria e recepção") is None
+    assert g("Desenvolvimento e manutenção de software, conforme a Portaria SGD/MGI nº 750, de 2023") == "M"
+    assert g("Desenvolvimento, manutenção, sustentação, testes e controle de qualidade de software por perfil profissional alocado") == "M"
 
 
 def test_estrela_e_fixo_mensal():

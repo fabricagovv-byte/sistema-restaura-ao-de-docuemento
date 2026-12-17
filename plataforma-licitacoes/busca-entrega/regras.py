@@ -71,7 +71,7 @@ NAO_E_NOSSO = re.compile(
     r"tratamento de agua|prevencao)|medicament|odontolog|hospitalar|exames?\b|laborato|veicul|pneu|(?<!mao de )(?<!mao-de-)obras?\b|pavimenta|"
     r"construcao|reforma|alimenti|merenda|uniforme|mobiliario|combustiv|credenciamento de (medic|pessoas fisicas|clinic|"
     r"prestadores de servicos de saude)|leilao|alienacao|imovel|cesta|vale[- ]alimentacao|passagens aereas|"
-    r"agenciamento de viage|transporte (escolar|de passageiros|de cargas)|limpeza|vigilancia patrimonial|portaria|jardinag|"
+    r"agenciamento de viage|transporte (escolar|de passageiros|de cargas)|limpeza|vigilancia patrimonial|portaria(?!\s+(sgd|mgi|gm|ms|n\b|no\b|n\d|\d|interministerial|conjunta|normativa))|jardinag|"
     r"dedetiza|lavanderia|brinquedo|esportiv|instrumentos musicais|protese|ortese|fisioterap|microfilm|servicos de saude|"
     r"consultas (medicas|oftalmolog|especializadas)|cirurgi|oftalmolog|sistema unico de saude|(?<!e-)\bsus\b|vitimas|acolhimento|"
     r"iluminacao publica|rede de energia|estrutura metalica|\bviga\b|seguros? (de|para) (responsabilidade|vida|veicul|frota|predial|patrimon)|"
@@ -120,7 +120,7 @@ DOCUMENTAL = re.compile(r"arquivolog|preservacao digital|armazenamento qualifica
 LICENCA_FORTE = re.compile(r"licenca|licenciamento|subscri|\bsaas\b|software como servico|locacao[^.;]{0,70}(sistema|software|solucao)|cessao (temporaria )?de (uso|direito)|direito de uso|assinatura (de|anual)|google workspace|microsoft 365|office 365")
 # Software sob medida "forte": métrica ou fábrica — vence a regra de licença
 SOFTWARE_FORTE = re.compile(r"fabrica de software|desenvolvimento[^.;]{0,40}(sistema|software|aplicativ|aplicacao)|\bust\b|unidades? de servico tecnico|pontos? de funcao|\bsprint|implementacao agil")
-SOFTWARE = re.compile(r"desenvolvimento[^.;]{0,40}(sistema|software|aplicativ|aplicacao|portal|site|solucao|plataforma)|fabrica de software|sustentacao (de|dos|do) (sistema|software|aplica|solucao|ecossistema)|manutencao (evolutiva|corretiva|adaptativa)[^.;]{0,40}(sistema|software|aplica)|\bust\b|unidades? de servico tecnico|pontos? de funcao|\bsprint|implementacao agil")
+SOFTWARE = re.compile(r"desenvolvimento[^.;]{0,40}(sistema|software|aplicativ|aplicacao|portal|site|solucao|plataforma)|desenvolvimento[^.;]{0,90}\bsoftware|ciclo de vida (de|do|dos) (software|sistema)|(testes|qualidade) de software|perfis? profissiona(l|is) (alocados?|de ti\b)|fabrica de software|sustentacao (de|dos|do) (sistema|software|aplica|solucao|ecossistema)|manutencao (evolutiva|corretiva|adaptativa)[^.;]{0,40}(sistema|software|aplica)|\bust\b|unidades? de servico tecnico|pontos? de funcao|\bsprint|implementacao agil")
 EAD = re.compile(r"conteudos? (educacionais )?digitais|materiais didaticos digitais|objetos de aprendizagem|\bead\b|educacao a distancia|ensino a distancia|e-learning|cursos? (on-?line|a distancia)|ambiente virtual de aprendizag|habilidades digitais|bncc computacao|pensamento computacional|educacao digital")
 CONSULTORIA = re.compile(r"consultori[^.;]{0,60}(tecnologia|\btic\b|\bti\b|informatica|banco de dados|lgpd|migracao|dados)|(tecnologia|\btic\b|informatica)[^.;]{0,30}consultori|\blgpd\b")
 SERVICO_TI = re.compile(
