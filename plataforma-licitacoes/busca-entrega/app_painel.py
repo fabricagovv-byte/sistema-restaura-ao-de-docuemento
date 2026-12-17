@@ -12,6 +12,7 @@ Nada é inventado: valor sem informação aparece como "sigiloso / não informad
 import html
 import json
 import os
+import re
 
 import regras as R
 
@@ -74,37 +75,66 @@ const diaMais = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t
 const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const fmtDia = (d) => `${SEM[new Date(d + "T12:00:00Z").getUTCDay()]}, ${d.slice(8, 10)}/${d.slice(5, 7)}/${d.slice(0, 4)}`;
 const lp = (s) => "https://pncp.gov.br/app/editais/" + s;
-REL.forEach((x) => { x.b = norm([x.mun, x.uf, x.org, x.obj, (x.k || []).join(" "), (x.m || []).join(" "), x.fm, x.mod, (x.it || []).map((i) => i[2]).join(" ")].join(" ")); });
+REL.forEach((x) => { x.b = norm([x.mun, x.uf, x.org, x.obj, x.info, (x.k || []).join(" "), (x.m || []).join(" "), x.fm, x.mod, (x.it || []).map((i) => i[2]).join(" ")].join(" ")); });
 const relPorS = new Map(REL.map((x) => [x.s, x]));
 
 let salvos = new Set();
 try { salvos = new Set(JSON.parse(localStorage.getItem("licit-guardadas") || "[]")); } catch (e) {}
 const gravaSalvos = () => { try { localStorage.setItem("licit-guardadas", JSON.stringify([...salvos])); } catch (e) {} };
 
-const est = { aba: "hoje", esc: "sel", f: "", q: "", uf: "", n: 150 };
+const est = { aba: "hoje", esc: "sel", f: "", q: "", uf: "", n: 150, escAuto: true };
 const ABAS = { hoje: "📅 Hoje", amanha: "📌 Amanhã", buscar: "🔎 Buscar" };
 const ESCOPO = [["sel", "⭐ Nossos interesses"], ["tic", "🖥️ Tecnologia (todas)"], ["tudo", "🌎 Tudo"]];
 const FILTROS = [["", "Todos"], ["gd", "★ Guardadas"], ["fm", "💰 Fixo mensal"], ["upf", "🧮 UST / PF"], ...Object.entries(G)];
 
-// busca: palavras (todas), "a|b" (qualquer uma), "-palavra" (exclui), "frase entre aspas"
-function termos(q) {               // separa por espaço, mas mantém "frases entre aspas" juntas
-  const out = []; let cur = "", aspas = false;
-  for (const c of q) { if (c === '"') aspas = !aspas; else if (c === " " && !aspas) { if (cur) out.push(cur); cur = ""; } else cur += c; }
-  if (cur) out.push(cur);
-  return out.map(norm);
-}
-// palavra curta (até 4 letras, ex.: "ust", "pf", "ged", "ead") só vale como palavra inteira: "ust" não acha "custo"
+// busca: a expressão digitada é procurada INTEIRA (as palavras juntas, na ordem), sem acento, palavra completa e com plural
+//   vírgula ou | = qualquer uma:  digitalização, indexação
+//   +            = as duas:        software + manutenção
+//   -palavra     = exclui:         digitalização -impressora
+//   palavra*     = começo:         digitaliz*
 const reEsc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-const teste1 = (u) => u.length <= 4 ? ((re) => (t) => re.test(t))(new RegExp("(^|[^a-z0-9])" + reEsc(u) + "([^a-z0-9]|$)")) : (t) => t.includes(u);
+function rePalavra(w) {
+  const pre = w.endsWith("*"); if (pre) w = w.slice(0, -1);
+  if (!w) return "";
+  let p = reEsc(w);
+  if (!pre) {
+    if (/cao$/.test(w)) p = reEsc(w.slice(0, -3)) + "(cao|coes)";
+    else if (/ao$/.test(w)) p = reEsc(w.slice(0, -2)) + "(ao|oes|aos|aes)";
+    else if (/[aeiou]$/.test(w)) p += "s?";
+    else if (/[rsz]$/.test(w)) p += "(es)?";
+    else if (/l$/.test(w)) p = reEsc(w.slice(0, -1)) + "(l|is)";
+    p += "(?![a-z0-9])";
+  }
+  return p;
+}
+function reFrase(f) {
+  const ws = f.split(/[^a-z0-9*]+/).filter(Boolean);
+  return ws.length ? new RegExp("(^|[^a-z0-9])" + ws.map(rePalavra).join("[^a-z0-9]+")) : null;
+}
+function compila(q) {
+  let s = norm(q).replace(/["“”]/g, " ");
+  const exc = [];
+  s = s.replace(/(^|[\s,|+])-([^,|+]+)/g, (m, a, f) => { exc.push(f.trim()); return a; });
+  const A = s.split(/[,|]/).map((a) => a.split("+").map((p) => reFrase(p.trim())).filter(Boolean)).filter((a) => a.length);
+  const X = exc.map(reFrase).filter(Boolean);
+  return (t) => (!A.length || A.some((rs) => rs.every((r) => r.test(t)))) && !X.some((r) => r.test(t));
+}
 let cacheQ = "", cacheF = null;
 function casa(txt, q) {
-  if (q !== cacheQ) {
-    cacheQ = q;
-    cacheF = termos(q).map((t) => t.startsWith("-") && t.length > 1 ? ((f) => (x) => !f(x))(teste1(t.slice(1)))
-      : ((fs) => (x) => fs.some((f) => f(x)))(t.split("|").filter(Boolean).map(teste1)));
-  }
-  return cacheF.every((f) => f(txt));
+  if (q !== cacheQ) { cacheQ = q; cacheF = compila(q); }
+  return cacheF(txt);
 }
+// palavras prontas do nosso ramo (o botão põe a busca completa no campo)
+const PALAVRAS = [
+  ["📄 Digitalização", "digitalização, digitalizar, digitalizad*"],
+  ["🔖 Indexação", "indexação, indexar"],
+  ["🗂️ Gestão documental / GED", "gestão documental, gestão de documentos, gestão eletrônica de documentos, ged, arquivística, arquivístico, tratamento de acervo, organização de acervo, tratamento documental"],
+  ["💻 Desenvolvimento de software", "desenvolvimento de software, desenvolvimento de sistema, desenvolvimento de aplicativo, desenvolvimento de aplicação, fábrica de software, desenvolvimento e manutenção de software, desenvolvimento e manutenção de sistema"],
+  ["🛠️ Manutenção de software", "manutenção de software, manutenção de sistemas de informação, manutenção de sistema informatizado, manutenção evolutiva, manutenção adaptativa, manutenção perfectiva, manutenção + evolutiva, sustentação de software, sustentação de sistema"],
+  ["🧮 UST", "ust, unidade de serviço técnico, unidade de serviço de tecnologia"],
+  ["🧮 Ponto de função", "ponto de função"],
+]
+PALAVRAS.push(["⭐ Tudo do nosso ramo", PALAVRAS.map((p) => p[1]).join(", ")]);
 const plural = (n, um, varios) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
 function janela() {
   const hoje = agoraBR().slice(0, 10);
@@ -132,10 +162,11 @@ async function carregaTodas() {
   $("#lista").innerHTML = '<p class="aviso">Carregando todas as licitações abertas do Brasil…</p>';
   try {
     const arr = emb ? JSON.parse(emb.textContent) : await (await fetch("todas.json")).json();
-    // [s, fe, uf, mun, org, obj, v, mod]
+    // [s, fe, uf, mun, org, obj (completo), v, mod, informação complementar, texto dos itens]
     TODAS = arr.map((a) => {
       const r = relPorS.get(a[0]);
-      return r || { s: a[0], fe: a[1], uf: a[2], mun: a[3], org: a[4], obj: a[5], v: a[6], mod: a[7], g: "", m: [], b: norm(a.slice(2, 6).join(" ") + " " + a[7]) };
+      return r || { s: a[0], fe: a[1], uf: a[2], mun: a[3], org: a[4], obj: a[5], v: a[6], mod: a[7], info: a[8] || "", itx: a[9] || "", g: "", m: [],
+        b: norm([a[2], a[3], a[4], a[5], a[7], a[8] || "", a[9] || ""].join(" ")) };
     });
   } catch (e) {
     TODAS = [];
@@ -150,46 +181,53 @@ function cartao(x) {
     its.map((i) => `<tr><td class="n">${esc(i[0] ?? "")}</td><td>${esc(i[1] || "")}</td><td>${esc(i[2] || "")}</td><td class="n">${i[3] ? brl(i[3]) : "sigiloso"}</td><td class="n">${i[4] ? brl(i[4]) : "—"}</td></tr>`).join("")
   }</tbody></table></div>${(x.nit || 0) > its.length ? `<p class="mut">Mostrando ${its.length} de ${x.nit}. Todos estão no PNCP.</p>` : ""}</details>` : "";
   return `<article class="card${x.sel ? " sel" : ""}"><div class="hd"><span class="hr">${esc(x.fe.slice(11, 16))}</span><div><h3>${esc(x.mun)}/${esc(x.uf)}: ${esc(x.org)}</h3><div>${tags}</div></div></div>
-  <p class="obj">${esc(x.obj)}</p>${x.nota ? `<p class="mut">${esc(x.nota)}</p>` : ""}
+  <p class="obj">${esc(x.obj)}</p>${x.info ? `<p class="mut">${esc(x.info)}</p>` : ""}${x.nota ? `<p class="mut">${esc(x.nota)}</p>` : ""}
+  ${!its.length && x.itx ? `<details><summary>Itens</summary><p class="mut">${esc(x.itx)}</p></details>` : ""}
   <div class="lin"><b>${brl(x.v)}</b><span>${esc(x.mod || "")}</span><span>encerra ${esc(x.fe.slice(8, 10) + "/" + x.fe.slice(5, 7) + " " + x.fe.slice(11, 16))}</span></div>
   ${tab}<div class="lin"><a href="${esc(lp(x.s))}" target="_blank" rel="noopener">Ver no PNCP</a>${x.ld ? `<a href="${esc(x.ld)}" target="_blank" rel="noopener">Portal da disputa</a>` : ""}
   <button class="gd" data-gd="${esc(x.s)}" aria-pressed="${salvos.has(x.s)}">${salvos.has(x.s) ? "★ Guardada" : "☆ Guardar"}</button></div></article>`;
 }
 async function desenha() {
-  if (est.esc === "tudo") await carregaTodas();
+  if (est.esc === "tudo" || est.q) await carregaTodas();
   const hoje = agoraBR().slice(0, 10);
   $("#abas").innerHTML = Object.entries(ABAS).map(([k, n]) => `<button data-aba="${k}" aria-pressed="${est.aba === k}">${n}<small>${
     k === "hoje" ? fmtDia(hoje) + " · ⭐ " + conta("hoje") : k === "amanha" ? fmtDia(diaMais(hoje, 1)) + " · ⭐ " + conta("amanha") : "todas as datas"}</small></button>`).join("");
-  $("#escopo").innerHTML = '<span class="rot">Onde:</span>' + ESCOPO.map(([k, n]) => `<button data-esc="${k}" aria-pressed="${est.esc === k}">${n}</button>`).join("");
+  const base1 = (k) => k === "tudo" ? (TODAS || []) : k === "sel" ? REL.filter((x) => x.sel) : REL;
+  $("#escopo").innerHTML = '<span class="rot">Onde:</span>' + ESCOPO.map(([k, n]) => `<button data-esc="${k}" aria-pressed="${est.esc === k}">${n}${est.q ? " · " + filtra(base1(k), true).length.toLocaleString("pt-BR") : ""}</button>`).join("");
+  $("#palavras").innerHTML = '<span class="rot">Palavras:</span>' + PALAVRAS.map(([n, q], i) => `<button data-pal="${i}" aria-pressed="${est.q === q}">${n}</button>`).join("");
   const b = base();
   $("#filtros").innerHTML = est.esc === "tudo" ? "" : '<span class="rot">Filtro:</span>' + FILTROS.map(([k, n]) => {
     const c = k === "" ? null : filtra(b.filter((x) => k === "gd" ? salvos.has(x.s) : k === "fm" ? !!x.fm : k === "upf" ? (x.m || []).some((m) => m === "UST" || m === "PF") : x.g === k), true).length;
     return c === 0 && k !== est.f ? "" : `<button data-f="${k}" aria-pressed="${est.f === k}">${n}${c === null ? "" : " " + c}</button>`;
   }).join("");
-  const L = filtra(b).sort((a, c) => a.fe < c.fe ? -1 : 1);
-  const onde = { sel: "do nosso interesse (serviço, sem produto e sem locação)", tic: "de tecnologia e das nossas palavras-chave", tudo: "abertas no Brasil (todas as áreas)" }[est.esc];
-  $("#conta").textContent = `${plural(L.length, "licitação", "licitações")} ${onde}` + (est.aba === "buscar" ? "" : ` que encerram ${est.aba === "hoje" ? "hoje" : "amanhã"}`) + (est.q ? ` com “${est.q}”` : "");
+  const L = filtra(b).sort((a, c) => a.fe.slice(0, 10) !== c.fe.slice(0, 10) ? (a.fe < c.fe ? -1 : 1) : (!!c.sel - !!a.sel) || (a.fe < c.fe ? -1 : 1));
+  const um = L.length === 1;
+  const onde = { sel: "do nosso interesse (serviço, sem produto e sem locação)", tic: "de tecnologia e das nossas palavras-chave", tudo: (um ? "aberta" : "abertas") + " no Brasil (todas as áreas)" }[est.esc];
+  $("#conta").textContent = `${plural(L.length, "licitação", "licitações")} ${onde}` + (est.aba === "buscar" ? "" : ` que ${um ? "encerra" : "encerram"} ${est.aba === "hoje" ? "hoje" : "amanhã"}`) + (est.q ? ` com “${est.q}”` : "");
   let html = "", dia = "";
   for (const x of L.slice(0, est.n)) {
     const d = x.fe.slice(0, 10);
     if (d !== dia && est.aba === "buscar") { html += `<h2 class="dia">${fmtDia(d)}</h2>`; dia = d; }
     html += cartao(x);
   }
-  if (!L.length) html = `<p class="aviso">Nada encontrado aqui. ${est.esc === "sel" ? "Tente “🖥️ Tecnologia (todas)” ou “🌎 Tudo”." : est.aba !== "buscar" ? "Tente “🔎 Buscar” (todas as datas)." : "Mude as palavras."}</p>`;
+  if (!L.length) html = `<p class="aviso">Nada encontrado aqui. ${est.esc !== "tudo" ? "Tente “🌎 Tudo”." : est.aba !== "buscar" ? "Tente “🔎 Buscar” (todas as datas)." : "Mude as palavras ou use palavra* para achar o começo."}</p>`;
   if (L.length > est.n) html += `<button class="mais" id="mais">Mostrar mais (${(L.length - est.n).toLocaleString("pt-BR")} restantes)</button>`;
   $("#lista").innerHTML = html;
 }
 document.addEventListener("click", (e) => {
   const t = e.target.closest("button"); if (!t) return;
   if (t.dataset.aba) { est.aba = t.dataset.aba; est.n = 150; if (location.hash !== "#" + est.aba) history.replaceState(null, "", "#" + est.aba); if (est.aba === "buscar") $("#q").focus(); }
-  else if (t.dataset.esc) { est.esc = t.dataset.esc; est.f = ""; est.n = 150; }
+  else if (t.dataset.esc) { est.esc = t.dataset.esc; est.escAuto = false; est.f = ""; est.n = 150; }
+  else if (t.dataset.pal !== undefined) { const q = PALAVRAS[+t.dataset.pal][1]; est.q = est.q === q ? "" : q; $("#q").value = est.q; autoEscopo(); est.n = 150; }
   else if (t.dataset.f !== undefined) { est.f = t.dataset.f; est.n = 150; }
   else if (t.dataset.gd) { const k = t.dataset.gd; salvos.has(k) ? salvos.delete(k) : salvos.add(k); gravaSalvos(); }
   else if (t.id === "mais") est.n += 150;
   else return;
   desenha();
 });
-let tq; $("#q").addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { est.q = e.target.value.trim(); est.n = 150; desenha(); }, 200); });
+// com busca digitada, mostra 🌎 Tudo (todas as abertas), a não ser que a pessoa tenha escolhido onde buscar
+function autoEscopo() { if (est.escAuto) { est.esc = est.q ? "tudo" : "sel"; est.f = ""; } }
+let tq; $("#q").addEventListener("input", (e) => { clearTimeout(tq); tq = setTimeout(() => { est.q = e.target.value.trim(); autoEscopo(); est.n = 150; desenha(); }, 250); });
 $("#uf").addEventListener("change", (e) => { est.uf = e.target.value; desenha(); });
 const rota = () => { const h = location.hash.slice(1); if (ABAS[h]) est.aba = h; };
 window.addEventListener("hashchange", () => { rota(); desenha(); });
@@ -201,14 +239,37 @@ rota(); desenha();
 def _compacta_rel(x):
     its = x.get("it") or []
     return {"s": f"{x['cnpj']}/{x['ano']}/{x['seq']}", "g": x["g"], "sel": bool(x["sel"]), "fm": x.get("fm") or "", "m": x.get("m") or [],
-            "k": x.get("k") or [], "mun": x["mun"], "uf": x["uf"], "org": x["org"], "obj": x["obj"][:600], "v": x.get("v"),
+            "k": x.get("k") or [], "mun": x["mun"], "uf": x["uf"], "org": x["org"], "obj": x["obj"][:1500], "info": (x.get("info") or "")[:300], "v": x.get("v"),
             "fe": x["fe"], "mod": x.get("mod") or "", "ld": x.get("ld") or "", "nota": x.get("nota") or "",
             "it": [[i[0], (i[1] or "").strip().lower(), (i[2] or "")[:160], i[3], i[4]] for i in its[:15]], "nit": len(its)}
 
 
+# Só entram no texto de busca os itens que falam do nosso ramo (documentos, TI, software, métricas de serviço):
+# assim a palavra é achada também dentro dos itens sem o arquivo de todas as abertas ficar pesado demais.
+VOC_ITENS = re.compile(r"digitaliz|index|\bocr\b|document|arquiv|acervo|\bged\b|escane|software|sistema|aplicativ|aplicac|desenvolv|"
+                       r"manutenc|sustentac|suporte|\bust\b|servicos? tecnic|ponto de func|pontos de func|\bdados\b|nuvem|cloud|hospedag|"
+                       r"data ?center|servidor|\bbi\b|inteligencia|portal|\bsite\b|\bweb\b|treinament|capacitac|\bead\b|distancia|pesquisa|"
+                       r"consultoria|tecnolog|informatic|\bti\b|\btic\b|seguranca da informac|licenc|subscri|locacao|outsourcing|"
+                       r"implantac|migrac|integrac|gestao|plataforma|solucao|fabrica|sprint|horas? tecnic|mensal|perfil")
+
+
+def _texto_itens(x):
+    """Descrições dos itens do nosso ramo (sem repetir o objeto), para a busca achar a palavra também nos itens."""
+    vistos, out, obj = set(), [], R.norm(x.get("obj") or "")
+    for i in (x.get("it") or [])[:40]:
+        d = " ".join(str(i[2] or "").split())[:140]
+        k = R.norm(d)
+        if d and k not in vistos and k not in obj and VOC_ITENS.search(k + " " + R.norm(i[1] or "")):
+            vistos.add(k)
+            out.append(f"{d} ({i[1]})" if i[1] else d)
+        if sum(len(o) for o in out) > 700:
+            break
+    return " · ".join(out)[:800]
+
+
 def _compacta_aberta(x):
-    return [f"{x['cnpj']}/{x['ano']}/{x['seq']}", x["fe"], x["uf"], x["mun"], (x["org"] or "")[:70], (x["obj"] or "")[:240],
-            x.get("v"), (x.get("mod") or "").replace("Pregão - ", "Pregão ")]
+    return [f"{x['cnpj']}/{x['ano']}/{x['seq']}", x["fe"], x["uf"], x["mun"], (x["org"] or "")[:70], (x["obj"] or "")[:1500],
+            x.get("v"), (x.get("mod") or "").replace("Pregão - ", "Pregão "), (x.get("info") or "")[:300], _texto_itens(x)]
 
 
 def _json(obj):
@@ -242,8 +303,9 @@ def gerar(relevantes, abertas, meta, pasta, separar=False, nome="painel.html", v
 {volta}<h1>Licitações: hoje, amanhã e busca</h1>
 <p class="mut">Busca completa no PNCP em {E(quando)}: {mil(meta['abertas'])} licitações abertas lidas, {mil(meta['rel'])} de tecnologia e das nossas palavras-chave, {mil(meta['sel'])} ⭐ do nosso interesse (serviço, sem produto e sem locação).</p>
 <nav class="abas" id="abas" aria-label="Opções"></nav>
-<div class="q"><input id="q" type="search" placeholder="Buscar: digitalização, ust|pf, &quot;gestão documental&quot; -impressora" aria-label="Buscar"><select id="uf" aria-label="UF"></select></div>
-<div class="chips" id="escopo"></div><div class="chips" id="filtros"></div>
+<div class="q"><input id="q" type="search" placeholder="Buscar: indexação, ponto de função, manutenção de software" aria-label="Buscar"><select id="uf" aria-label="UF"></select></div>
+<p class="mut">Busca a expressão inteira (sem acento, com plural), no objeto completo, na informação complementar e nos itens. Vírgula = qualquer uma · + = as duas · -palavra = exclui · palavra* = começo da palavra.</p>
+<div class="chips" id="palavras"></div><div class="chips" id="escopo"></div><div class="chips" id="filtros"></div>
 <p class="conta" id="conta" aria-live="polite"></p><div id="lista"></div>
 <p class="mut" style="margin-top:24px">Fonte: API pública do PNCP (pncp.gov.br). “Guardar” fica salvo só neste navegador.</p>
 </div>
