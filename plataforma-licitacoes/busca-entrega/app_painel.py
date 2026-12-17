@@ -286,7 +286,7 @@ def gerar(relevantes, abertas, meta, pasta, separar=False, nome="painel.html", v
     rel = [_compacta_rel(x) for x in relevantes]
     todas = [_compacta_aberta(x) for x in abertas]
     ufs = sorted({x["uf"] for x in abertas if x.get("uf")})
-    meta = {"quando": meta.get("quando", ""), "abertas": len(abertas), "rel": len(rel), "sel": sum(1 for x in rel if x["sel"]), "ufs": ufs}
+    meta = {"quando": meta.get("quando", ""), "rotulo": meta.get("rotulo", ""), "abertas": len(abertas), "rel": len(rel), "sel": sum(1 for x in rel if x["sel"]), "ufs": ufs}
     if separar:
         with open(os.path.join(pasta, "todas.json"), "w", encoding="utf-8") as fh:
             fh.write(_json(todas))
@@ -296,7 +296,8 @@ def gerar(relevantes, abertas, meta, pasta, separar=False, nome="painel.html", v
     volta = ('<p><button onclick="history.back()" style="font:inherit;font-size:.86rem;padding:4px 12px;border-radius:99px;'
              'border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer">← voltar ao painel</button></p>') if voltar else ""
     q = meta["quando"]
-    quando = f"{q[8:10]}/{q[5:7]}/{q[0:4]} às {q[11:16]}" if len(q) >= 16 else q
+    # "rotulo" (opcional) diz em palavras quando cada parte foi conferida, quando a base junta mais de uma coleta
+    quando = meta.get("rotulo") or (f"{q[8:10]}/{q[5:7]}/{q[0:4]} às {q[11:16]}" if len(q) >= 16 else q)
     mil = lambda n: f"{n:,}".replace(",", ".")
     pagina = f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Licitações: hoje, amanhã e busca</title>
