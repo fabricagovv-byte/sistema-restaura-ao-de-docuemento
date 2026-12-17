@@ -29,6 +29,9 @@ def test_grupos():
     assert g("Serviços de portaria e recepção") is None
     assert g("Desenvolvimento e manutenção de software, conforme a Portaria SGD/MGI nº 750, de 2023") == "M"
     assert g("Desenvolvimento, manutenção, sustentação, testes e controle de qualidade de software por perfil profissional alocado") == "M"
+    # manutenção do ERP já implantado é serviço de software; com locação/licença continua "L"
+    assert g("Manutenção corretiva, adaptativa, perfectiva e evolutiva, suporte técnico e sustentação dos módulos do ERP público municipal já implantado") == "M"
+    assert g("Locação de ERP com manutenção corretiva e evolutiva") == "L"
 
 
 def test_estrela_e_fixo_mensal():

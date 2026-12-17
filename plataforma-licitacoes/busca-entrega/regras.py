@@ -76,7 +76,7 @@ NAO_E_NOSSO = re.compile(
     r"consultas (medicas|oftalmolog|especializadas)|cirurgi|oftalmolog|sistema unico de saude|(?<!e-)\bsus\b|vitimas|acolhimento|"
     r"iluminacao publica|rede de energia|estrutura metalica|\bviga\b|seguros? (de|para) (responsabilidade|vida|veicul|frota|predial|patrimon)|"
     r"turismo|agente de integracao|estagi|clipping|hotelaria|borracharia|toldos?\b|glicose|equipamentos? medic|mamograf|obras? de arte|"
-    r"regularizacao fundiaria|cadastr(o|al) imobiliari|diagnostico laborat|point.of.care"
+    r"regularizacao fundiaria|cadastr(o|al) imobiliari|diagnostico laborat|point.of.care|decoracao|ornamentacao"
 )
 # Palavras fortes que mantêm a licitação mesmo se NAO_E_NOSSO casar (ex.: "digitalização de prontuários")
 FORTES = re.compile(r"digitaliz|gestao documental|\bged\b|indexa|\bust\b|pontos? de funcao|\bsprint|fabrica de software|sustentacao de (sistema|software)|software|sistema de gestao")
@@ -154,6 +154,9 @@ def objeto_generico(obj_norm):
     return not [w for w in re.findall(r"[a-z]+", obj_norm) if w not in GENERICAS]
 
 
+MANUT_SW = re.compile(r"manutenc(ao|oes)[^.;]{0,40}(adaptativa|perfectiva|evolutiva)[^.;]{0,160}(sistema|software|aplica|\berp\b|modulos|plataforma|portal)|sustentacao (tecnica )?(de|dos|do|da) (modulos|sistemas?|software|aplica|erp)")
+SEM_ALUGUEL = re.compile(r"locacao|licenc|cessao|subscri|saas|software como servico|assinatura|direito de uso|disponibilizacao de (sistema|software|solucao)|fornecimento de (sistema|software|solucao)|softwares? de gestao")
+
 def grupo(obj_norm):
     """Devolve a letra do grupo ou None (fora do ramo). obj_norm = norm(objeto)."""
     o = re.sub(r"^\[[^\]]*\]\s*-?\s*", "", obj_norm)  # tira prefixos tipo "[Portal de Compras Públicas] - "
@@ -171,6 +174,10 @@ def grupo(obj_norm):
     if DOCUMENTAL.search(o):
         return "D"
     if SOFTWARE_FORTE.search(o):
+        return "M"
+    # manutenção/sustentação de sistema já implantado (ex.: "manutenção corretiva, adaptativa e evolutiva do ERP")
+    # é serviço de software, desde que não venha junto com locação, licença ou assinatura do sistema
+    if MANUT_SW.search(o) and not SEM_ALUGUEL.search(o):
         return "M"
     if LICENCA.search(o):
         return "L"
