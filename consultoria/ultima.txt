@@ -1,12 +1,11 @@
 *🧠 BUSCA DIÁRIA — CONSULTORIA EM TECNOLOGIA*
-Fonte: PNCP (pncp.gov.br), verificado em 17/12/2026 18:29 (Brasília).
-35 palavras-chave · 724 editais examinados · *8 com proposta aberta* · soma estimada R$ 67.107.052,35
-🆕 Novas desde a busca anterior: primeira busca · ⏳ Encerram em até 3 dias: 2
+Fonte: PNCP (pncp.gov.br), verificado em 18/12/2026 17:56 (Brasília).
+35 palavras-chave · 699 editais examinados · *6 com proposta aberta* · soma estimada R$ 67.035.652,35
+🆕 Novas desde a busca anterior: 0 · ⏳ Encerram em até 3 dias: 1
 Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
 
-*⏳ ENCERRAM EM ATÉ 3 DIAS (2)*
-• 18/12/2026 08:00 — DIRETORIA DE SAUDE DA POLICIA MILITAR HPM 1 (RN) — valor SIGILOSO — https://pncp.gov.br/app/editais/08293185000181/2026/74
-• 18/12/2026 17:00 — MUNICIPIO DE MARCO (CE) — valor R$ 71.400,00 — https://pncp.gov.br/app/editais/07566516000147/2026/54
+*⏳ ENCERRAM EM ATÉ 3 DIAS (1)*
+• 21/12/2026 09:00 — MUNICIPIO DE ANAPOLIS (GO) — valor R$ 60.883.217,50 — https://pncp.gov.br/app/editais/01067479000146/2026/193
 
 *⭐ PREGÕES E CONCORRÊNCIAS, POR NOTA (6)*
 
@@ -18,7 +17,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 15.850.000 páginas/imagens · 1.500 horas técnicas
 💵 R$ 28.634,68/mês × 180 meses
 📅 Abertura das propostas: 17/12/2026 09:00
-⏳ Propostas até: 12/01/2027 08:00 (faltam 25 dias)
+⏳ Propostas até: 12/01/2027 08:00 (faltam 24 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/76105634000170/2026/321
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/1
@@ -31,7 +30,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 628.000,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 06/01/2027 10:00 (faltam 19 dias)
+⏳ Propostas até: 06/01/2027 10:00 (faltam 18 dias)
 ⭐ Nota 76/100
 🔗 https://pncp.gov.br/app/editais/17312597000102/2026/7
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/1
@@ -44,8 +43,8 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 60.883.217,50
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 04/12/2026 08:00
-⏳ Propostas até: 21/12/2026 09:00 (faltam 3 dias)
-⭐ Nota 75/100
+⏳ Propostas até: 21/12/2026 09:00 (faltam 2 dias)
+⭐ Nota 70/100
 🔗 https://pncp.gov.br/app/editais/01067479000146/2026/193
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/01067479000146/compras/2026/193/arquivos/2
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
@@ -57,7 +56,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 133.033,29
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 11/12/2026 00:00
-⏳ Propostas até: 29/12/2026 13:59 (faltam 11 dias)
+⏳ Propostas até: 29/12/2026 13:59 (faltam 10 dias)
 ⭐ Nota 70/100
 🔗 https://pncp.gov.br/app/editais/00784088000180/2026/13
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/1
@@ -70,7 +69,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 11/12/2026 08:00
-⏳ Propostas até: 06/01/2027 08:59 (faltam 19 dias)
+⏳ Propostas até: 06/01/2027 08:59 (faltam 18 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/62577929000135/2026/35
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4
@@ -83,39 +82,10 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 237.159,96
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 16/11/2026 00:00
-⏳ Propostas até: 23/12/2026 09:59 (faltam 5 dias)
+⏳ Propostas até: 23/12/2026 09:59 (faltam 4 dias)
 ⭐ Nota 53/100
 🔗 https://pncp.gov.br/app/editais/00133185000102/2026/30
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/4
-
-*📎 DISPENSAS, CREDENCIAMENTOS E OUTRAS (2)*
-
-*1. 🏛️ MUNICIPIO DE MARCO*
-📍 Marco/CE
-📑 Dispensa nº 016/2026-DE · Processo 016/2026-DE
-📋 Contratação de empresa especializada na prestação de serviço de assessoria e consultoria educacional destinado ao diagnóstico e à análise das bases de dados dos sistemas oficiais do INEP (Educacenso), junto à Secretaria de Educação e Cultura do Município de Ma
-💰 R$ 71.400,00
-📦 NÃO LOCALIZADO nos itens
-💵 R$ 5.950,00/mês × 12 meses
-📅 Abertura das propostas: 15/12/2026 17:00
-⏳ Propostas até: 18/12/2026 17:00 (faltam 22 horas)
-⭐ Nota 50/100
-🔗 https://pncp.gov.br/app/editais/07566516000147/2026/54
-📥 Edital: NÃO LOCALIZADO no PNCP
-📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/07566516000147/compras/2026/54/arquivos/2
-
-*2. 🏛️ DIRETORIA DE SAUDE DA POLICIA MILITAR HPM 1*
-📍 Natal/RN
-📑 Dispensa nº 57 · Processo 01510078.000962/2026-24
-📋 Aquisição de Material de Consumo para o setor de Assessoria de Informática da Diretoria de Saúde da PMRN.
-💰 SIGILOSO
-📦 NÃO LOCALIZADO nos itens
-📅 Abertura das propostas: 15/12/2026 08:00
-⏳ Propostas até: 18/12/2026 08:00 (faltam 13 horas)
-⭐ Nota 56/100
-🔗 https://pncp.gov.br/app/editais/08293185000181/2026/74
-📥 Edital: NÃO LOCALIZADO no PNCP
-📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/08293185000181/compras/2026/74/arquivos/3
 
 Critério da nota (0–100): valor 30 · aderência ao tema 30 · quantidades informadas 15 · prazo 15 · modalidade 10.

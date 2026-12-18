@@ -1,48 +1,48 @@
 {
- "verificado_em": "2026-12-17T18:29",
+ "verificado_em": "2026-12-18T17:56",
  "termos": {
-  "consultoria em tecnologia": 54,
-  "consultoria em tecnologia da informacao": 33,
+  "consultoria em tecnologia": 55,
+  "consultoria em tecnologia da informacao": 34,
   "consultoria de TI": 10,
-  "consultoria em TIC": 16,
+  "consultoria em TIC": 17,
   "consultoria em informatica": 16,
-  "assessoria em tecnologia": 41,
-  "assessoria em tecnologia da informacao": 14,
-  "assessoria em informatica": 22,
-  "consultoria especializada em sistemas": 73,
-  "consultoria tecnica especializada": 169,
+  "assessoria em tecnologia": 42,
+  "assessoria em tecnologia da informacao": 13,
+  "assessoria em informatica": 21,
+  "consultoria especializada em sistemas": 67,
+  "consultoria tecnica especializada": 162,
   "consultoria em transformacao digital": 1,
-  "transformacao digital": 65,
+  "transformacao digital": 64,
   "governanca de TI": 1,
   "governanca de dados": 15,
-  "plano diretor de tecnologia da informacao": 7,
-  "PDTI": 5,
+  "plano diretor de tecnologia da informacao": 6,
+  "PDTI": 2,
   "PDTIC": 1,
-  "consultoria em seguranca da informacao": 24,
-  "LGPD": 20,
-  "protecao de dados pessoais": 99,
+  "consultoria em seguranca da informacao": 22,
+  "LGPD": 17,
+  "protecao de dados pessoais": 97,
   "encarregado de dados": 3,
   "DPO": 2,
-  "consultoria em gestao de processos": 32,
-  "mapeamento de processos": 55,
-  "escritorio de projetos": 116,
-  "gestao de projetos de TI": 9,
-  "consultoria em dados": 45,
+  "consultoria em gestao de processos": 30,
+  "mapeamento de processos": 57,
+  "escritorio de projetos": 113,
+  "gestao de projetos de TI": 7,
+  "consultoria em dados": 42,
   "consultoria em inteligencia artificial": 3,
-  "consultoria em nuvem": 9,
+  "consultoria em nuvem": 10,
   "consultoria em infraestrutura de TI": 3,
-  "auditoria de sistemas": 59,
-  "auditoria de TI": 3,
-  "assessoria tecnica em sistemas": 87,
-  "governo digital": 56,
-  "cidade inteligente": 8
+  "auditoria de sistemas": 54,
+  "auditoria de TI": 4,
+  "assessoria tecnica em sistemas": 85,
+  "governo digital": 53,
+  "cidade inteligente": 7
  },
- "examinados": 724,
- "triados": 9,
- "abertas": 8,
- "soma_estimada": 67107052.35,
+ "examinados": 699,
+ "triados": 7,
+ "abertas": 6,
+ "soma_estimada": 67035652.35,
  "novas": 0,
- "urgentes": 2,
+ "urgentes": 1,
  "licitacoes": [
   {
    "numero_controle_pncp": "76105634000170-1-000321/2026",
@@ -140,7 +140,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 25.562515323009258,
+   "dias": 24.585464601412035,
    "nota": 86,
    "nova": false
   },
@@ -187,7 +187,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/2"
     }
    ],
-   "dias": 19.645848656342594,
+   "dias": 18.66879793474537,
    "nota": 76,
    "nova": false
   },
@@ -227,8 +227,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01067479000146/compras/2026/193/arquivos/2"
     }
    ],
-   "dias": 3.604181989675926,
-   "nota": 75,
+   "dias": 2.6271312680787036,
+   "nota": 70,
    "nova": false
   },
   {
@@ -287,9 +287,14 @@
      "titulo": "Anexo - Edital",
      "tipo": "Outros Documentos",
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/5"
+    },
+    {
+     "titulo": "Minuta de contrato",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/6"
     }
    ],
-   "dias": 11.811820878564815,
+   "dias": 10.834770156967593,
    "nota": 70,
    "nova": false
   },
@@ -329,7 +334,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
     }
    ],
-   "dias": 19.60348754523148,
+   "dias": 18.626436823634258,
    "nota": 62,
    "nova": false
   },
@@ -389,116 +394,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/7"
     }
    ],
-   "dias": 5.645154211898149,
+   "dias": 4.6681034903009255,
    "nota": 53,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "07566516000147-1-000054/2026",
-   "orgao_cnpj": "07566516000147",
-   "orgao_nome": "MUNICIPIO DE MARCO",
-   "unidade_nome": "Secretaria de Educação, Cultura e Desporto",
-   "municipio_nome": "Marco",
-   "uf": "CE",
-   "numero_sequencial": "54",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "consultoria especializada em sistemas",
-    "consultoria em dados"
-   ],
-   "cats": [],
-   "valor": 71400.0,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "016/2026-DE",
-   "processo": "016/2026-DE",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-15T17:00:00",
-   "encerramento": "2026-12-18T17:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada na prestação de serviço de assessoria e consultoria educacional destinado ao diagnóstico e à análise das bases de dados dos sistemas oficiais do INEP (Educacenso), junto à Secretaria de Educação e Cultura do Município de Marco/CE.",
-   "info": null,
-   "link_origem": "https://licitamaisbrasil.com.br/detalhes-do-edital/P-9lRBtxzWYumvFU",
-   "link_pncp": "https://pncp.gov.br/app/editais/07566516000147/2026/54",
-   "n_itens": 1,
-   "vol": {},
-   "mensal": 5950.0,
-   "meses": 12,
-   "arquivos": [
-    {
-     "titulo": "Solicitacao de Materiais/Servicos n  016/2026-DE",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07566516000147/compras/2026/54/arquivos/1"
-    },
-    {
-     "titulo": "ETP_Assessoria_Educacao_016_2026.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07566516000147/compras/2026/54/arquivos/2"
-    },
-    {
-     "titulo": "TR_Assessoria_Educacao_016_2026.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07566516000147/compras/2026/54/arquivos/3"
-    }
-   ],
-   "dias": 0.9375153230092593,
-   "nota": 50,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "08293185000181-1-000074/2026",
-   "orgao_cnpj": "08293185000181",
-   "orgao_nome": "DIRETORIA DE SAUDE DA POLICIA MILITAR HPM 1",
-   "unidade_nome": "ERN-DIRETORIA DE SAÚDE DA POLÍCIA MILITAR",
-   "municipio_nome": "Natal",
-   "uf": "RN",
-   "numero_sequencial": "74",
-   "ano": "2026",
-   "esfera_nome": "Estadual",
-   "termos": [
-    "assessoria em informatica"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "57",
-   "processo": "01510078.000962/2026-24",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-15T08:00:00",
-   "encerramento": "2026-12-18T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Aquisição de Material de Consumo para o setor de Assessoria de Informática da Diretoria de Saúde da PMRN.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=45654606000572026",
-   "link_pncp": "https://pncp.gov.br/app/editais/08293185000181/2026/74",
-   "n_itens": 18,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "AVISO DE CONTRATACAO.pdf",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08293185000181/compras/2026/74/arquivos/1"
-    },
-    {
-     "titulo": "SEI_46071892_Despacho.pdf",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08293185000181/compras/2026/74/arquivos/2"
-    },
-    {
-     "titulo": "69/2026.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08293185000181/compras/2026/74/arquivos/3"
-    },
-    {
-     "titulo": "122/2026.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08293185000181/compras/2026/74/arquivos/4"
-    }
-   ],
-   "dias": 0.5625153230092592,
-   "nota": 56,
    "nova": false
   }
  ]
