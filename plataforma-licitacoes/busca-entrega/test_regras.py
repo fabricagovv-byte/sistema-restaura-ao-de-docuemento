@@ -53,5 +53,17 @@ def test_revisao_manual():
     assert x["sel"] and x["nota"] == "conferido"
 
 
+def test_extensao_dos_documentos():
+    import io, zipfile
+    assert B.extensao(b"%PDF-1.7 ...", "2_edital") == ".pdf"                         # título sem extensão
+    z = io.BytesIO(); zipfile.ZipFile(z, "w").writestr("edital.pdf", b"%PDF")
+    assert B.extensao(z.getvalue(), "Edital e anexos") == ".zip"
+    o = io.BytesIO(); zf = zipfile.ZipFile(o, "w"); zf.writestr("mimetype", "application/vnd.oasis.opendocument.spreadsheet"); zf.close()
+    assert B.extensao(o.getvalue(), "anexo 1") == ".ods"
+    nome = B.nome_arquivo("2", "Anexo V - Planilha de composição de custos e formação de preços do ponto de função (editável)", ".zip")
+    assert nome.endswith(".zip") and len(nome) <= 90                               # corta o título, não a extensão
+    assert B.nome_arquivo("1", "Edital.pdf", ".pdf") == "1_edital.pdf"
+
+
 if __name__ == "__main__":
-    test_grupos(); test_estrela_e_fixo_mensal(); test_revisao_manual(); print("ok")
+    test_grupos(); test_estrela_e_fixo_mensal(); test_revisao_manual(); test_extensao_dos_documentos(); print("ok")

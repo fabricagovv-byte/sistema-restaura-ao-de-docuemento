@@ -390,20 +390,87 @@ def arquivos_pncp(x):
     return [f for f in r if f.get("statusAtivo", True)]
 
 
+EXT_ODF = {"text": ".odt", "spreadsheet": ".ods", "presentation": ".odp"}
+
+
+def extensao(cabeca, titulo=""):
+    """Extensão pelo conteúdo do arquivo. O título do PNCP muitas vezes vem sem ela, ou ela se
+    perde quando o nome é cortado, e aí o arquivo não abre no celular. `cabeca` = bytes do arquivo
+    (ou o caminho dele)."""
+    if isinstance(cabeca, str):
+        caminho = cabeca
+        with open(caminho, "rb") as fh:
+            cabeca = fh.read()
+    b = cabeca[:8]
+    ext_tit = os.path.splitext(titulo)[1].lower()
+    if b.startswith(b"%PDF"):
+        return ".pdf"
+    if b.startswith(b"Rar!"):
+        return ".rar"
+    if b.startswith(b"7z\xbc\xaf"):
+        return ".7z"
+    if b.startswith(b"\xd0\xcf\x11\xe0"):
+        return ext_tit if ext_tit in (".doc", ".xls", ".ppt") else ".doc"
+    if b.startswith(b"PK"):
+        try:
+            import io
+            nomes = zipfile.ZipFile(io.BytesIO(cabeca)).namelist()
+            if "mimetype" in nomes:
+                m = zipfile.ZipFile(io.BytesIO(cabeca)).read("mimetype").decode("ascii", "ignore")
+                for k, e in EXT_ODF.items():
+                    if m.endswith("opendocument." + k):
+                        return e
+            if "[Content_Types].xml" in nomes:
+                for pre, e in (("word/", ".docx"), ("xl/", ".xlsx"), ("ppt/", ".pptx")):
+                    if any(n.startswith(pre) for n in nomes):
+                        return e
+        except Exception:
+            pass
+        return ".zip"
+    if b.startswith(b"\x89PNG"):
+        return ".png"
+    if b.startswith(b"\xff\xd8\xff"):
+        return ".jpg"
+    if b.lstrip()[:5].lower() in (b"<!doc", b"<html"):
+        return ".html"
+    return ext_tit if 2 <= len(ext_tit) <= 5 else ""
+
+
+def nome_arquivo(chave, titulo, ext, n=90):
+    """`chave_titulo.ext`, cortando o título e nunca a extensão."""
+    base = titulo[: -len(ext)] if ext and titulo.lower().endswith(ext) else titulo
+    return slug(f"{chave}_{base}", n - len(ext)) + ext
+
+
+def _corrige_extensoes(d, ok):
+    """Arquivos baixados antes desta correção: põe a extensão que faltava."""
+    for chave, nome in list(ok["arquivos"].items()):
+        p = os.path.join(d, nome)
+        if not os.path.exists(p):
+            continue
+        ext = extensao(p, nome)
+        if ext and not nome.lower().endswith(ext):
+            novo = nome_arquivo(chave, nome.split("_", 1)[-1], ext)
+            os.replace(p, os.path.join(d, novo))
+            ok["arquivos"][chave] = novo
+
+
 def baixar_docs(x, docs_dir):
     """Baixa os arquivos que ainda não estão na pasta. Devolve (pasta, lista_de_arquivos, novos)."""
     d = os.path.join(docs_dir, pasta_de(x))
     os.makedirs(d, exist_ok=True)
     ok = ler(os.path.join(d, ".ok"), {"arquivos": {}})
+    _corrige_extensoes(d, ok)
     novos = 0
     for f in arquivos_pncp(x):
         chave = str(f.get("sequencialDocumento"))
         if chave in ok["arquivos"] and os.path.exists(os.path.join(d, ok["arquivos"][chave])):
             continue
-        nome = slug(f"{chave}_{f.get('titulo') or f.get('tipoDocumentoNome') or 'arquivo'}", 90)
+        titulo = f.get("titulo") or f.get("tipoDocumentoNome") or "arquivo"
         url = f.get("url") or f.get("uri")
         dados = http(url, binario=True, timeout=180) if url else None
         if dados:
+            nome = nome_arquivo(chave, titulo, extensao(dados, titulo))
             with open(os.path.join(d, nome), "wb") as fh:
                 fh.write(dados)
             ok["arquivos"][chave] = nome
