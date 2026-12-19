@@ -1,0 +1,83 @@
+{
+ "inicio": "2026-12-19T05:31:05.473096",
+ "execucao": "50449059389",
+ "passos": {
+  "ibge": 5571,
+  "pncp_propostas_abertas": {
+   "status": "ok",
+   "lidos": 23792,
+   "novos": 23792,
+   "atualizados": 0,
+   "chamadas": 476,
+   "mensagem": null
+  },
+  "pncp_publicados_e_alterados": {
+   "status": "ok",
+   "lidos": 32859,
+   "novos": 18354,
+   "atualizados": 2,
+   "chamadas": 675,
+   "mensagem": null
+  },
+  "pncp_pregoes_30_dias": {
+   "status": "parcial",
+   "lidos": 8800,
+   "novos": 7600,
+   "atualizados": 0,
+   "chamadas": 192,
+   "mensagem": "FalhaTemporaria: HTTP 503 persistente"
+  },
+  "comprasgov": {
+   "status": "ok",
+   "lidos": 3592,
+   "novos": 1344,
+   "atualizados": 13,
+   "chamadas": 19,
+   "mensagem": null
+  },
+  "pacote_anterior": {
+   "editais": 16302,
+   "documentos": 4381,
+   "textos": 2910
+  },
+  "documentos_relevantes": {
+   "editais": 5,
+   "itens": 36,
+   "documentos": 5,
+   "baixados": 5,
+   "falhas": []
+  },
+  "itens_e_documentos_listados": {
+   "alvo": 1347,
+   "com_indicio": 382,
+   "ja_detalhados": 1347,
+   "detalhados": 0,
+   "itens": 0,
+   "documentos": 0,
+   "falhas": 0
+  },
+  "itens_de_todos_os_editais": {
+   "sem_itens": 6643,
+   "alvo": 40,
+   "lidos": 40,
+   "itens": 637,
+   "viraram_ti_ou_documental": 0,
+   "falhas": 0,
+   "restam": 0
+  },
+  "querido_diario": {
+   "status": "erro",
+   "lidos": 0,
+   "novos": 0,
+   "atualizados": 0,
+   "chamadas": 4,
+   "mensagem": "FalhaTemporaria: HTTP 503 persistente"
+  }
+ },
+ "orcamento_minutos": 280.0,
+ "fim": "2026-12-19T07:16:02.369728",
+ "editais_exportados": 51090,
+ "editais_detalhados": 16342,
+ "municipios": 5571,
+ "exportado_em": "2026-12-19T07:16:44.998393"
+}
