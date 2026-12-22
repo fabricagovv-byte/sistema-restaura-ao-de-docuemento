@@ -1,46 +1,46 @@
 {
- "verificado_em": "2026-12-18T17:56",
+ "verificado_em": "2026-12-21T21:40",
  "termos": {
-  "consultoria em tecnologia": 55,
+  "consultoria em tecnologia": 56,
   "consultoria em tecnologia da informacao": 34,
-  "consultoria de TI": 10,
-  "consultoria em TIC": 17,
-  "consultoria em informatica": 16,
-  "assessoria em tecnologia": 42,
-  "assessoria em tecnologia da informacao": 13,
-  "assessoria em informatica": 21,
-  "consultoria especializada em sistemas": 67,
-  "consultoria tecnica especializada": 162,
-  "consultoria em transformacao digital": 1,
-  "transformacao digital": 64,
+  "consultoria de TI": 11,
+  "consultoria em TIC": 16,
+  "consultoria em informatica": 17,
+  "assessoria em tecnologia": 40,
+  "assessoria em tecnologia da informacao": 11,
+  "assessoria em informatica": 19,
+  "consultoria especializada em sistemas": 65,
+  "consultoria tecnica especializada": 166,
+  "consultoria em transformacao digital": 2,
+  "transformacao digital": 62,
   "governanca de TI": 1,
-  "governanca de dados": 15,
+  "governanca de dados": 14,
   "plano diretor de tecnologia da informacao": 6,
   "PDTI": 2,
   "PDTIC": 1,
-  "consultoria em seguranca da informacao": 22,
-  "LGPD": 17,
-  "protecao de dados pessoais": 97,
+  "consultoria em seguranca da informacao": 23,
+  "LGPD": 18,
+  "protecao de dados pessoais": 90,
   "encarregado de dados": 3,
   "DPO": 2,
-  "consultoria em gestao de processos": 30,
-  "mapeamento de processos": 57,
-  "escritorio de projetos": 113,
-  "gestao de projetos de TI": 7,
-  "consultoria em dados": 42,
+  "consultoria em gestao de processos": 29,
+  "mapeamento de processos": 54,
+  "escritorio de projetos": 107,
+  "gestao de projetos de TI": 6,
+  "consultoria em dados": 44,
   "consultoria em inteligencia artificial": 3,
-  "consultoria em nuvem": 10,
+  "consultoria em nuvem": 11,
   "consultoria em infraestrutura de TI": 3,
-  "auditoria de sistemas": 54,
+  "auditoria de sistemas": 50,
   "auditoria de TI": 4,
-  "assessoria tecnica em sistemas": 85,
-  "governo digital": 53,
+  "assessoria tecnica em sistemas": 86,
+  "governo digital": 49,
   "cidade inteligente": 7
  },
- "examinados": 699,
- "triados": 7,
- "abertas": 6,
- "soma_estimada": 67035652.35,
+ "examinados": 676,
+ "triados": 6,
+ "abertas": 5,
+ "soma_estimada": 6152434.85,
  "novas": 0,
  "urgentes": 1,
  "licitacoes": [
@@ -140,7 +140,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 24.585464601412035,
+   "dias": 21.43009970039352,
    "nota": 86,
    "nova": false
   },
@@ -187,48 +187,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/2"
     }
    ],
-   "dias": 18.66879793474537,
+   "dias": 15.513433033726852,
    "nota": 76,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "01067479000146-1-000193/2026",
-   "orgao_cnpj": "01067479000146",
-   "orgao_nome": "MUNICIPIO DE ANAPOLIS",
-   "unidade_nome": "PREFEITURA MUNICIPAL DE ANAPOLIS - GO",
-   "municipio_nome": "Anápolis",
-   "uf": "GO",
-   "numero_sequencial": "193",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "governanca de dados"
-   ],
-   "cats": [],
-   "valor": 60883217.5,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "91",
-   "processo": "01120.00003569/2025-17",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-04T08:00:00",
-   "encerramento": "2026-12-21T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "PE 091/2026 - Republicação - Contratação de empresa especializada para implementação de solução tecnológica integrada (geoportal/portal de governança municipal), destinada à aquisição, integração, processamento, correlação, análise e visualização geoespacial de dados, com vistas à geração contínua de indicadores, relatórios digitais estruturados e alertas operacionais, para suporte à tomada de decisão e à governança da gestão municipal de Anápolis.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98922105000912026",
-   "link_pncp": "https://pncp.gov.br/app/editais/01067479000146/2026/193",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "PE 091-2026 - Edital de Republicacao e Anexos.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01067479000146/compras/2026/193/arquivos/2"
-    }
-   ],
-   "dias": 2.6271312680787036,
-   "nota": 70,
    "nova": false
   },
   {
@@ -294,7 +254,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/6"
     }
    ],
-   "dias": 10.834770156967593,
+   "dias": 7.679405255949074,
    "nota": 70,
    "nova": false
   },
@@ -334,7 +294,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
     }
    ],
-   "dias": 18.626436823634258,
+   "dias": 15.47107192261574,
    "nota": 62,
    "nova": false
   },
@@ -394,8 +354,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00133185000102/compras/2026/30/arquivos/7"
     }
    ],
-   "dias": 4.6681034903009255,
-   "nota": 53,
+   "dias": 1.5127385892824075,
+   "nota": 48,
    "nova": false
   }
  ]
