@@ -1,0 +1,78 @@
+*🧠 BUSCA DIÁRIA — CONSULTORIA EM TECNOLOGIA*
+Fonte: PNCP (pncp.gov.br), verificado em 24/12/2026 19:14 (Brasília).
+35 palavras-chave · 646 editais examinados · *5 com proposta aberta* · soma estimada R$ 6.095.331,53
+🆕 Novas desde a busca anterior: 1 · ⏳ Encerram em até 3 dias: 0
+Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
+
+*🆕 NOVAS (1)*
+• MUNICIPIO DE SANTA MARIA DA SERRA (SP) — valor R$ 180.056,64 — até 13/01/2027 — https://pncp.gov.br/app/editais/44720530000180/2026/53
+
+*⭐ PREGÕES E CONCORRÊNCIAS, POR NOTA (5)*
+
+*1. 🏛️ MUNICIPIO DE COLOMBO*
+📍 Colombo/PR
+📑 Pregão - Eletrônico nº PCE 90 · Processo 46379/2026
+📋 Contratação de empresa especializada na prestação de serviços continuados de Tecnologia da Informação para o fornecimento de uma Solução Integrada de Transformação Digital e Desmaterialização de Processos Administrativos, em modalidade XaaS
+💰 R$ 5.154.241,60
+📦 15.850.000 páginas/imagens · 1.500 horas técnicas
+💵 R$ 28.634,68/mês × 180 meses
+📅 Abertura das propostas: 17/12/2026 09:00
+⏳ Propostas até: 12/01/2027 08:00 (faltam 18 dias)
+⭐ Nota 86/100
+🔗 https://pncp.gov.br/app/editais/76105634000170/2026/321
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/1
+📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/3
+
+*2. 🏛️ FUND.DE PREVID.COMPL.SERV.PUB.FED.PODER EXEC.*
+📍 Brasília/DF
+📑 Pregão - Eletrônico nº 61 · Processo 03750.010406.000001/2026-80
+📋 Contratação de empresa especializada para a prestação de serviços técnicos de consultoria em Governança e Gestão de Dados, compreendendo a realização de diagnóstico de maturidade (assessment), definição da estratégia e roteiro de implementação (Roadmap), imple
+💰 R$ 628.000,00
+📦 NÃO LOCALIZADO nos itens
+📅 Abertura das propostas: 14/12/2026 08:00
+⏳ Propostas até: 06/01/2027 10:00 (faltam 12 dias)
+⭐ Nota 76/100
+🔗 https://pncp.gov.br/app/editais/17312597000102/2026/7
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/3
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*3. 🏛️ MUNICIPIO DE SANTA MARIA DA SERRA* 🆕
+📍 Santa Maria da Serra/SP
+📑 Pregão - Eletrônico nº 031 · Processo 0267/2026
+📋 Contratação de empresa especializada para prestação de serviços de consultoria e suporte técnico-operacional na gestão de frota de veículos da Administração, incluindo a disponibilização de sistema informatizado para controle e gestão de abastecimento por QR-C
+💰 R$ 180.056,64
+📦 NÃO LOCALIZADO nos itens
+📅 Abertura das propostas: 22/12/2026 13:00
+⏳ Propostas até: 13/01/2027 09:30 (faltam 19 dias)
+⭐ Nota 70/100
+🔗 https://pncp.gov.br/app/editais/44720530000180/2026/53
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/44720530000180/compras/2026/53/arquivos/1
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*4. 🏛️ MUNICIPIO DE IPU - CAMARA MUNICIPAL*
+📍 Ipu/CE
+📑 Pregão - Eletrônico nº CMI-10.12.26-02-PE · Processo 0000120261204000186
+📋 Contratação de empresa especializada para prestação de serviços técnicos profissionais de consultoria em Tecnologia da Informação, com foco na implantação, configuração, integração, segurança, acessibilidade, desempenho e suporte técnico dos meios, sistemas e 
+💰 R$ 133.033,29
+📦 NÃO LOCALIZADO nos itens
+📅 Abertura das propostas: 11/12/2026 00:00
+⏳ Propostas até: 29/12/2026 13:59 (faltam 4 dias)
+⭐ Nota 65/100
+🔗 https://pncp.gov.br/app/editais/00784088000180/2026/13
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/1
+📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/4
+
+*5. 🏛️ (UO) ESP-PRODESP-CIA.PROC DE DADOS EST. SP*
+📍 Taboão da Serra/SP
+📑 Pregão - Eletrônico nº 4 · Processo 359.00000183/2026-11
+📋 Contratação de plataforma para segurança cibernética que realiza avaliação do nível de risco corporativo e tecnológico, com monitoramento de maturidade e auditoria, governança de segurança da informação, controles de pricacidade de dados.
+💰 SIGILOSO
+📦 NÃO LOCALIZADO nos itens
+📅 Abertura das propostas: 11/12/2026 08:00
+⏳ Propostas até: 06/01/2027 08:59 (faltam 12 dias)
+⭐ Nota 62/100
+🔗 https://pncp.gov.br/app/editais/62577929000135/2026/35
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+Critério da nota (0–100): valor 30 · aderência ao tema 30 · quantidades informadas 15 · prazo 15 · modalidade 10.

@@ -1,0 +1,343 @@
+{
+ "verificado_em": "2026-12-24T19:14",
+ "termos": {
+  "consultoria em tecnologia": 54,
+  "consultoria em tecnologia da informacao": 31,
+  "consultoria de TI": 11,
+  "consultoria em TIC": 14,
+  "consultoria em informatica": 15,
+  "assessoria em tecnologia": 42,
+  "assessoria em tecnologia da informacao": 13,
+  "assessoria em informatica": 18,
+  "consultoria especializada em sistemas": 66,
+  "consultoria tecnica especializada": 167,
+  "consultoria em transformacao digital": 1,
+  "transformacao digital": 54,
+  "governanca de TI": 1,
+  "governanca de dados": 14,
+  "plano diretor de tecnologia da informacao": 5,
+  "PDTI": 2,
+  "PDTIC": 1,
+  "consultoria em seguranca da informacao": 22,
+  "LGPD": 20,
+  "protecao de dados pessoais": 85,
+  "encarregado de dados": 5,
+  "DPO": 1,
+  "consultoria em gestao de processos": 28,
+  "mapeamento de processos": 51,
+  "escritorio de projetos": 94,
+  "gestao de projetos de TI": 7,
+  "consultoria em dados": 41,
+  "consultoria em inteligencia artificial": 1,
+  "consultoria em nuvem": 10,
+  "consultoria em infraestrutura de TI": 3,
+  "auditoria de sistemas": 50,
+  "auditoria de TI": 2,
+  "assessoria tecnica em sistemas": 82,
+  "governo digital": 45,
+  "cidade inteligente": 5
+ },
+ "examinados": 646,
+ "triados": 6,
+ "abertas": 5,
+ "soma_estimada": 6095331.529999999,
+ "novas": 1,
+ "urgentes": 0,
+ "licitacoes": [
+  {
+   "numero_controle_pncp": "76105634000170-1-000321/2026",
+   "orgao_cnpj": "76105634000170",
+   "orgao_nome": "MUNICIPIO DE COLOMBO",
+   "unidade_nome": "Departamento de Infraestrutura e Manutenção Tecnológica",
+   "municipio_nome": "Colombo",
+   "uf": "PR",
+   "numero_sequencial": "321",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "transformacao digital"
+   ],
+   "cats": [],
+   "valor": 5154241.6,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "PCE 90",
+   "processo": "46379/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-17T09:00:00",
+   "encerramento": "2027-01-12T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada na prestação de serviços continuados de Tecnologia da Informação para o fornecimento de uma Solução Integrada de Transformação Digital e Desmaterialização de Processos Administrativos, em modalidade XaaS",
+   "info": null,
+   "link_origem": null,
+   "link_pncp": "https://pncp.gov.br/app/editais/76105634000170/2026/321",
+   "n_itens": 12,
+   "vol": {
+    "pagina": 15850000,
+    "hora": 1500
+   },
+   "mensal": 28634.68,
+   "meses": 180,
+   "arquivos": [
+    {
+     "titulo": "PREGAO ELETRONICO 090 - CONTRATO - TRANSFORMACAO DIGITAL.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/1"
+    },
+    {
+     "titulo": "FORMALIZACAO_DA_DEMANDA.pdf",
+     "tipo": "Documento de Formalização da Demanda - DFD",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/2"
+    },
+    {
+     "titulo": "ESTUDO_TECNICO_PRELIMINAR_RETIFICADO.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/3"
+    },
+    {
+     "titulo": "MAPA_DE_RISCO.pdf",
+     "tipo": "Mapa de Riscos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/4"
+    },
+    {
+     "titulo": "TERMO_DE_REFERENCIA.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/5"
+    },
+    {
+     "titulo": "ANEXO_I.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/6"
+    },
+    {
+     "titulo": "ANEXO_II.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/7"
+    },
+    {
+     "titulo": "ANEXO_III_compressedpaginas1.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/8"
+    },
+    {
+     "titulo": "ANEXO_III_compressedpaginas2.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/9"
+    },
+    {
+     "titulo": "ANEXO_III_compressedpaginas3.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/10"
+    },
+    {
+     "titulo": "ANEXO_III_compressedpaginas4.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/11"
+    },
+    {
+     "titulo": "ANEXO_IV.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
+    }
+   ],
+   "dias": 18.531796315891203,
+   "nota": 86,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "17312597000102-1-000007/2026",
+   "orgao_cnpj": "17312597000102",
+   "orgao_nome": "FUND.DE PREVID.COMPL.SERV.PUB.FED.PODER EXEC.",
+   "unidade_nome": "FUND.DE PREVID.COMPL.SERV.PUB.FED.PODER EXEC.",
+   "municipio_nome": "Brasília",
+   "uf": "DF",
+   "numero_sequencial": "7",
+   "ano": "2026",
+   "esfera_nome": "Federal",
+   "termos": [
+    "consultoria tecnica especializada",
+    "governanca de dados",
+    "consultoria em dados"
+   ],
+   "cats": [],
+   "valor": 628000.0,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "61",
+   "processo": "03750.010406.000001/2026-80",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-14T08:00:00",
+   "encerramento": "2027-01-06T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada para a prestação de serviços técnicos de consultoria em Governança e Gestão de Dados, compreendendo a realização de diagnóstico de maturidade (assessment), definição da estratégia e roteiro de implementação (Roadmap), implementação de painéis de monitoramento (dashboard) e transferência de conhecimento.",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92632805000612026",
+   "link_pncp": "https://pncp.gov.br/app/editais/17312597000102/2026/7",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Ficha_Avaliacao_POC.zip",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/2"
+    },
+    {
+     "titulo": "0Pregao Eletronico n 61-2026 Consolidado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/3"
+    }
+   ],
+   "dias": 12.615129649224537,
+   "nota": 76,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "44720530000180-1-000053/2026",
+   "orgao_cnpj": "44720530000180",
+   "orgao_nome": "MUNICIPIO DE SANTA MARIA DA SERRA",
+   "unidade_nome": "Prefeitura Municial de Santa Maria da Serra",
+   "municipio_nome": "Santa Maria da Serra",
+   "uf": "SP",
+   "numero_sequencial": "53",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "consultoria especializada em sistemas",
+    "consultoria tecnica especializada"
+   ],
+   "cats": [],
+   "valor": 180056.64,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "031",
+   "processo": "0267/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-22T13:00:00",
+   "encerramento": "2027-01-13T09:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada para prestação de serviços de consultoria e suporte técnico-operacional na gestão de frota de veículos da Administração, incluindo a disponibilização de sistema informatizado para controle e gestão de abastecimento por QR-Code, sistema de rastreamento e monitoramento veicular, e serviços de suporte técnico e treinamento.",
+   "info": null,
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]UwTgCkFEtYtjhIpoHggKw_Epw7ay8BNwaBEjqGbTVHdRUASCa84gjzIDZUt1zkBVZ8rBACxRuyH/_YCS1mIkoQE8uw1Fz10D1pEE5Ws21hI=",
+   "link_pncp": "https://pncp.gov.br/app/editais/44720530000180/2026/53",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL__Prego_031_2026__Gesto_da_Frota",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44720530000180/compras/2026/53/arquivos/1"
+    }
+   ],
+   "dias": 19.594296315891203,
+   "nota": 70,
+   "nova": true
+  },
+  {
+   "numero_controle_pncp": "00784088000180-1-000013/2026",
+   "orgao_cnpj": "00784088000180",
+   "orgao_nome": "MUNICIPIO DE IPU - CAMARA MUNICIPAL",
+   "unidade_nome": "CÂMARA MUNICIPAL DE IPU",
+   "municipio_nome": "Ipu",
+   "uf": "CE",
+   "numero_sequencial": "13",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "consultoria em tecnologia",
+    "consultoria em tecnologia da informacao",
+    "consultoria de TI",
+    "consultoria especializada em sistemas",
+    "consultoria tecnica especializada",
+    "consultoria em seguranca da informacao",
+    "consultoria em dados",
+    "consultoria em infraestrutura de TI"
+   ],
+   "cats": [],
+   "valor": 133033.29,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "CMI-10.12.26-02-PE",
+   "processo": "0000120261204000186",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-11T00:00:00",
+   "encerramento": "2026-12-29T13:59:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada para prestação de serviços técnicos profissionais de consultoria em Tecnologia da Informação, com foco na implantação, configuração, integração, segurança, acessibilidade, desempenho e suporte técnico dos meios, sistemas e funcionalidades de TI usados para transparência ativa e passiva. O escopo visa a adequação técnica dos recursos tecnológicos aos critérios aplicáveis da ATRICON/PNTP (Programa Nacional de Transparência Pública), em conformidade com os requisitos tecnológicos decorrentes da Lei nº 12.527/2011 (LAI), junto à Câmara Municipal de Ipu/CE.",
+   "info": "",
+   "link_origem": "http://precodereferencia.m2atecnologia.com.br/c/xHF0pLYNQvStzoorKvOYuw.TBWUjFejB0WV/",
+   "link_pncp": "https://pncp.gov.br/app/editais/00784088000180/2026/13",
+   "n_itens": 2,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Edital",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/1"
+    },
+    {
+     "titulo": "Aviso",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/3"
+    },
+    {
+     "titulo": "Estudo Técnico Preliminar",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/4"
+    },
+    {
+     "titulo": "Anexo - Edital",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/5"
+    },
+    {
+     "titulo": "Minuta de contrato",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/6"
+    }
+   ],
+   "dias": 4.781101871446759,
+   "nota": 65,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "62577929000135-1-000035/2026",
+   "orgao_cnpj": "62577929000135",
+   "orgao_nome": "(UO) ESP-PRODESP-CIA.PROC DE DADOS EST. SP",
+   "unidade_nome": "ESP-CIA. PROCESSAMENTO DE DADOS ESTADO SP",
+   "municipio_nome": "Taboão da Serra",
+   "uf": "SP",
+   "numero_sequencial": "35",
+   "ano": "2026",
+   "esfera_nome": "Estadual",
+   "termos": [
+    "governanca de dados"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "4",
+   "processo": "359.00000183/2026-11",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-11T08:00:00",
+   "encerramento": "2027-01-06T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de plataforma para segurança cibernética que realiza avaliação do nível de risco corporativo e tecnológico, com monitoramento de maturidade e auditoria, governança de segurança da informação, controles de pricacidade de dados.",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=53320105000042026",
+   "link_pncp": "https://pncp.gov.br/app/editais/62577929000135/2026/35",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Comunicado 3 e edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
+    }
+   ],
+   "dias": 12.572768538113426,
+   "nota": 62,
+   "nova": false
+  }
+ ]
+}
