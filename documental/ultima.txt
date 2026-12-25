@@ -1,14 +1,11 @@
 *📂 BUSCA DIÁRIA — DIGITALIZAÇÃO, INDEXAÇÃO E GESTÃO DOCUMENTAL*
-Fonte: PNCP (pncp.gov.br), verificado em 24/12/2026 14:17 (Brasília).
-37 palavras-chave · 1.237 editais examinados · *29 com proposta aberta* · soma estimada R$ 28.418.295,17
-🆕 Novas desde a busca anterior: 4 · ⏳ Encerram em até 3 dias: 0
+Fonte: PNCP (pncp.gov.br), verificado em 25/12/2026 14:15 (Brasília).
+37 palavras-chave · 1.235 editais examinados · *29 com proposta aberta* · soma estimada R$ 28.418.295,17
+🆕 Novas desde a busca anterior: 0 · ⏳ Encerram em até 3 dias: 1
 Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
 
-*🆕 NOVAS (4)*
-• CAMARA MUNICIPAL DA ESTANCIA DE SOCORRO (SP) — valor R$ 942.904,80 — até 20/01/2027 — https://pncp.gov.br/app/editais/02039613000168/2026/24
-• MUNICIPIO DE SANTANA DO PARAISO (MG) — valor R$ 26.864,05 — até 15/01/2027 — https://pncp.gov.br/app/editais/38515573000120/2026/196
-• MINISTERIO DO MEIO AMBIENTE (RJ) — valor R$ 16.738,33 — até 30/12/2026 — https://pncp.gov.br/app/editais/37115375000700/2026/74
-• FUNDACAO JOAQUIM NABUCO FUNDAJ (PE) — valor R$ 7.183,26 — até 29/12/2026 — https://pncp.gov.br/app/editais/09773169000159/2026/152
+*⏳ ENCERRAM EM ATÉ 3 DIAS (1)*
+• 28/12/2026 08:00 — DEPARTAMENTO DE EDIFICACOES E ESTRADAS DE RODAGEM DO ESTADO DE MINAS GERAIS - DER-MG (MG) — valor R$ 21.830,21 — https://pncp.gov.br/app/editais/17309790000194/2026/212
 
 *⭐ PREGÕES E CONCORRÊNCIAS, POR NOTA (24)*
 
@@ -19,7 +16,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 5.510.669,60
 📦 250 horas técnicas · 6.000.000 páginas/imagens
 📅 Abertura das propostas: 03/12/2026 08:00
-⏳ Propostas até: 11/01/2027 09:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 09:00 (faltam 16 dias)
 ⭐ Nota 96/100
 🔗 https://pncp.gov.br/app/editais/95422986000102/2026/340
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/95422986000102/compras/2026/340/arquivos/1
@@ -32,7 +29,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 6.070.575,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 17/12/2026 11:41
-⏳ Propostas até: 20/01/2027 09:00 (faltam 26 dias)
+⏳ Propostas até: 20/01/2027 09:00 (faltam 25 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/18715599000105/2025/756
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/1
@@ -45,7 +42,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 720.000,00
 📦 600.000 páginas/imagens
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 11/01/2027 08:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 08:00 (faltam 16 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/09485046000112/2026/22
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/09485046000112/compras/2026/22/arquivos/1
@@ -58,7 +55,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 706.645,69
 📦 17.481 páginas/imagens
 📅 Abertura das propostas: 03/12/2026 10:00
-⏳ Propostas até: 12/01/2027 10:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 10:00 (faltam 17 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/03979572000152/2026/37
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03979572000152/compras/2026/37/arquivos/9
@@ -72,7 +69,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 15.850.000 páginas/imagens · 1.500 horas técnicas
 💵 R$ 28.634,68/mês × 180 meses
 📅 Abertura das propostas: 17/12/2026 09:00
-⏳ Propostas até: 12/01/2027 08:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 08:00 (faltam 17 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/76105634000170/2026/321
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/1
@@ -85,7 +82,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.983.739,30
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 14/12/2026 18:00
-⏳ Propostas até: 04/01/2027 07:59 (faltam 10 dias)
+⏳ Propostas até: 04/01/2027 07:59 (faltam 9 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/05193057000178/2026/213
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/1
@@ -98,7 +95,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.391.634,19
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 16/12/2026 09:00
-⏳ Propostas até: 05/01/2027 08:55 (faltam 11 dias)
+⏳ Propostas até: 05/01/2027 08:55 (faltam 10 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/04329527000115/2026/28
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/1
@@ -111,7 +108,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 7.500.000 páginas/imagens · 15.000 caixas
 📅 Abertura das propostas: 18/12/2026 09:00
-⏳ Propostas até: 20/01/2027 08:59 (faltam 26 dias)
+⏳ Propostas até: 20/01/2027 08:59 (faltam 25 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/81531162000158/2026/293
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/81531162000158/compras/2026/293/arquivos/1
@@ -124,7 +121,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 1.500.000 páginas/imagens · 100 horas técnicas
 📅 Abertura das propostas: 17/12/2026 23:00
-⏳ Propostas até: 28/12/2026 23:00 (faltam 4 dias)
+⏳ Propostas até: 28/12/2026 23:00 (faltam 3 dias)
 ⭐ Nota 77/100
 🔗 https://pncp.gov.br/app/editais/11285282000137/2026/123
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/11285282000137/compras/2026/123/arquivos/1
@@ -137,7 +134,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 145.000,00
 📦 500.000 páginas/imagens
 📅 Abertura das propostas: 10/12/2026 09:00
-⏳ Propostas até: 29/12/2026 08:59 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 08:59 (faltam 3 dias)
 ⭐ Nota 75/100
 🔗 https://pncp.gov.br/app/editais/00720532000101/2026/30
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00720532000101/compras/2026/30/arquivos/1
@@ -151,20 +148,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 100.000 páginas/imagens
 💵 R$ 2.202,59/mês × 12 meses
 📅 Abertura das propostas: 11/12/2026 08:00
-⏳ Propostas até: 30/12/2026 08:30 (faltam 5 dias)
+⏳ Propostas até: 30/12/2026 08:30 (faltam 4 dias)
 ⭐ Nota 75/100
 🔗 https://pncp.gov.br/app/editais/08110991000177/2026/68
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/08110991000177/compras/2026/68/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*12. 🏛️ CAMARA MUNICIPAL DA ESTANCIA DE SOCORRO* 🆕
+*12. 🏛️ CAMARA MUNICIPAL DA ESTANCIA DE SOCORRO*
 📍 Socorro/SP
 📑 Pregão - Eletrônico nº 1 · Processo 17/2026
 📋 Registro de preços para futuras e eventuais contratações de solução integrada de organização, inventário, captura e conversão do acervo documental da Câmara Municipal da Estância de Socorro, com fornecimento de caixas e insumos, licenciamento perpétuo e implan
 💰 R$ 942.904,80
 📦 250 metros lineares · 200.000 páginas/imagens · 100 horas técnicas
 📅 Abertura das propostas: 06/01/2027 09:30
-⏳ Propostas até: 20/01/2027 09:30 (faltam 26 dias)
+⏳ Propostas até: 20/01/2027 09:30 (faltam 25 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/02039613000168/2026/24
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/1
@@ -177,7 +174,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 411.974,56
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 08/01/2027 08:59 (faltam 14 dias)
+⏳ Propostas até: 08/01/2027 08:59 (faltam 13 dias)
 ⭐ Nota 70/100
 🔗 https://pncp.gov.br/app/editais/03184066000177/2026/129
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/1
@@ -190,7 +187,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 15/12/2026 22:00
-⏳ Propostas até: 31/12/2026 08:00 (faltam 6 dias)
+⏳ Propostas até: 31/12/2026 08:00 (faltam 5 dias)
 ⭐ Nota 67/100
 🔗 https://pncp.gov.br/app/editais/67996852000151/2026/40
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/1
@@ -204,20 +201,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 200 horas técnicas
 💵 R$ 6.655,51/mês × 12 meses
 📅 Abertura das propostas: 18/12/2026 18:00
-⏳ Propostas até: 12/01/2027 13:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 13:00 (faltam 17 dias)
 ⭐ Nota 66/100
 🔗 https://pncp.gov.br/app/editais/18712174000142/2026/181
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/3
 
-*16. 🏛️ MUNICIPIO DE SANTANA DO PARAISO* 🆕
+*16. 🏛️ MUNICIPIO DE SANTANA DO PARAISO*
 📍 Santana do Paraíso/MG
 📑 Pregão - Eletrônico nº 059 · Processo 121/2026
 📋 Contratação integrada de empresa especializada para a disponibilização de software de Gerenciamento Eletrônico de Documentos (GED) em arquitetura híbrida, associada à locação de equipamentos de digitalização integrados ao sistema, à execução dos serviços de im
 💰 R$ 26.864,05
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 23/12/2026 18:00
-⏳ Propostas até: 15/01/2027 13:00 (faltam 21 dias)
+⏳ Propostas até: 15/01/2027 13:00 (faltam 20 dias)
 ⭐ Nota 66/100
 🔗 https://pncp.gov.br/app/editais/38515573000120/2026/196
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/38515573000120/compras/2026/196/arquivos/1
@@ -230,7 +227,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 22.931,63
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 15/12/2026 09:00
-⏳ Propostas até: 11/01/2027 09:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 09:00 (faltam 16 dias)
 ⭐ Nota 66/100
 🔗 https://pncp.gov.br/app/editais/64925092000101/2026/82
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/1
@@ -243,7 +240,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 270.700,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 22/12/2026 08:00
-⏳ Propostas até: 08/01/2027 10:30 (faltam 14 dias)
+⏳ Propostas até: 08/01/2027 10:30 (faltam 13 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/07954480000179/2026/28159
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1
@@ -256,7 +253,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 176.186,29
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 11/12/2026 08:01
-⏳ Propostas até: 07/01/2027 09:00 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 09:00 (faltam 12 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/13825492000104/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13825492000104/compras/2027/1/arquivos/1
@@ -269,7 +266,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 3.633.773,37
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 09/12/2026 16:30
-⏳ Propostas até: 29/12/2026 09:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 09:00 (faltam 3 dias)
 ⭐ Nota 63/100
 🔗 https://pncp.gov.br/app/editais/18677591000100/2026/617
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18677591000100/compras/2026/617/arquivos/1
@@ -282,7 +279,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 668.217,15
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 01/04/2027 09:00
-⏳ Propostas até: 15/04/2027 18:00 (faltam 112 dias)
+⏳ Propostas até: 15/04/2027 18:00 (faltam 111 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/26989715000102/2026/2054
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1
@@ -295,7 +292,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 52.932,30
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 18/12/2026 08:00
-⏳ Propostas até: 06/01/2027 09:00 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:00 (faltam 11 dias)
 ⭐ Nota 60/100
 🔗 https://pncp.gov.br/app/editais/04293700000172/2026/303
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04293700000172/compras/2026/303/arquivos/1
@@ -309,7 +306,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens
 💵 R$ 5.834,88/mês × 12 meses
 📅 Abertura das propostas: 18/12/2026 14:00
-⏳ Propostas até: 21/01/2027 14:00 (faltam 27 dias)
+⏳ Propostas até: 21/01/2027 14:00 (faltam 26 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/76339688000109/2026/199
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76339688000109/compras/2026/199/arquivos/1
@@ -322,7 +319,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 32.820,27
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 11/12/2026 09:00
-⏳ Propostas até: 29/12/2026 08:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 08:00 (faltam 3 dias)
 ⭐ Nota 47/100
 🔗 https://pncp.gov.br/app/editais/01612528000184/2026/77
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/2
@@ -337,7 +334,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 62.052,01
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 29/12/2026 08:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 08:00 (faltam 3 dias)
 ⭐ Nota 55/100
 🔗 https://pncp.gov.br/app/editais/00509018000113/2026/2764
 📥 Edital: NÃO LOCALIZADO no PNCP
@@ -351,7 +348,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens
 💵 R$ 2.450,00/mês × 12 meses
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 29/12/2026 18:00 (faltam 5 dias)
+⏳ Propostas até: 29/12/2026 18:00 (faltam 4 dias)
 ⭐ Nota 49/100
 🔗 https://pncp.gov.br/app/editais/28715986000103/2026/28
 📥 Edital: NÃO LOCALIZADO no PNCP
@@ -364,33 +361,33 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 21.830,21
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 21/12/2026 15:34
-⏳ Propostas até: 28/12/2026 08:00 (faltam 3 dias)
-⭐ Nota 55/100
+⏳ Propostas até: 28/12/2026 08:00 (faltam 2 dias)
+⭐ Nota 50/100
 🔗 https://pncp.gov.br/app/editais/17309790000194/2026/212
 📥 Edital: NÃO LOCALIZADO no PNCP
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*4. 🏛️ MINISTERIO DO MEIO AMBIENTE* 🆕
+*4. 🏛️ MINISTERIO DO MEIO AMBIENTE*
 📍 Rio de Janeiro/RJ
 📑 Dispensa nº 207 · Processo 02011.001706/2026-32
 📋 Aquisição de mesa higienizadora de documentos destinada à higienização mecânica de acervos documentais em suporte papel.
 💰 R$ 16.738,33
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 30/12/2026 08:00 (faltam 5 dias)
+⏳ Propostas até: 30/12/2026 08:00 (faltam 4 dias)
 ⭐ Nota 41/100
 🔗 https://pncp.gov.br/app/editais/37115375000700/2026/74
 📥 Edital: NÃO LOCALIZADO no PNCP
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/1
 
-*5. 🏛️ FUNDACAO JOAQUIM NABUCO FUNDAJ* 🆕
+*5. 🏛️ FUNDACAO JOAQUIM NABUCO FUNDAJ*
 📍 Recife/PE
 📑 Dispensa nº 165 · Processo 23130.002189/2026-32
 📋 Aquisição de 02 (duas) unidades de scanners de mesa, com capacidade de digitalização em formato A3, destinados à realização dos processos de digitalização dos acervos iconográficos, musicográficos e textuais da Fundação Joaquim Nabuco.
 💰 R$ 7.183,26
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 23/12/2026 13:00
-⏳ Propostas até: 29/12/2026 08:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 08:00 (faltam 3 dias)
 ⭐ Nota 55/100
 🔗 https://pncp.gov.br/app/editais/09773169000159/2026/152
 📥 Edital: NÃO LOCALIZADO no PNCP

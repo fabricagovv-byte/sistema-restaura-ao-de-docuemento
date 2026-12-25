@@ -1,16 +1,16 @@
 *🛠️ SERVIÇOS DE TIC SEM PRODUTO PRONTO*
-Fonte: PNCP (pncp.gov.br), verificado em 24/12/2026 19:15 (Brasília).
-231 palavras-chave · 8.141 editais examinados · *226 com proposta aberta* · soma estimada R$ 1.753.242.392,22
-🆕 Novas desde a busca anterior: 44 · ⏳ Encerram em até 3 dias: 2
+Fonte: PNCP (pncp.gov.br), verificado em 25/12/2026 19:07 (Brasília).
+231 palavras-chave · 8.132 editais examinados · *231 com proposta aberta* · soma estimada R$ 1.765.639.225,24
+🆕 Novas desde a busca anterior: 14 · ⏳ Encerram em até 3 dias: 22
 Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
 
-*🏭 FÁBRICA E DESENVOLVIMENTO (45)*
+*🏭 FÁBRICA E DESENVOLVIMENTO (46)*
 
 *1. Vitória* (ES) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O DESENVOLVIMENTO, FORNECIMENTO, IMPLANTAÇÃO, INTEGRAÇÃO, CUSTOMIZAÇ
 💰 *R$ 26,2 mi* · 📦 *23 registros · 1 pontos de função · 72 horas técnicas · 2.200 UST · R$ 407.021/mês × 3* · 📅 06/01/2027 09:00 · ⭐ 100
 🔗 https://pncp.gov.br/app/editais/27142058000126/2026/802
 
-*2. Instituto Chico Mendes de Conservacao da Biod* (DF) 🆕 · Contratação de solução de tecnologia da informação e comunicação de desenvolvimento, manutenção e sustentação 
+*2. Instituto Chico Mendes de Conservacao da Biod* (DF) · Contratação de solução de tecnologia da informação e comunicação de desenvolvimento, manutenção e sustentação 
 💰 *R$ 9,7 mi* · 📦 *3.350 pontos de função* · 📅 11/01/2027 10:00 · ⭐ 96
 🔗 https://pncp.gov.br/app/editais/08829974000194/2026/107
 
@@ -26,7 +26,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *sigiloso* · 📦 *13.500 UST* · 📅 04/01/2027 10:00 · ⭐ 82
 🔗 https://pncp.gov.br/app/editais/49582441000138/2026/56
 
-*6. Secretaria de Estado de Trabalho do Distrito * (DF) 🆕 · Registro de preços para a contratação de empresa especializada na implantação e manutenção de pavimento asfált
+*6. Secretaria de Estado de Trabalho do Distrito * (DF) · Registro de preços para a contratação de empresa especializada na implantação e manutenção de pavimento asfált
 💰 *R$ 58,7 mi* · 📦 *PF citado no edital* · 📅 14/01/2027 10:00 · ⭐ 78
 🔗 https://pncp.gov.br/app/editais/34346776000180/2025/45
 
@@ -38,7 +38,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 54,5 mi* · 📦 *PF citado no edital* · 📅 20/01/2027 09:00 · ⭐ 76
 🔗 https://pncp.gov.br/app/editais/46392106000189/2027/1
 
-*9. Igarapé-Miri* (PA) 🆕 · CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA PRESTAÇÃO CONTINUADA DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO A
+*9. Igarapé-Miri* (PA) · CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA PRESTAÇÃO CONTINUADA DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO A
 💰 *R$ 1,2 mi* · 📦 *R$ 5.522/mês × 216* · 📅 11/01/2027 08:59 · ⭐ 76
 🔗 https://pncp.gov.br/app/editais/05191333000169/2026/101
 
@@ -50,144 +50,148 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 7,0 mi* · 📦 *UST citada no edital* · 📅 08/01/2027 09:00 · ⭐ 74
 🔗 https://pncp.gov.br/app/editais/46177523000109/2026/312
 
-*12. Subsecretaria da Administracao Central de Lic* (RS) 🆕 · Contratação de empresa especializada para a prestação dos serviços de desenvolvimento e manutenção evolutiva, 
-💰 *R$ 15,0 mi* · 📦 *PF citado no edital* · 📅 28/12 09:00 · ⭐ 73
-🔗 https://pncp.gov.br/app/editais/87958658000199/2026/1251
-
-*13. Agencia Nacional do Cinema* (RJ) · Contratação de serviços especializados de desenvolvimento, manutenção, sustentação e garantia da qualidade de 
+*12. Agencia Nacional do Cinema* (RJ) · Contratação de serviços especializados de desenvolvimento, manutenção, sustentação e garantia da qualidade de 
 💰 *R$ 5,7 mi* · 📦 *UST citada no edital* · 📅 30/12 10:45 · ⭐ 69
 🔗 https://pncp.gov.br/app/editais/04884574000120/2026/53
 
-*14. Galinhos* (RN) · OBTENÇÃO DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM INSTALAÇÃO E MAN
+*13. Galinhos* (RN) · OBTENÇÃO DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM INSTALAÇÃO E MAN
 💰 *R$ 161 mil* · 📦 *250 horas técnicas · R$ 6.675/mês × 12* · 📅 30/12 13:30 · ⭐ 69
 🔗 https://pncp.gov.br/app/editais/08110991000177/2026/69
 
-*15. Porto Alegre* (RS) · Contratação de empresa ou consórcio de empresas para elaboração de Projetos Básico-Executivos para Recuperação
+*14. Subsecretaria da Administracao Central de Lic* (RS) · Contratação de empresa especializada para a prestação dos serviços de desenvolvimento e manutenção evolutiva, 
+💰 *R$ 15,0 mi* · 📦 *PF citado no edital* · 📅 28/12 09:00 · ⭐ 68
+🔗 https://pncp.gov.br/app/editais/87958658000199/2026/1251
+
+*15. Porto Alegre* (RS) 🆕 · Contratação de empresa especializada para prestação de serviços de Verificação Independente, para auxiliar o M
+💰 *R$ 3,8 mi* · 📅 18/02/2027 08:59 · ⭐ 68
+🔗 https://pncp.gov.br/app/editais/92963560000160/2026/1688
+
+*16. Porto Alegre* (RS) · Contratação de empresa ou consórcio de empresas para elaboração de Projetos Básico-Executivos para Recuperação
 💰 *R$ 3,8 mi* · 📅 07/01/2027 08:59 · ⭐ 68
 🔗 https://pncp.gov.br/app/editais/92963560000160/2026/1312
 
-*16. Fundo Nacional de Desenvolvimento da Educacao* (DF) · Contratação de Solução Integrada de Educomunicação destinada à concepção, ao desenvolvimento e à implementação
+*17. Fundo Nacional de Desenvolvimento da Educacao* (DF) · Contratação de Solução Integrada de Educomunicação destinada à concepção, ao desenvolvimento e à implementação
 💰 *R$ 1,0 mi* · 📅 30/12 10:00 · ⭐ 65
 🔗 https://pncp.gov.br/app/editais/00378257000181/2026/57
 
-*17. Colinas* (RS) · Contratação de empresa especializada visando a prestação de serviços de instalação, implantação, fornecimento 
+*18. Colinas* (RS) · Contratação de empresa especializada visando a prestação de serviços de instalação, implantação, fornecimento 
 💰 *R$ 521 mil* · 📅 12/01/2027 08:59 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/94706140000123/2026/176
 
-*18. Pimenta Bueno* (RO) · Contratação de empresa especializada para prestação de serviços de desenvolvimento, implantação, migração de d
+*19. Pimenta Bueno* (RO) · Contratação de empresa especializada para prestação de serviços de desenvolvimento, implantação, migração de d
 💰 *R$ 243 mil* · 📦 *R$ 3.950/mês × 60* · 📅 11/01/2027 11:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/04092680000171/2026/160
 
-*19. Luzerna* (SC) · A presente licitação tem por objeto a contratação de empresa para prestação serviços técnicos continuados na á
+*20. Luzerna* (SC) · A presente licitação tem por objeto a contratação de empresa para prestação serviços técnicos continuados na á
 💰 *R$ 159 mil* · 📦 *R$ 13.274/mês × 12* · 📅 18/01/2027 13:20 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/01613428000172/2026/394
 
-*20. SAAE de Tocantins* (MG) · Contratação de empresa especializada para a prestação de serviço de solução integrada de gestão comercial de á
+*21. SAAE de Tocantins* (MG) · Contratação de empresa especializada para a prestação de serviço de solução integrada de gestão comercial de á
 💰 *R$ 119 mil* · 📦 *R$ 9.913/mês × 12* · 📅 06/01/2027 08:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/52142449000198/2026/10
 
-*21. Jacareí* (SP) · Contratação de serviços de substituição parcial, adequação e manutenção dos sistemas de bombas e Combate a Inc
+*22. Jacareí* (SP) · Contratação de serviços de substituição parcial, adequação e manutenção dos sistemas de bombas e Combate a Inc
 💰 *R$ 954 mil* · 📅 21/01/2027 09:29 · ⭐ 62
 🔗 https://pncp.gov.br/app/editais/46694139000183/2026/1107
 
-*22. Empresa de Pesquisa Agropecuaria e Extensao R* (SC) · Contratação de empresa especializada em desenvolvimento de software, ciência de dados, geoprocessamento, banco
+*23. Empresa de Pesquisa Agropecuaria e Extensao R* (SC) · Contratação de empresa especializada em desenvolvimento de software, ciência de dados, geoprocessamento, banco
 💰 *sigiloso* · 📦 *PF citado no edital* · 📅 13/01/2027 09:00 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/83052191000162/2027/1
 
-*23. Porto Alegre Departamento Municipal de Aguas * (RS) · Serviço de Vetorização e Georreferenciamento dos Detalhamentos de Rede de Água
+*24. Porto Alegre Departamento Municipal de Aguas * (RS) · Serviço de Vetorização e Georreferenciamento dos Detalhamentos de Rede de Água
 💰 *R$ 174 mil* · 📅 05/01/2027 08:29 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/92924901000198/2026/303
 
-*24. Câmara de Marília* (SP) · Contratação de empresa especializada para prestação de serviços de hospedagem em nuvem para os sistemas e o Po
+*25. Câmara de Marília* (SP) · Contratação de empresa especializada para prestação de serviços de hospedagem em nuvem para os sistemas e o Po
 💰 *R$ 115 mil* · 📅 13/01/2027 09:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/44478196000108/2026/27
 
-*25. Canela* (RS) · Contratação de assessoria técnica especializada para a elaboração do projeto e assessoramento técnico e admini
+*26. Canela* (RS) · Contratação de assessoria técnica especializada para a elaboração do projeto e assessoramento técnico e admini
 💰 *R$ 114 mil* · 📅 07/01/2027 09:00 · ⭐ 56
 🔗 https://pncp.gov.br/app/editais/88585518000185/2026/708
 
-*26. Marizópolis* (PB) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO MENSAL, POR PRAZO ESTIMADO DE 12 (DOZE) MESES, DE SISTEMAS
+*27. Marizópolis* (PB) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A LOCAÇÃO MENSAL, POR PRAZO ESTIMADO DE 12 (DOZE) MESES, DE SISTEMAS
 💰 *R$ 90 mil* · 📦 *R$ 7.508/mês × 12* · 📅 30/12 08:30 · ⭐ 55
 🔗 https://pncp.gov.br/app/editais/01612941000149/2026/47
-
-*27. Empresa Municipal De P… de Montes Claros* (MG) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE RASTREAMENTO VEICULAR
-💰 *sigiloso* · 📅 28/12 08:00 · ⭐ 55
-🔗 https://pncp.gov.br/app/editais/05097946000131/2026/30
 
 *28. Conselho Regional de Enfermagem de Pernambuco* (PE) · Contratação de empresa especializada para disponibilização, implantação e suporte de plataforma de Programa de
 💰 *R$ 68 mil* · 📅 11/01/2027 09:15 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/11674777000158/2026/45
 
-*29. Câmara de Soledade de Minas* (MG) · Disponibilização do beneficio por meio do cartão eletrônico com Chip de segurança, associado a aplicativo para
+*29. Jeceaba* (MG) 🆕 · Contratação de empresa especializada para fornecimento, implantação, configuração, treinamento, suporte técnic
+💰 *R$ 43 mil* · 📅 04/01/2027 08:55 · ⭐ 54
+🔗 https://pncp.gov.br/app/editais/20356739000148/2026/147
+
+*30. Câmara de Soledade de Minas* (MG) · Disponibilização do beneficio por meio do cartão eletrônico com Chip de segurança, associado a aplicativo para
 💰 *R$ 13 mil* · 📦 *R$ 1.110/mês × 12* · 📅 09/09/2027 15:01 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/08510524000134/2026/24
 
-*30. (Uo) Esp-Prodesp-Cia.Proc de Dados Est. Sp* (SP) · Prestação de serviços de apoio técnico especializado em tecnologias Microsoft, contemplando desenvolvimento, c
+*31. (Uo) Esp-Prodesp-Cia.Proc de Dados Est. Sp* (SP) · Prestação de serviços de apoio técnico especializado em tecnologias Microsoft, contemplando desenvolvimento, c
 💰 *R$ 0 mil* · 📅 05/01/2027 09:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/62577929000135/2026/51
 
-*31. Colíder* (MT) · Contratação de empresa especializada para implantação e operação de sistema informatizado para administração, 
+*32. Colíder* (MT) · Contratação de empresa especializada para implantação e operação de sistema informatizado para administração, 
 💰 *R$ 0 mil* · 📅 11/01/2027 08:29 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/15023930000138/2026/141
 
-*32. Secretaria de Estado de Educacao* (PA) · Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende serviço especializado de su
+*33. Secretaria de Estado de Educacao* (PA) · Prestação de serviço de Solução Integrada de Reconhecimento Facial, que compreende serviço especializado de su
 💰 *R$ 0 mil* · 📅 08/06/2027 11:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/05054937000163/2026/41
 
-*33. Departamento Estadual de Transito de Alagoas* (AL) · Credenciamento de pessoas jurídicas especializadas para o fornecimento de etiquetas de segurança e para o dese
+*34. Departamento Estadual de Transito de Alagoas* (AL) · Credenciamento de pessoas jurídicas especializadas para o fornecimento de etiquetas de segurança e para o dese
 💰 *não localizado* · 📅 02/09/2031 08:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/04302189000128/2026/20
 
-*34. Brusque* (SC) · Credenciamento de empresas para implantação e gestão de soluções tecnológicas de integração de sistemas tribut
+*35. Brusque* (SC) · Credenciamento de empresas para implantação e gestão de soluções tecnológicas de integração de sistemas tribut
 💰 *não localizado* · 📅 07/12/2027 08:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/83102343000194/2026/311
 
-*35. Ipu* (CE) · Contratação de empresa especializada para prestação de serviços técnicos continuados de implantação, disponibi
+*36. Ipu* (CE) · Contratação de empresa especializada para prestação de serviços técnicos continuados de implantação, disponibi
 💰 *R$ 225 mil* · 📅 29/12 09:59 · ⭐ 53
 🔗 https://pncp.gov.br/app/editais/00784088000180/2026/14
-
-*36. Sousa* (PB) · Contratação de empresa especializada para cessão de direito de uso, em caráter temporário, de sistema informat
-💰 *R$ 155 mil* · 📅 28/12 07:59 · ⭐ 53
-🔗 https://pncp.gov.br/app/editais/08999674000153/2026/219
 
 *37. Conselho Regional de Contabilidade do Espirit* (ES) · Credenciamento de pessoas jurídicas, para a formação de cadastro de professores, aptos a ministrar cursos pres
 💰 *R$ 100 mil* · 📅 31/07/2029 18:00 · ⭐ 52
 🔗 https://pncp.gov.br/app/editais/28163343000196/2024/44
 
-*38. Passira* (PE) 🆕 · Contratação de Empresa Especializada para a Prestação de Serviço de Locação de 22 (vinte e dois) relógios elet
+*38. Empresa Municipal De P… de Montes Claros* (MG) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE RASTREAMENTO VEICULAR
+💰 *sigiloso* · 📅 28/12 08:00 · ⭐ 50
+🔗 https://pncp.gov.br/app/editais/05097946000131/2026/30
+
+*39. Passira* (PE) · Contratação de Empresa Especializada para a Prestação de Serviço de Locação de 22 (vinte e dois) relógios elet
 💰 *R$ 40 mil* · 📦 *R$ 3.300/mês × 12* · 📅 30/12 09:00 · ⭐ 49
 🔗 https://pncp.gov.br/app/editais/11097300000157/2026/78
 
-*39. Nova Timboteua* (PA) 🆕 · Contratação de empresa especializada para prestação de serviços técnicos continuados de administração, gerenci
-💰 *R$ 19 mil* · 📦 *R$ 1.621/mês × 12* · 📅 28/12 07:00 · ⭐ 49
-🔗 https://pncp.gov.br/app/editais/05149125000100/2026/23
-
-*40. Conselho Regional de Educacao Fisica da 16 Re* (RN) 🆕 · 1.1. Contratação de serviços de tecnologia da informação e comunicação, compreendendo serviço de e-mail corpor
+*40. Conselho Regional de Educacao Fisica da 16 Re* (RN) · 1.1. Contratação de serviços de tecnologia da informação e comunicação, compreendendo serviço de e-mail corpor
 💰 *R$ 10 mil* · 📦 *R$ 862/mês × 12* · 📅 29/12 08:00 · ⭐ 49
 🔗 https://pncp.gov.br/app/editais/23603274000170/2026/33
 
-*41. Brumado* (BA) · Credenciamento de empresa(s) especializada(s) na prestação de serviços técnicos de captação de recursos, elabo
-💰 *R$ 0 mil* · 📅 28/04/2027 00:00 · ⭐ 48
-🔗 https://pncp.gov.br/app/editais/14105704000133/2026/58
+*41. Sousa* (PB) · Contratação de empresa especializada para cessão de direito de uso, em caráter temporário, de sistema informat
+💰 *R$ 155 mil* · 📅 28/12 07:59 · ⭐ 48
+🔗 https://pncp.gov.br/app/editais/08999674000153/2026/219
 
-*42. Rondon do Pará* (PA) 🆕 · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DE SERVIÇOS TÉCNICOS DE GEORREFERENCIAMENTO E PARCELAMENTO DO
+*42. Rondon do Pará* (PA) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA EXECUÇÃO DE SERVIÇOS TÉCNICOS DE GEORREFERENCIAMENTO E PARCELAMENTO DO
 💰 *R$ 131 mil* · 📅 30/12 08:29 · ⭐ 47
 🔗 https://pncp.gov.br/app/editais/04780953000170/2026/108
 
-*43. Tribunal Superior Eleitoral* (PA) 🆕 · Prestação de serviços de digitalização, virtualização e desenvolvimento de experiência virtual interativa do C
+*43. Nova Timboteua* (PA) · Contratação de empresa especializada para prestação de serviços técnicos continuados de administração, gerenci
+💰 *R$ 19 mil* · 📦 *R$ 1.621/mês × 12* · 📅 28/12 07:00 · ⭐ 44
+🔗 https://pncp.gov.br/app/editais/05149125000100/2026/23
+
+*44. Tribunal Superior Eleitoral* (PA) · Prestação de serviços de digitalização, virtualização e desenvolvimento de experiência virtual interativa do C
 💰 *R$ 62 mil* · 📅 29/12 08:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/00509018000113/2026/2764
 
-*44. Franco da Rocha* (SP) · Contratação de empresa especializada para o fornecimento de 5 (cinco) licenças de uso de plataforma corporativ
-💰 *R$ 23 mil* · 📅 28/12 08:30 · ⭐ 43
-🔗 https://pncp.gov.br/app/editais/46523080000160/2026/231
-
-*45. Caixa de Assistencia Previdencia e Pensoes do* (RJ) 🆕 · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO, COMPREENDENDO A HOS
+*45. Caixa de Assistencia Previdencia e Pensoes do* (RJ) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO, COMPREENDENDO A HOS
 💰 *R$ 12 mil* · 📅 30/12 07:59 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/02624843000194/2026/7
 
+*46. Franco da Rocha* (SP) · Contratação de empresa especializada para o fornecimento de 5 (cinco) licenças de uso de plataforma corporativ
+💰 *R$ 23 mil* · 📅 28/12 08:30 · ⭐ 38
+🔗 https://pncp.gov.br/app/editais/46523080000160/2026/231
 
-*🔧 SUSTENTAÇÃO E MANUTENÇÃO DE SISTEMAS (13)*
+
+*🔧 SUSTENTAÇÃO E MANUTENÇÃO DE SISTEMAS (14)*
 
 *1. TJ Rio De Janeiro* (RJ) · Prestação de serviços na área de tecnologia da informação, de forma continuada, por demandas sucessivas e limi
 💰 *R$ 96,9 mi* · 📦 *840 PF (lidos no edital/TR — conferir)* · 📅 12/01/2027 14:00 · ⭐ 100
@@ -205,17 +209,17 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 28,5 mi* · 📦 *PF citado no edital* · 📅 11/01/2027 15:00 · ⭐ 78
 🔗 https://pncp.gov.br/app/editais/28538734000148/2027/11
 
-*5. Ministerio da Fazenda* (PA) · Contratação de empresa prestação de Serviços Gerenciados de Segurança Operacional Cibernética (SOC), no modelo
-💰 *sigiloso* · 📦 *5.000 UST (lidas no edital/TR — conferir) · PF citado no edital* · 📅 28/12 10:00 · ⭐ 77
-🔗 https://pncp.gov.br/app/editais/00394460000141/2026/764
-
-*6. Ministerio da Justica e Seguranca Publica* (MT) · Trata-se da necessidade de contratação de empresa especializada na prestação de serviços de suporte à infraest
+*5. Ministerio da Justica e Seguranca Publica* (MT) · Trata-se da necessidade de contratação de empresa especializada na prestação de serviços de suporte à infraest
 💰 *R$ 2,0 mi* · 📦 *R$ 21.546/mês × 30* · 📅 06/01/2027 09:00 · ⭐ 76
 🔗 https://pncp.gov.br/app/editais/00394494000136/2027/9
 
-*7. Tribunal Regional Federal da 6A Regiao* (MG) 🆕 · Contratação de Serviços Especializados de Sustentação e Evolução dos Sistemas de Business Intelligence, Analyt
+*6. Tribunal Regional Federal da 6A Regiao* (MG) · Contratação de Serviços Especializados de Sustentação e Evolução dos Sistemas de Business Intelligence, Analyt
 💰 *R$ 5,3 mi* · 📦 *PF citado no edital* · 📅 11/01/2027 10:30 · ⭐ 74
 🔗 https://pncp.gov.br/app/editais/47784477000179/2027/2
+
+*7. Ministerio da Fazenda* (PA) · Contratação de empresa prestação de Serviços Gerenciados de Segurança Operacional Cibernética (SOC), no modelo
+💰 *sigiloso* · 📦 *5.000 UST (lidas no edital/TR — conferir) · PF citado no edital* · 📅 28/12 10:00 · ⭐ 72
+🔗 https://pncp.gov.br/app/editais/00394460000141/2026/764
 
 *8. Itaú de Minas* (MG) · Softwares de gestão pública municipal, implantação, instalação, configuração, parametrização, conversão e migr
 💰 *R$ 621 mil* · 📅 05/01/2027 09:10 · ⭐ 64
@@ -225,26 +229,30 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 373 mil* · 📅 06/01/2027 10:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/62002886000160/2027/1
 
-*10. Irapuru* (SP) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A CESSÃO DE DIREITO DE USO (LOCAÇÃO), IMPLANTAÇÃO, CONVERSÃO E MIGRA
+*10. Ministerio da Mulher, da Familia e dos Direit* (DF) 🆕 · Contratação de empresa especializada para a prestação de serviços continuados de manutenção preventiva e corre
+💰 *R$ 222 mil* · 📅 12/01/2027 10:00 · ⭐ 58
+🔗 https://pncp.gov.br/app/editais/27136980000100/2026/52
+
+*11. Irapuru* (SP) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A CESSÃO DE DIREITO DE USO (LOCAÇÃO), IMPLANTAÇÃO, CONVERSÃO E MIGRA
 💰 *sigiloso* · 📅 30/12 09:00 · ⭐ 55
 🔗 https://pncp.gov.br/app/editais/44926723000191/2026/107
 
-*11. Ministerio da Justica e Seguranca Publica* (SC) · Contratação de empresa especializada para prestação de serviços técnicos continuados na área de Tecnologia da 
-💰 *sigiloso* · 📅 28/12 09:00 · ⭐ 55
+*12. Ministerio da Justica e Seguranca Publica* (SC) · Contratação de empresa especializada para prestação de serviços técnicos continuados na área de Tecnologia da 
+💰 *sigiloso* · 📅 28/12 09:00 · ⭐ 50
 🔗 https://pncp.gov.br/app/editais/00394494000136/2026/1507
 
-*12. Empresa Brasileira de Servicos Hospitalares -* (AM) · Fornecimento de componentes de Tecnologia da Informação destinados à manutenção, reposição e sustentação da in
-💰 *sigiloso* · 📦 *PF citado no edital* · 📅 28/12 09:00 · ⭐ 49
+*13. Empresa Brasileira de Servicos Hospitalares -* (AM) · Fornecimento de componentes de Tecnologia da Informação destinados à manutenção, reposição e sustentação da in
+💰 *sigiloso* · 📦 *PF citado no edital* · 📅 28/12 09:00 · ⭐ 44
 🔗 https://pncp.gov.br/app/editais/15126437000305/2026/5154
 
-*13. Itatiaiuçu* (MG) · Contratação empresa especializada em serviços de manutenção corretiva de nobreaks com troca de peças e bateria
+*14. Itatiaiuçu* (MG) · Contratação empresa especializada em serviços de manutenção corretiva de nobreaks com troca de peças e bateria
 💰 *R$ 14 mil* · 📅 29/12 09:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/18691766000125/2026/113
 
 
-*🎧 SERVICE DESK E SUPORTE (42)*
+*🎧 SERVICE DESK E SUPORTE (43)*
 
-*1. Subsecretaria da Administracao Central de Lic* (RS) 🆕 · Contratação de solução tecnológica integrada destinada à gestão dos processos de Saúde e Segurança do Trabalho
+*1. Subsecretaria da Administracao Central de Lic* (RS) · Contratação de solução tecnológica integrada destinada à gestão dos processos de Saúde e Segurança do Trabalho
 💰 *R$ 6,5 mi* · 📦 *300 horas técnicas · R$ 104.758/mês × 60 · PF citado no edital* · 📅 13/01/2027 09:00 · ⭐ 90
 🔗 https://pncp.gov.br/app/editais/87958658000199/2027/39
 
@@ -252,7 +260,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 9,7 mi* · 📦 *R$ 43.636/mês × 12* · 📅 06/01/2027 08:59 · ⭐ 80
 🔗 https://pncp.gov.br/app/editais/18303156000107/2026/251
 
-*3. Instituto Brasileiro de Museus - Ibram* (DF) 🆕 · Contratação de serviços comuns e continuados de operação de infraestrutura e atendimento aos usuários de Tecno
+*3. Instituto Brasileiro de Museus - Ibram* (DF) · Contratação de serviços comuns e continuados de operação de infraestrutura e atendimento aos usuários de Tecno
 💰 *R$ 6,4 mi* · 📦 *R$ 98.614/mês × 24 · UST citada no edital · PF citado no edital* · 📅 12/01/2027 10:00 · ⭐ 80
 🔗 https://pncp.gov.br/app/editais/10898596000142/2027/1
 
@@ -260,21 +268,21 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 5,6 mi* · 📦 *R$ 466.640/mês × 12* · 📅 18/01/2027 08:59 · ⭐ 80
 🔗 https://pncp.gov.br/app/editais/03517102000177/2026/83
 
-*5. Agencia Municipal de Tecnologia da Informacao* (MS) · Contratação de serviços técnicos continuados especializados na área de Tecnologia da Informação – TI, compreen
-💰 *R$ 15,5 mi* · 📦 *R$ 644.750/mês × 24 · PF citado no edital* · 📅 28/12 08:59 · ⭐ 79
-🔗 https://pncp.gov.br/app/editais/07337989000172/2026/5
-
-*6. São Bernardo do Campo* (SP) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA DA INFORMAÇÃO (TI) PARA A PRESTAÇÃO DE SERVIÇOS CONTINUADOS
+*5. São Bernardo do Campo* (SP) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM TECNOLOGIA DA INFORMAÇÃO (TI) PARA A PRESTAÇÃO DE SERVIÇOS CONTINUADOS
 💰 *R$ 16,2 mi* · 📅 07/01/2027 09:00 · ⭐ 78
 🔗 https://pncp.gov.br/app/editais/46523239000147/2026/603
 
-*7. Lagoa Santa* (MG) · CONTRATAÇÃO DE LOCAÇÃO DE INFRAESTRUTURA HIPERCONVERGENTE PARA MODERNIZAÇÃO COMPLETA DA INFRAESTRUTURA DE DATA
+*6. Lagoa Santa* (MG) · CONTRATAÇÃO DE LOCAÇÃO DE INFRAESTRUTURA HIPERCONVERGENTE PARA MODERNIZAÇÃO COMPLETA DA INFRAESTRUTURA DE DATA
 💰 *R$ 11,0 mi* · 📅 19/01/2027 09:01 · ⭐ 78
 🔗 https://pncp.gov.br/app/editais/73357469000156/2026/192
 
-*8. Criciúma* (SC) · Contratação de empresa especializada para prestação de serviços técnicos de infraestrutura de tecnologia da in
-💰 *R$ 709 mil* · 📦 *4.400 horas técnicas* · 📅 28/12 08:30 · ⭐ 75
-🔗 https://pncp.gov.br/app/editais/82916818000113/2026/235
+*7. Agencia Municipal de Tecnologia da Informacao* (MS) · Contratação de serviços técnicos continuados especializados na área de Tecnologia da Informação – TI, compreen
+💰 *R$ 15,5 mi* · 📦 *R$ 644.750/mês × 24 · PF citado no edital* · 📅 28/12 08:59 · ⭐ 74
+🔗 https://pncp.gov.br/app/editais/07337989000172/2026/5
+
+*8. Atibaia* (SP) 🆕 · CONTRATAÇÃO DE SERVIÇOS CONTINUADOS DE GERENCIAMENTO INTEGRADO DE SEGURANÇA, INCLUINDO FORNECIMENTO EM COMODAT
+💰 *R$ 7,2 mi* · 📅 20/01/2027 09:30 · ⭐ 74
+🔗 https://pncp.gov.br/app/editais/45279635000108/2026/1074
 
 *9. Comissao de Valores Mobiliarios* (RJ) · Contratação de serviços de integrador de nuvens públicas (cloud broker), para atendimento das demandas de comp
 💰 *R$ 19,5 mi* · 📅 30/12 10:00 · ⭐ 73
@@ -292,13 +300,13 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 1,8 mi* · 📦 *PF citado no edital* · 📅 14/01/2027 08:50 · ⭐ 70
 🔗 https://pncp.gov.br/app/editais/46634440000100/2026/352
 
-*13. Planalto* (RS) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O LICENCIAMENTO DE USO (LOCAÇÃO), IMPLANTAÇÃO, MANUTENÇÃO E SUPORTE 
-💰 *R$ 1,1 mi* · 📅 06/01/2027 08:30 · ⭐ 70
-🔗 https://pncp.gov.br/app/editais/87612891000115/2026/102
-
-*14. Olho d'Água das Flores* (AL) 🆕 · Contratação de empresa especializada para disponibilização, em regime de comodato, implantação, configuração, 
+*13. Olho d'Água das Flores* (AL) · Contratação de empresa especializada para disponibilização, em regime de comodato, implantação, configuração, 
 💰 *R$ 1,0 mi* · 📅 08/01/2027 10:30 · ⭐ 70
 🔗 https://pncp.gov.br/app/editais/12251468000138/2027/1
+
+*14. Criciúma* (SC) · Contratação de empresa especializada para prestação de serviços técnicos de infraestrutura de tecnologia da in
+💰 *R$ 709 mil* · 📦 *4.400 horas técnicas* · 📅 28/12 08:30 · ⭐ 70
+🔗 https://pncp.gov.br/app/editais/82916818000113/2026/235
 
 *15. Secretaria da Educacao-Sec* (BA) · Credenciamento de interessados para prestação dos serviços em docência, consultoria, palestras e docência em e
 💰 *não localizado* · 📦 *1 horas técnicas* · 📅 12/05/2027 00:00 · ⭐ 70
@@ -308,7 +316,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 5,4 mi* · 📅 21/12/2027 00:00 · ⭐ 68
 🔗 https://pncp.gov.br/app/editais/14105704000133/2026/188
 
-*17. Prodam Processamento de Dados Amazonas S A* (AM) 🆕 · Contratação de empresa especializada para prestação de Serviços Gerenciados de Segurança da Informação, compre
+*17. Prodam Processamento de Dados Amazonas S A* (AM) · Contratação de empresa especializada para prestação de Serviços Gerenciados de Segurança da Informação, compre
 💰 *R$ 677 mil* · 📅 15/01/2027 10:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/04407920000180/2027/2
 
@@ -348,57 +356,57 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *sigiloso* · 📅 12/01/2027 09:30 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/16636540000104/2026/67
 
-*27. TRE (AL)* (AL) · Contratação de extensão de garantia e suporte técnico para a plataforma VMware (VMware Cloud Foundation – VCF)
-💰 *R$ 644 mil* · 📅 28/12 08:30 · ⭐ 59
-🔗 https://pncp.gov.br/app/editais/06015041000138/2026/85
-
-*28. Maracanaú* (CE) 🆕 · Contratação de solução tecnológica integrada para estruturação, modernização e gestão do serviço de atendiment
+*27. Maracanaú* (CE) · Contratação de solução tecnológica integrada para estruturação, modernização e gestão do serviço de atendiment
 💰 *R$ 343 mil* · 📅 12/01/2027 08:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/07605850000162/2026/320
 
-*29. Goioerê* (PR) · Contratação de empresa especializada para o fornecimento, implantação, parametrização, treinamento, manutenção
+*28. Goioerê* (PR) · Contratação de empresa especializada para o fornecimento, implantação, parametrização, treinamento, manutenção
 💰 *R$ 248 mil* · 📅 08/01/2027 08:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/78198975000163/2026/240
 
-*30. Pinhalzinho* (SC) · REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE I
+*29. Pinhalzinho* (SC) · REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE I
 💰 *R$ 125 mil* · 📅 07/01/2027 09:30 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/83021857000115/2026/289
 
-*31. Poção de Pedras* (MA) · Contratação de pessoa jurídica para a prestação de serviços técnicos de assessoria de imprensa, comunicação in
+*30. Poção de Pedras* (MA) · Contratação de pessoa jurídica para a prestação de serviços técnicos de assessoria de imprensa, comunicação in
 💰 *sigiloso* · 📅 30/12 11:00 · ⭐ 55
 🔗 https://pncp.gov.br/app/editais/06202808000138/2026/47
+
+*31. TRE (AL)* (AL) · Contratação de extensão de garantia e suporte técnico para a plataforma VMware (VMware Cloud Foundation – VCF)
+💰 *R$ 644 mil* · 📅 28/12 08:30 · ⭐ 54
+🔗 https://pncp.gov.br/app/editais/06015041000138/2026/85
 
 *32. (Uo) Esp-Cia.do Metropolit de Sao Paulo-Metro* (SP) · PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E SUPORTE DE LICENÇA ON-PREMISES DO SOFTWARE SOLIDWORKS.
 💰 *R$ 74 mil* · 📅 15/01/2027 09:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/62070362000106/2027/12
 
-*33. Instituto de Prev dos Serv Publicos do Est de* (RO) 🆕 · Sistema de painel de vídeo wall com 4 (quatro) monitores profissionais de 55", 1 (um) gerenciador, suportes e 
+*33. Instituto de Prev dos Serv Publicos do Est de* (RO) · Sistema de painel de vídeo wall com 4 (quatro) monitores profissionais de 55", 1 (um) gerenciador, suportes e 
 💰 *R$ 45 mil* · 📅 09/02/2027 00:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/15849540000111/2026/2
 
-*34. Ipu* (CE) · Contratação de empresa especializada para prestação de serviços técnicos profissionais de consultoria em Tecno
+*34. São Bernardino* (SC) 🆕 · O OBJETO DA PRESENTE LICITAÇÃO CONSISTE NA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS D
+💰 *R$ 11 mil* · 📅 05/01/2027 07:45 · ⭐ 54
+🔗 https://pncp.gov.br/app/editais/01612812000150/2026/200
+
+*35. Poções* (BA) 🆕 · Contratação de empresa especializada na área de informática para a locação (licenciamento de uso) de softwares
+💰 *R$ 488 mil* · 📅 30/12 08:15 · ⭐ 53
+🔗 https://pncp.gov.br/app/editais/14242200000165/2026/201
+
+*36. Ipu* (CE) · Contratação de empresa especializada para prestação de serviços técnicos profissionais de consultoria em Tecno
 💰 *R$ 133 mil* · 📅 29/12 13:59 · ⭐ 53
 🔗 https://pncp.gov.br/app/editais/00784088000180/2026/13
 
-*35. Câmara de Cataguases* (MG) · Contratação de empresas especializadas para execução de instalações elétricas, cabeamento estruturado, ar-cond
+*37. Câmara de Cataguases* (MG) · Contratação de empresas especializadas para execução de instalações elétricas, cabeamento estruturado, ar-cond
 💰 *R$ 324 mil* · 📅 29/12 00:00 · ⭐ 51
 🔗 https://pncp.gov.br/app/editais/26146654000111/2026/35
 
-*36. Câmara de Cataguases* (MG) · Contratação de empresa especializada para execução de instalações elétricas, cabeamento estruturado, ar-condic
+*38. Câmara de Cataguases* (MG) · Contratação de empresa especializada para execução de instalações elétricas, cabeamento estruturado, ar-condic
 💰 *R$ 324 mil* · 📅 29/12 10:00 · ⭐ 51
 🔗 https://pncp.gov.br/app/editais/26146654000111/2026/36
 
-*37. Rio Grande da Serra* (SP) · Contratação de empresa especializada para locação de 06 (seis) terminais portáteis de comunicação PTTOC (Push-
+*39. Rio Grande da Serra* (SP) · Contratação de empresa especializada para locação de 06 (seis) terminais portáteis de comunicação PTTOC (Push-
 💰 *R$ 60 mil* · 📅 29/12 08:30 · ⭐ 49
 🔗 https://pncp.gov.br/app/editais/46522975000180/2026/117
-
-*38. Senador Modestino Gonçalves* (MG) · CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E SUPORTE EM INFORMÁTICA PARA ATEND
-💰 *R$ 70 mil* · 📅 31/12 23:59 · ⭐ 48
-🔗 https://pncp.gov.br/app/editais/17754110000141/2026/11
-
-*39. Senador Modestino Gonçalves* (MG) · CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E SUPORTE EM INFORMÁTICA PARA ATEND
-💰 *R$ 30 mil* · 📅 31/12 23:59 · ⭐ 48
-🔗 https://pncp.gov.br/app/editais/17754110000141/2024/25
 
 *40. Natal* (RN) · Contratação de serviços de Tecnologia da Informação (TI) para atendimento das necessidades operacionais e supo
 💰 *R$ 23 mil* · 📅 19/03/2027 11:37 · ⭐ 48
@@ -408,76 +416,80 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 3 mil* · 📅 05/01/2027 08:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/90829888000162/2027/2
 
-*42. Campo Redondo* (RN) · Contratação de empresa especializada para prestação dos serviços de instalação, treinamento, segurança, manute
-💰 *R$ 35 mil* · 📦 *R$ 2.889/mês × 12* · 📅 24/12 23:59 · ⭐ 44
-🔗 https://pncp.gov.br/app/editais/08358723000179/2026/68
+*42. Senador Modestino Gonçalves* (MG) · CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E SUPORTE EM INFORMÁTICA PARA ATEND
+💰 *R$ 70 mil* · 📅 31/12 23:59 · ⭐ 43
+🔗 https://pncp.gov.br/app/editais/17754110000141/2026/11
+
+*43. Senador Modestino Gonçalves* (MG) · CREDENCIAMENTO DE PESSOA JURÍDICA PARA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO E SUPORTE EM INFORMÁTICA PARA ATEND
+💰 *R$ 30 mil* · 📅 31/12 23:59 · ⭐ 43
+🔗 https://pncp.gov.br/app/editais/17754110000141/2024/25
 
 
-*🖥️ INFRAESTRUTURA, REDE E OPERAÇÃO (30)*
+*🖥️ INFRAESTRUTURA, REDE E OPERAÇÃO (29)*
 
 *1. Joao Pessoa Tribunal de Justica do Estado da * (PB) · Contratação de empresa especializada na prestação de Serviços Gerenciados de Segurança da Informação (MSS – Ma
 💰 *R$ 6,6 mi* · 📦 *1 UST* · 📅 25/01/2027 09:00 · ⭐ 96
 🔗 https://pncp.gov.br/app/editais/09283185000163/2026/69
 
-*2. Secretaria Municipal de Educacao* (MA) 🆕 · Registro de Preços para Contratação de empresa especializada para implantação, instalação e operação continuad
+*2. Secretaria Municipal de Educacao* (MA) · Registro de Preços para Contratação de empresa especializada para implantação, instalação e operação continuad
 💰 *R$ 9,2 mi* · 📦 *R$ 765.000/mês × 12* · 📅 05/01/2027 09:00 · ⭐ 80
 🔗 https://pncp.gov.br/app/editais/31082925000152/2026/13
 
-*3. Porto Feliz* (SP) 🆕 · Contratação de empresa especializada para a prestação de serviços contínuos de alarme e monitoramento eletrôni
+*3. Câmara de Londrina* (PR) 🆕 · Contratação de soluções Google Workspace (GWS) e Google Cloud Platform (GCP) que abrangem serviços de correio 
+💰 *R$ 5,8 mi* · 📅 14/01/2027 13:30 · ⭐ 74
+🔗 https://pncp.gov.br/app/editais/78316064000193/2026/48
+
+*4. Porto Feliz* (SP) · Contratação de empresa especializada para a prestação de serviços contínuos de alarme e monitoramento eletrôni
 💰 *R$ 4,0 mi* · 📅 14/01/2027 09:00 · ⭐ 70
 🔗 https://pncp.gov.br/app/editais/46634481000198/2026/304
 
-*4. Câmara de Londrina* (PR) · Contratação de soluções Google Workspace (GWS) e Google Cloud Platform (GCP) que abrangem serviços de correio 
+*5. Câmara de Londrina* (PR) · Contratação de soluções Google Workspace (GWS) e Google Cloud Platform (GCP) que abrangem serviços de correio 
 💰 *R$ 2,0 mi* · 📅 14/01/2027 13:30 · ⭐ 70
 🔗 https://pncp.gov.br/app/editais/78316064000193/2027/1
 
-*5. Colíder* (MT) 🆕 · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E OPERAÇÃO DE SISTEMA INFORMATIZADO PARA ADMINISTRAÇÃO, 
+*6. Colíder* (MT) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E OPERAÇÃO DE SISTEMA INFORMATIZADO PARA ADMINISTRAÇÃO, 
 💰 *R$ 1,1 mi* · 📅 07/01/2027 08:30 · ⭐ 70
 🔗 https://pncp.gov.br/app/editais/15023930000138/2026/139
 
-*6. Lajeado* (RS) · CREDENCIAMENTO DE PESSOAS JURÍDICAS DE DIREITO PRIVADO, QUE TENHAM INTERESSE EM PRESTAR SERVIÇOS TÉCNICOS ESPE
+*7. Lajeado* (RS) · CREDENCIAMENTO DE PESSOAS JURÍDICAS DE DIREITO PRIVADO, QUE TENHAM INTERESSE EM PRESTAR SERVIÇOS TÉCNICOS ESPE
 💰 *R$ 360 mil* · 📦 *2.000 horas técnicas* · 📅 31/12/2099 23:59 · ⭐ 68
 🔗 https://pncp.gov.br/app/editais/87297982000103/2025/230
 
-*7. Universidade Federal do Sul e Sudeste do Para* (PA) · Contratação de empresa especializada para prestação continuada de serviços de infraestrutura de Tecnologia da 
+*8. Universidade Federal do Sul e Sudeste do Para* (PA) · Contratação de empresa especializada para prestação continuada de serviços de infraestrutura de Tecnologia da 
 💰 *R$ 943 mil* · 📅 14/01/2027 09:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/18657063000180/2026/31
 
-*8. Fund.de Previd.Compl.Serv.Pub.Fed.Poder Exec.* (DF) · Contratação de empresa especializada para a prestação de serviços técnicos de consultoria em Governança e Gest
+*9. Fund.de Previd.Compl.Serv.Pub.Fed.Poder Exec.* (DF) · Contratação de empresa especializada para a prestação de serviços técnicos de consultoria em Governança e Gest
 💰 *R$ 628 mil* · 📅 06/01/2027 10:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/17312597000102/2026/7
 
-*9. Conselho Federal de Biologia* (DF) · Contratação de empresa especializada para a prestação de serviços de digitalização de documentos, com certific
+*10. Conselho Federal de Biologia* (DF) · Contratação de empresa especializada para a prestação de serviços de digitalização de documentos, com certific
 💰 *R$ 145 mil* · 📦 *500.000 páginas/imagens* · 📅 29/12 08:59 · ⭐ 63
 🔗 https://pncp.gov.br/app/editais/00720532000101/2026/30
-
-*10. Siqueira Campos* (PR) · Concessão onerosa para a prestação dos serviços de implantação, operação, gestão, controle, manutenção e explo
-💰 *R$ 990 mil* · 📅 17/02/2027 09:30 · ⭐ 62
-🔗 https://pncp.gov.br/app/editais/76919083000189/2026/222
 
 *11. (Uo) Esp-Prodesp-Cia.Proc de Dados Est. Sp* (SP) · Contratação de plataforma para segurança cibernética que realiza avaliação do nível de risco corporativo e tec
 💰 *sigiloso* · 📅 06/01/2027 08:59 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/62577929000135/2026/35
 
-*12. Empresa Brasileira de Servicos Hospitalares -* (RJ) · Contratação de serviço de gerenciamento de infraestrutura de tecnologia da informação e comunicação (TIC) - Te
+*12. Cia de Tecnologia da Informacao do Estado de * (MG) 🆕 · CONTRATAÇÃO DE ATUALIZAÇÃO TECNOLÓGICA COM IMPLANTAÇÃO DE CABEAMENTO ESTRUTURADO EM UTP E FIBRAS ÓTICAS, GARAN
+💰 *sigiloso* · 📅 07/01/2027 09:30 · ⭐ 60
+🔗 https://pncp.gov.br/app/editais/16636540000104/2026/66
+
+*13. Empresa Brasileira de Servicos Hospitalares -* (RJ) · Contratação de serviço de gerenciamento de infraestrutura de tecnologia da informação e comunicação (TIC) - Te
 💰 *sigiloso* · 📅 05/01/2027 10:00 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/15126437000305/2026/5042
 
-*13. Secretaria de Administracao* (PE) · Contratação de prestação de serviços de instalação de cabeamento óptico estruturado interno, em configuração d
+*14. Secretaria de Administracao* (PE) · Contratação de prestação de serviços de instalação de cabeamento óptico estruturado interno, em configuração d
 💰 *R$ 357 mil* · 📅 04/01/2027 10:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/10572022000180/2026/808
 
-*14. Campina Grande do Sul* (PR) · SISTEMA DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SE
+*15. Campina Grande do Sul* (PR) · SISTEMA DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SE
 💰 *R$ 153 mil* · 📅 01/02/2027 08:59 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/76105600000186/2026/347
 
-*15. Itaguaçu* (ES) · Contratação de empresa especializada para IMPLEMENTAÇÃO DE UM SISTEMA PARA DETECÇÃO DE DISTÚRBIOS NA REDE DE D
+*16. Itaguaçu* (ES) · Contratação de empresa especializada para IMPLEMENTAÇÃO DE UM SISTEMA PARA DETECÇÃO DE DISTÚRBIOS NA REDE DE D
 💰 *R$ 334 mil* · 📅 22/02/2027 09:00 · ⭐ 56
 🔗 https://pncp.gov.br/app/editais/27167451000174/2027/10
-
-*16. Guariba* (SP) · CONTRATACAO DE EMPRESA ESPECIALIZADA NA PRESTACAO DE SERVICO GERENCIADO DE CONECTIVIDADE A INTERNET E INFRAEST
-💰 *sigiloso* · 📅 28/12 07:30 · ⭐ 55
-🔗 https://pncp.gov.br/app/editais/48664304000180/2026/264
 
 *17. Consórcio Londrina* (PR) · Contratação de empresas para a prestação de serviços de computação em nuvem, compreendendo solução e segurança
 💰 *R$ 60 mil* · 📅 13/01/2027 09:00 · ⭐ 54
@@ -491,122 +503,110 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *não localizado* · 📅 02/02/2027 17:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/46482832000192/2026/3
 
-*20. Siqueira Campos* (PR) · Concessão onerosa para a prestação dos serviços de implantação, operação, gestão, controle, manutenção e explo
-💰 *R$ 17 mil* · 📅 17/02/2027 09:30 · ⭐ 52
-🔗 https://pncp.gov.br/app/editais/76919083000189/2027/1
-
-*21. Comando da Marinha* (RJ) · Contratação de empresa especializada na prestação de serviços de gestão, eficiência e proteção hídrica, compre
+*20. Comando da Marinha* (RJ) · Contratação de empresa especializada na prestação de serviços de gestão, eficiência e proteção hídrica, compre
 💰 *R$ 0 mil* · 📅 19/01/2027 09:00 · ⭐ 52
 🔗 https://pncp.gov.br/app/editais/00394502000144/2026/17721
 
-*22. Bom Jardim* (RJ) · Servicos de Tecnologia da Informacao e Comunicacao TIC abrangendo um conjunto integrado de atividades e compet
-💰 *R$ 65 mil* · 📦 *R$ 5.398/mês × 12* · 📅 28/12 09:29 · ⭐ 49
-🔗 https://pncp.gov.br/app/editais/28561041000176/2026/55
+*21. Guariba* (SP) · CONTRATACAO DE EMPRESA ESPECIALIZADA NA PRESTACAO DE SERVICO GERENCIADO DE CONECTIVIDADE A INTERNET E INFRAEST
+💰 *sigiloso* · 📅 28/12 07:30 · ⭐ 50
+🔗 https://pncp.gov.br/app/editais/48664304000180/2026/264
 
-*23. Secretaria de Estado do Planejamento Gestao e* (AL) · Tem por objeto a concessão de descontos de 50% (cinquenta por cento) nos Cursos de Graduação Presenciais, 50% 
+*22. Secretaria de Estado do Planejamento Gestao e* (AL) · Tem por objeto a concessão de descontos de 50% (cinquenta por cento) nos Cursos de Graduação Presenciais, 50% 
 💰 *não localizado* · 📅 31/12 09:32 · ⭐ 49
 🔗 https://pncp.gov.br/app/editais/12200184000112/2027/23
 
-*24. Conselho Regional de Contabilidade do Parana* (PR) · Credenciamento de empresas para emissão não onerosa de certificados digitais da infraestrutura de chaves públi
+*23. Conselho Regional de Contabilidade do Parana* (PR) · Credenciamento de empresas para emissão não onerosa de certificados digitais da infraestrutura de chaves públi
 💰 *R$ 0 mil* · 📅 28/10/2050 12:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/76592559000110/2024/89
 
-*25. Poder Judiciario do Estado do Espirito Santo* (ES) · adesão cabeamento estruturado
+*24. Poder Judiciario do Estado do Espirito Santo* (ES) · adesão cabeamento estruturado
 💰 *R$ 0 mil* · 📅 27/01/2027 18:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/27476100000145/2026/209
 
-*26. Conselho Regional de Contabilidade do Ceara* (CE) · Credenciamento de empresas para emissão não onerosa de certificados digitais da Infraestrutura de Chaves Públi
+*25. Conselho Regional de Contabilidade do Ceara* (CE) · Credenciamento de empresas para emissão não onerosa de certificados digitais da Infraestrutura de Chaves Públi
 💰 *R$ 0 mil* · 📅 14/10/2030 17:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/07093503000106/2025/20
 
-*27. Ministerio das Cidades* (DF) 🆕 · Contratação de solução de CFTV para monitoramento e gravação de imagens do imóvel destinado ao armazenamento d
+*26. Bom Jardim* (RJ) · Servicos de Tecnologia da Informacao e Comunicacao TIC abrangendo um conjunto integrado de atividades e compet
+💰 *R$ 65 mil* · 📦 *R$ 5.398/mês × 12* · 📅 28/12 09:29 · ⭐ 44
+🔗 https://pncp.gov.br/app/editais/28561041000176/2026/55
+
+*27. Ministerio das Cidades* (DF) · Contratação de solução de CFTV para monitoramento e gravação de imagens do imóvel destinado ao armazenamento d
 💰 *R$ 27 mil* · 📅 29/12 08:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/05465986000199/2026/37
 
-*28. Fundo Municipal de Porto Grande* (AP) · Contratação, por dispensa de licitação, de contratação de empresa especializada em serviços de Tecnologia da I
-💰 *R$ 7 mil* · 📅 28/12 08:00 · ⭐ 43
-🔗 https://pncp.gov.br/app/editais/11844616000165/2026/4
-
-*29. Conselho Regional de Engenharia e Agronomia d* (CE) · Credenciamento de empresas para emissão não onerosa de certificados digitais da infraestrutura de chaves públi
+*28. Conselho Regional de Engenharia e Agronomia d* (CE) · Credenciamento de empresas para emissão não onerosa de certificados digitais da infraestrutura de chaves públi
 💰 *R$ 0 mil* · 📅 31/12 17:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/07135601000150/2026/23
 
-*30. Itaberaba* (BA) · Contratação de empresa especializada na prestação de serviços de emissão de certificados digitais dos tipos e-
-💰 *R$ 9 mil* · 📅 24/12 23:59 · ⭐ 38
-🔗 https://pncp.gov.br/app/editais/13719646000175/2026/217
+*29. Fundo Municipal de Porto Grande* (AP) · Contratação, por dispensa de licitação, de contratação de empresa especializada em serviços de Tecnologia da I
+💰 *R$ 7 mil* · 📅 28/12 08:00 · ⭐ 38
+🔗 https://pncp.gov.br/app/editais/11844616000165/2026/4
 
 
-*🗂️ DIGITALIZAÇÃO E GESTÃO DOCUMENTAL (10)*
+*🗂️ DIGITALIZAÇÃO E GESTÃO DOCUMENTAL (9)*
 
-*1. Câmara de Socorro* (SP) 🆕 · Registro de preços para futuras e eventuais contratações de solução integrada de organização, inventário, capt
-💰 *R$ 943 mil* · 📦 *250 metros lineares · 200.000 páginas/imagens · 100 horas técnicas* · 📅 20/01/2027 09:30 · ⭐ 80
-🔗 https://pncp.gov.br/app/editais/02039613000168/2026/24
-
-*2. Minas Gerais Secretaria de Estado da Educacao* (MG) · Prestação de serviços de digitalização de acordo com a legislação vigente e microfilmagem eletrônica de docume
+*1. Minas Gerais Secretaria de Estado da Educacao* (MG) · Prestação de serviços de digitalização de acordo com a legislação vigente e microfilmagem eletrônica de docume
 💰 *R$ 6,1 mi* · 📦 *PF citado no edital* · 📅 20/01/2027 09:00 · ⭐ 74
 🔗 https://pncp.gov.br/app/editais/18715599000105/2025/756
 
-*3. Sobral* (CE) 🆕 · Registro de Preços para futuras e eventuais contratações de empresa especializada na prestação de serviços de 
+*2. Sobral* (CE) · Registro de Preços para futuras e eventuais contratações de empresa especializada na prestação de serviços de 
 💰 *R$ 720 mil* · 📦 *600.000 páginas/imagens* · 📅 11/01/2027 08:00 · ⭐ 74
 🔗 https://pncp.gov.br/app/editais/09485046000112/2026/22
 
-*4. Conselho Regional dos Corretores de Imoveis 1* (MS) · Contratação de empresa especializada em coleta, organização, guarda gerenciada, digitalização e armazenamento 
+*3. Conselho Regional dos Corretores de Imoveis 1* (MS) · Contratação de empresa especializada em coleta, organização, guarda gerenciada, digitalização e armazenamento 
 💰 *R$ 707 mil* · 📦 *17.481 páginas/imagens* · 📅 12/01/2027 10:00 · ⭐ 74
 🔗 https://pncp.gov.br/app/editais/03979572000152/2026/37
 
-*5. Ministerio Publico da Uniao* (DF) · Registro de preços para prestação de serviços de tratamento de acervo documental e gestão da informação dos do
+*4. Ministerio Publico da Uniao* (DF) · Registro de preços para prestação de serviços de tratamento de acervo documental e gestão da informação dos do
 💰 *R$ 668 mil* · 📅 15/04/2027 18:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/26989715000102/2026/2054
 
-*6. Governo (CE)* (CE) · O objeto da licitação é a prestação dos serviços de Gestão Documental e Arquivística, nas condições estabeleci
+*5. Governo (CE)* (CE) · O objeto da licitação é a prestação dos serviços de Gestão Documental e Arquivística, nas condições estabeleci
 💰 *R$ 271 mil* · 📅 08/01/2027 10:30 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/07954480000179/2026/28159
 
-*7. Consórcio Brasília* (DF) · Registro de preços para futura e eventual contratação de empresa especializada na execução de solução integrad
+*6. Consórcio Brasília* (DF) · Registro de preços para futura e eventual contratação de empresa especializada na execução de solução integrad
 💰 *sigiloso* · 📅 31/12 08:00 · ⭐ 55
 🔗 https://pncp.gov.br/app/editais/67996852000151/2026/40
 
-*8. Câmara de Matão* (SP) · Contratação de empresa prestadora de serviços técnicos profissionais jurídicos especializados e de tecnologia 
+*7. Câmara de Matão* (SP) · Contratação de empresa prestadora de serviços técnicos profissionais jurídicos especializados e de tecnologia 
 💰 *R$ 23 mil* · 📅 11/01/2027 09:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/64925092000101/2026/82
 
-*9. Andradas* (MG) 🆕 · CONSTITUI OBJETO DA PRESENTE DISPENSA ELETRÔNICA A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇ
+*8. Andradas* (MG) · CONSTITUI OBJETO DA PRESENTE DISPENSA ELETRÔNICA A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM PRESTAÇÃO DE SERVIÇ
 💰 *R$ 45 mil* · 📅 06/01/2027 08:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/17884412000134/2026/1503
 
-*10. Departamento de Edificacoes e Estradas de Rod* (MG) · Scanner de Mesa com Alimentador Automático de Documentos (ADF) e digitalização duplex.
-💰 *R$ 22 mil* · 📅 28/12 08:00 · ⭐ 43
+*9. Departamento de Edificacoes e Estradas de Rod* (MG) · Scanner de Mesa com Alimentador Automático de Documentos (ADF) e digitalização duplex.
+💰 *R$ 22 mil* · 📅 28/12 08:00 · ⭐ 38
 🔗 https://pncp.gov.br/app/editais/17309790000194/2026/212
 
 
-*📊 DADOS, BI E SANEAMENTO (6)*
+*📊 DADOS, BI E SANEAMENTO (5)*
 
-*1. Secretaria de Estado da Administracao* (SC) · Contratação de empresa especializada para prestação de serviços técnicos de consultoria, sob demanda, para apo
-💰 *R$ 1,5 mi* · 📦 *10.200 horas técnicas · 10.200 UST (lidas no edital/TR — conferir) · 763 PF (lidos no edital/TR — conferir)* · 📅 12/02/2027 13:15 · ⭐ 90
-🔗 https://pncp.gov.br/app/editais/82951351000142/2026/795
-
-*2. Bacabal* (MA) · CREDENCIAMENTO de empresa especializada na prestação de serviços de conectividade móvel de dados com fornecime
+*1. Bacabal* (MA) · CREDENCIAMENTO de empresa especializada na prestação de serviços de conectividade móvel de dados com fornecime
 💰 *R$ 1,9 mi* · 📅 25/03/2027 08:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/06014351000138/2026/8
 
-*3. Ribeira do Amparo* (BA) 🆕 · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM LEVANTAMENTO E CONTROLE PATRIMONIAL (RECADASTRAMENTO, TOMBAMENTO, REGI
+*2. Ribeira do Amparo* (BA) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM LEVANTAMENTO E CONTROLE PATRIMONIAL (RECADASTRAMENTO, TOMBAMENTO, REGI
 💰 *R$ 493 mil* · 📦 *30.000 registros* · 📅 29/12 10:00 · ⭐ 63
 🔗 https://pncp.gov.br/app/editais/13809405000117/2026/95
 
-*4. Comando do Exercito* (SP) 🆕 · Contratação de empresa especializada na Prestação de Serviço Móvel Pessoal (SMP), com fornecimento de até 124 
+*3. Comando do Exercito* (SP) · Contratação de empresa especializada na Prestação de Serviço Móvel Pessoal (SMP), com fornecimento de até 124 
 💰 *R$ 241 mil* · 📅 07/01/2027 08:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/00394452000103/2026/26511
 
-*5. Conselho Regional de Fonoaudiologia 2 Regiao* (SP) · Contratação de solução de comunicação corporativa em nuvem, pelo período de 12 (doze) meses, compreendendo e-m
+*4. Conselho Regional de Fonoaudiologia 2 Regiao* (SP) · Contratação de solução de comunicação corporativa em nuvem, pelo período de 12 (doze) meses, compreendendo e-m
 💰 *R$ 100 mil* · 📅 18/01/2027 09:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/56319882000107/2027/3
 
-*6. Justica Federal de Primeira Instancia* (BA) 🆕 · Contratação emergencial de empresa especializada para a prestação de Serviço Móvel Pessoal (SMP), com VOZ e DA
+*5. Justica Federal de Primeira Instancia* (BA) · Contratação emergencial de empresa especializada para a prestação de Serviço Móvel Pessoal (SMP), com VOZ e DA
 💰 *R$ 36 mil* · 📅 12/01/2027 08:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/00508903000188/2027/30
 
 
-*🧠 CONSULTORIA, GOVERNANÇA E SEGURANÇA (9)*
+*🧠 CONSULTORIA, GOVERNANÇA E SEGURANÇA (10)*
 
 *1. Lauro de Freitas* (BA) · REGISTRO DE PREÇOS para Contratação de empresa especializada em Tecnologia da Informação e Comunicação – TIC p
 💰 *R$ 20,6 mi* · 📦 *500 UST (lidas no edital/TR — conferir)* · 📅 29/12 09:00 · ⭐ 95
@@ -624,11 +624,11 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 1,2 mi* · 📦 *10.000 horas técnicas* · 📅 31/12 09:00 · ⭐ 75
 🔗 https://pncp.gov.br/app/editais/21406451000101/2024/48
 
-*5. Servico Nacional de Aprendizagem Industrial* (SP) 🆕 · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS GERENCIADOS DE SEGURANÇA DA INFORMAÇÃO E CIBERNÉ
+*5. Servico Nacional de Aprendizagem Industrial* (SP) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS GERENCIADOS DE SEGURANÇA DA INFORMAÇÃO E CIBERNÉ
 💰 *sigiloso* · 📅 14/01/2027 09:30 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/03774819000102/2026/278
 
-*6. Advocacia Geral da Uniao* (DF) 🆕 · Contratação de licenças de uso de softwares destinados ao acesso a bancos de imagens, produção criativa e tril
+*6. Advocacia Geral da Uniao* (DF) · Contratação de licenças de uso de softwares destinados ao acesso a bancos de imagens, produção criativa e tril
 💰 *R$ 120 mil* · 📅 13/01/2027 10:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/26994558000123/2026/225
 
@@ -640,9 +640,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *sigiloso* · 📦 *PF citado no edital* · 📅 30/12 09:00 · ⭐ 55
 🔗 https://pncp.gov.br/app/editais/18449132000160/2026/175
 
-*9. Conselho Regional de Contabilidade Em Pernamb* (PE) 🆕 · Consultoria em Segurança Cibernética e em Segurança da Informação para o Conselho Regional de Contabilidade de
+*9. Inst. de Prev. dos Serv. Publicos Mun. de Hor* (SP) 🆕 · Contratação de empresa especializada em consultoria e assessoria técnica previdenciária, com vistas à adequaçã
+💰 *R$ 89 mil* · 📅 26/01/2027 08:59 · ⭐ 52
+🔗 https://pncp.gov.br/app/editais/01335616000186/2026/43
+
+*10. Conselho Regional de Contabilidade Em Pernamb* (PE) · Consultoria em Segurança Cibernética e em Segurança da Informação para o Conselho Regional de Contabilidade de
 💰 *R$ 48 mil* · 📅 29/12 08:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/10979565000116/2027/1
+
+
+*🧪 TESTES E MÉTRICAS (1)*
+
+*1. Itagimirim* (BA) 🆕 · CONTRATAÇÃO DE EMPRESA NA ÁREA DE SISTEMA DE GESTÃO PÚBLICA, INCLUINDO CONTABILIDADE, FOLHA DE PAGAMENTO E CON
+💰 *sigiloso* · 📅 13/01/2027 09:00 · ⭐ 60
+🔗 https://pncp.gov.br/app/editais/13634969000166/2026/23
 
 
 *🎓 EAD E CONTEÚDO (2)*
@@ -682,12 +693,12 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *sigiloso* · 📅 19/01/2027 10:00 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/16958425000148/2027/1
 
-*7. Secretaria de Estado de Industria, Ciencia e * (AC) 🆕 · CONTRAÇÃO DE SERVIÇO PARA REALIZAÇÃO DE INVENTÁRIO, IDENTIFICAÇÃO, CARACTERIZAÇÃO, GEORREFERENCIAMENTO, AVALIA
+*7. Secretaria de Estado de Industria, Ciencia e * (AC) · CONTRAÇÃO DE SERVIÇO PARA REALIZAÇÃO DE INVENTÁRIO, IDENTIFICAÇÃO, CARACTERIZAÇÃO, GEORREFERENCIAMENTO, AVALIA
 💰 *sigiloso* · 📅 15/02/2027 10:00 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/16958425000148/2026/426
 
 *8. Camocim* (CE) · Contratação de solução informatizada para a gestão tributária municipal e de sistema de gestão do Cadastro Ter
-💰 *R$ 232 mil* · 📦 *R$ 19.301/mês × 12* · 📅 28/12 07:58 · ⭐ 59
+💰 *R$ 232 mil* · 📦 *R$ 19.301/mês × 12* · 📅 28/12 07:58 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/07660350000123/2026/150
 
 *9. Conselho Regional de Contabilidade do Estado * (GO) · Criação de um cadastro para futuras contratações de instrutores/palestrantes, Pessoas Físicas ou Jurídicas, qu
@@ -695,9 +706,9 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 🔗 https://pncp.gov.br/app/editais/01015676000111/2025/3
 
 
-*💡 OUTROS SERVIÇOS DE TIC (60)*
+*💡 OUTROS SERVIÇOS DE TIC (63)*
 
-*1. Rio das Ostras* (RJ) 🆕 · CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) PARA A MODERNIZAÇÃO TECNOLÓGI
+*1. Rio das Ostras* (RJ) · CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) PARA A MODERNIZAÇÃO TECNOLÓGI
 💰 *R$ 17,6 mi* · 📦 *3.000 UST (lidas no edital/TR — conferir)* · 📅 12/01/2027 09:00 · ⭐ 100
 🔗 https://pncp.gov.br/app/editais/39223581000166/2026/128
 
@@ -749,39 +760,39 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *R$ 2,9 mi* · 📅 30/12 09:00 · ⭐ 65
 🔗 https://pncp.gov.br/app/editais/29115474000160/2026/801
 
-*14. São José de Ribamar* (MA) 🆕 · Registro de preços para contratação de empresa especializada para prestação de serviços de disponibilização, m
+*14. São José de Ribamar* (MA) · Registro de preços para contratação de empresa especializada para prestação de serviços de disponibilização, m
 💰 *R$ 1,8 mi* · 📅 31/12 09:59 · ⭐ 65
 🔗 https://pncp.gov.br/app/editais/06351514000178/2026/69
 
-*15. Passa Quatro* (MG) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE CONECTIVIDADE DE BANDA LARGA, c
-💰 *R$ 526 mil* · 📦 *R$ 43.824/mês × 12* · 📅 28/12 09:00 · ⭐ 65
-🔗 https://pncp.gov.br/app/editais/23245806000145/2026/45
-
-*16. Três Cachoeiras* (RS) 🆕 · CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE SISTEMAS DE GESTÃO PÚBLICA MUNICIPAL PARA A PREFEITURA MUNICIPAL DE TRÊS C
+*15. Três Cachoeiras* (RS) · CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE SISTEMAS DE GESTÃO PÚBLICA MUNICIPAL PARA A PREFEITURA MUNICIPAL DE TRÊS C
 💰 *R$ 952 mil* · 📅 11/01/2027 08:50 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/91103127000191/2026/117
 
-*17. Servico Social do Comercio - Administracao Re* (MG) 🆕 · Fornecimento instalação, comissionamento, ativação, treinamento e garantia de solução completa composta por no
+*16. Servico Social do Comercio - Administracao Re* (MG) · Fornecimento instalação, comissionamento, ativação, treinamento e garantia de solução completa composta por no
 💰 *R$ 648 mil* · 📅 12/01/2027 09:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/03643856000173/2027/4
 
-*18. Cristinápolis* (SE) · REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE SERVIÇOS PARA MANUTENÇÃO E RECARGAS EM IMPRESSORAS E GERENCIAMENTO DE R
+*17. Cristinápolis* (SE) · REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE SERVIÇOS PARA MANUTENÇÃO E RECARGAS EM IMPRESSORAS E GERENCIAMENTO DE R
 💰 *R$ 185 mil* · 📦 *R$ 8.400/mês × 12* · 📅 12/01/2027 09:10 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/13096029000160/2026/43
 
-*19. Alegria* (RS) 🆕 · SERVIÇOS DE REALIZAÇÃO DE OFICINAS DE INFORMÁTICA JUNTO AOS GRUPOS ATENDIDOS PELO CRAS, VINCULADO À SECRETARIA
+*18. Alegria* (RS) · SERVIÇOS DE REALIZAÇÃO DE OFICINAS DE INFORMÁTICA JUNTO AOS GRUPOS ATENDIDOS PELO CRAS, VINCULADO À SECRETARIA
 💰 *R$ 46 mil* · 📦 *768 horas técnicas* · 📅 30/09/2027 08:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/92465228000175/2026/240
 
-*20. Consórcio Camaquã* (RS) · O presente credenciamento tem por objeto o CREDENCIAMENTO de Pessoas Jurídicas prestadores de serviços na área
+*19. Consórcio Camaquã* (RS) · O presente credenciamento tem por objeto o CREDENCIAMENTO de Pessoas Jurídicas prestadores de serviços na área
 💰 *R$ 0 mil* · 📦 *1 horas técnicas* · 📅 06/05/2027 00:00 · ⭐ 64
 🔗 https://pncp.gov.br/app/editais/07926117000140/2024/14
 
-*21. Salgado Filho* (PR) · Contratação de Empresa destinada à prestação de serviços especializado para elaboração de projetos arquitetôni
+*20. Salgado Filho* (PR) · Contratação de Empresa destinada à prestação de serviços especializado para elaboração de projetos arquitetôni
 💰 *R$ 762 mil* · 📅 10/02/2027 08:59 · ⭐ 62
 🔗 https://pncp.gov.br/app/editais/76205699000198/2026/120
 
-*22. Guarantã do Norte* (MT) 🆕 · REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE INT
+*21. Passa Quatro* (MG) · CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE CONECTIVIDADE DE BANDA LARGA, c
+💰 *R$ 526 mil* · 📦 *R$ 43.824/mês × 12* · 📅 28/12 09:00 · ⭐ 60
+🔗 https://pncp.gov.br/app/editais/23245806000145/2026/45
+
+*22. Guarantã do Norte* (MT) · REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE INT
 💰 *R$ 99 mil* · 📦 *R$ 485/mês × 112* · 📅 18/01/2027 09:00 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/03239019000183/2026/101
 
@@ -793,148 +804,160 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 *sigiloso* · 📅 05/01/2027 08:59 · ⭐ 60
 🔗 https://pncp.gov.br/app/editais/62823257000109/2026/89
 
-*25. FME de Edealina* (GO) · SOLICITAÇÃO PARA O PROCESSO DE CREDENCIAMENTO DE PESSOA JURÍDICA E FÍSICA, DE PROFISSIONAIS DE PSICOLOGIA, PSI
-💰 *R$ 935 mil* · 📦 *R$ 85.200/mês × 3* · 📅 31/12 17:00 · ⭐ 59
-🔗 https://pncp.gov.br/app/editais/44506100000160/2026/1
-
-*26. Câmara de Maceió* (AL) 🆕 · Registro de preços para contratação de solução integrada de softwares de gestão pública, com serviços agregado
+*25. Câmara de Maceió* (AL) · Registro de preços para contratação de solução integrada de softwares de gestão pública, com serviços agregado
 💰 *R$ 744 mil* · 📅 29/12 08:00 · ⭐ 59
 🔗 https://pncp.gov.br/app/editais/08447302000114/2026/6
 
-*27. Rio Real* (BA) · Credenciamento de Pessoas Jurídicas para Serviços de manutenção preventiva e corretiva, recarga, recuperação e
+*26. Rio Real* (BA) · Credenciamento de Pessoas Jurídicas para Serviços de manutenção preventiva e corretiva, recarga, recuperação e
 💰 *R$ 945 mil* · 📅 08/01/2027 09:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/15088800000183/2026/7
 
-*28. Defensoria Publica do Estado do Espirito Sant* (ES) · CONTRATAÇÃO DE EMPRESA COM FORNECIMENTO DE PERIFÉRICOS E FERRAMENTAS DE INFORMÁTICA, PARA ATENDER ESTA DEFENSO
+*27. Defensoria Publica do Estado do Espirito Sant* (ES) · CONTRATAÇÃO DE EMPRESA COM FORNECIMENTO DE PERIFÉRICOS E FERRAMENTAS DE INFORMÁTICA, PARA ATENDER ESTA DEFENSO
 💰 *R$ 342 mil* · 📅 12/01/2027 10:30 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/00671513000124/2026/153
 
-*29. Ministerio do Trabalho* (DF) 🆕 · Contratação SRP de licenças de uso - DevExpress Universal Subscription, visando atender a Secretaria de Inspeç
+*28. Ministerio do Trabalho* (DF) · Contratação SRP de licenças de uso - DevExpress Universal Subscription, visando atender a Secretaria de Inspeç
 💰 *R$ 146 mil* · 📅 13/01/2027 10:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/23612685000122/2026/93
 
-*30. Conselho Regional de Engenharia e Agronomia d* (GO) · Contratação de empresa para fornecimento de assinaturas de ferramentas de inteligência artificial generativa (
+*29. Conselho Regional de Engenharia e Agronomia d* (GO) · Contratação de empresa para fornecimento de assinaturas de ferramentas de inteligência artificial generativa (
 💰 *R$ 101 mil* · 📅 07/01/2027 09:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/01619022000105/2027/2
 
-*31. Ministerio Publico do Estado de Sao Paulo* (SP) · Contratação de empresa especializada para elaboração dos projetos executivos, fornecimento e execução dos serv
+*30. Ministerio Publico do Estado de Sao Paulo* (SP) · Contratação de empresa especializada para elaboração dos projetos executivos, fornecimento e execução dos serv
 💰 *sigiloso* · 📅 18/02/2027 10:00 · ⭐ 58
 🔗 https://pncp.gov.br/app/editais/01468760000190/2026/80
 
-*32. Consórcio Montes Claros* (MG) · Contratação de empresa especializada para a execução de serviços de terraplenagem e drenagem destinados à impl
+*31. Consórcio Montes Claros* (MG) · Contratação de empresa especializada para a execução de serviços de terraplenagem e drenagem destinados à impl
 💰 *R$ 437 mil* · 📅 18/01/2027 09:00 · ⭐ 56
 🔗 https://pncp.gov.br/app/editais/19193527000108/2026/63
 
-*33. Santa Isabel* (SP) · Contratação de empresa especializada para a revisão do Plano Municipal de Macrodrenagem Urbana e elaboração do
+*32. Santa Isabel* (SP) · Contratação de empresa especializada para a revisão do Plano Municipal de Macrodrenagem Urbana e elaboração do
 💰 *R$ 387 mil* · 📅 27/01/2027 08:00 · ⭐ 56
 🔗 https://pncp.gov.br/app/editais/56900848000121/2026/256
 
-*34. Reriutaba* (CE) · contratação de empresa especializada na prestação de serviços continuados de apoio técnico, operacional e admi
+*33. Reriutaba* (CE) · contratação de empresa especializada na prestação de serviços continuados de apoio técnico, operacional e admi
 💰 *R$ 92 mil* · 📦 *R$ 7.676/mês × 12* · 📅 30/12 09:29 · ⭐ 55
 🔗 https://pncp.gov.br/app/editais/07598667000187/2026/27
 
-*35. São Jorge do Ivaí* (PR) · Contratação de empresa especializada para prestação de serviços de conexão à internet por fibra óptica e Full 
-💰 *R$ 65 mil* · 📦 *R$ 954/mês × 12* · 📅 28/12 08:50 · ⭐ 55
-🔗 https://pncp.gov.br/app/editais/76282649000104/2026/168
-
-*36. Câmara de Barra Velha* (SC) · Registro de preços de toners, tintas, peças de reposição para impressoras, carimbos e bandeiras objetivando at
+*34. Câmara de Barra Velha* (SC) · Registro de preços de toners, tintas, peças de reposição para impressoras, carimbos e bandeiras objetivando at
 💰 *R$ 95 mil* · 📅 13/01/2027 14:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/83545277000127/2026/21
 
-*37. Previdência de Jundiaí* (SP) · CONTRATACÃO DE SOFTWARE PARA ACOMPANHAMENTO DE FUNDOS DE PRIVATE EQUITY NO BRASIL
+*35. Previdência de Jundiaí* (SP) · CONTRATACÃO DE SOFTWARE PARA ACOMPANHAMENTO DE FUNDOS DE PRIVATE EQUITY NO BRASIL
 💰 *R$ 92 mil* · 📅 08/01/2027 09:30 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/05507216000161/2026/70
 
-*38. Policia Penal do Espirito Santo* (ES) · SOFTWARE DE PESQUISA E COTAÇÕES DE VALORES
+*36. Policia Penal do Espirito Santo* (ES) · SOFTWARE DE PESQUISA E COTAÇÕES DE VALORES
 💰 *R$ 14 mil* · 📅 07/01/2027 13:50 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/53378820000188/2026/25
 
-*39. Conselho Regional de Engenharia e Agronomia d* (RS) 🆕 · CONTRATAÇÃO DE EMPRESA FACILITADORA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE IMPLEMENTAÇÃO, GERENCIAMENTO, DI
+*37. Conselho Regional de Engenharia e Agronomia d* (RS) · CONTRATAÇÃO DE EMPRESA FACILITADORA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE IMPLEMENTAÇÃO, GERENCIAMENTO, DI
 💰 *R$ 0 mil* · 📅 12/01/2027 10:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/92695790000195/2026/75
 
-*40. Porto Franco* (MA) · Pré-Qualificação para seleção de empresas para implantação de Projeto de Educação 4.0 (educação científica, te
+*38. Porto Franco* (MA) · Pré-Qualificação para seleção de empresas para implantação de Projeto de Educação 4.0 (educação científica, te
 💰 *não localizado* · 📅 11/02/2027 10:52 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/06208946000124/2027/1
 
-*41. Maripá* (PR) · Contratação da empresa IPM FINTECH LTDA (CNPJ: 44.104.389/0001-90), para implantação e gestão de solução tecno
+*39. Maripá* (PR) 🆕 · Credenciamento de empresas ou instituições para implantação e gestão de solução tecnológica de integração de s
+💰 *não localizado* · 📅 04/02/2027 15:55 · ⭐ 54
+🔗 https://pncp.gov.br/app/editais/95583571000102/2026/9
+
+*40. Maripá* (PR) · Contratação da empresa IPM FINTECH LTDA (CNPJ: 44.104.389/0001-90), para implantação e gestão de solução tecno
 💰 *não localizado* · 📅 04/03/2027 00:00 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/95583571000102/2026/44
 
-*42. Fiotec - Fundacao Para O Desenvolvimento Cien* (RJ) · SERVIÇO TÉCNICO DE IMPLANTAÇÃO DA SOLUÇÃO SAP: SERVIÇO PARA EXECUÇÃO DA IMPLANTAÇÃO DA SOLUÇÃO ERP SAP ATÉ A E
+*41. Fiotec - Fundacao Para O Desenvolvimento Cien* (RJ) · SERVIÇO TÉCNICO DE IMPLANTAÇÃO DA SOLUÇÃO SAP: SERVIÇO PARA EXECUÇÃO DA IMPLANTAÇÃO DA SOLUÇÃO ERP SAP ATÉ A E
 💰 *sigiloso* · 📅 04/01/2027 13:55 · ⭐ 54
 🔗 https://pncp.gov.br/app/editais/02385669000174/2026/1773
 
-*43. Uiramutã* (RR) · REGISTRO DE PREÇOS PARA FUTURA EVENTUAL PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO PREVENTIVA E CORRETIVA EM COMPUTAD
-💰 *R$ 410 mil* · 📅 28/12 09:00 · ⭐ 53
-🔗 https://pncp.gov.br/app/editais/01612681000101/2026/41
-
-*44. Universidade Federal do Parana* (PR) · Contratação de licenças de software Adobe e Microsoft.
-💰 *R$ 297 mil* · 📅 28/12 09:00 · ⭐ 53
-🔗 https://pncp.gov.br/app/editais/75095679000149/2026/699
-
-*45. Secretaria de Estado dos Transportes Metropol* (SP) 🆕 · A contratação tem por objetivo adquirir e renovar licenças de software essenciais às atividades técnicas, admi
+*42. Secretaria de Estado dos Transportes Metropol* (SP) · A contratação tem por objetivo adquirir e renovar licenças de software essenciais às atividades técnicas, admi
 💰 *R$ 272 mil* · 📅 29/12 08:00 · ⭐ 53
 🔗 https://pncp.gov.br/app/editais/66858689000106/2026/35
 
-*46. Tribunal Superior do Trabalho* (AM) · Contratação de serviço continuado especializado de manutenção preventiva, corretiva de ruptura de cabo e falha
+*43. Tribunal Superior do Trabalho* (AM) · Contratação de serviço continuado especializado de manutenção preventiva, corretiva de ruptura de cabo e falha
 💰 *R$ 252 mil* · 📅 29/12 09:00 · ⭐ 53
 🔗 https://pncp.gov.br/app/editais/00509968000148/2026/4329
 
-*47. Câmara de Ariquemes* (RO) 🆕 · contratação de empresa especializada para emissão e fornecimento de 01 (um) certificado digital para pessoa ju
+*44. Conselho de Arquitetura e Urbanismo de Sao Pa* (SP) 🆕 · Contratação de soluções inovadoras, por meio de Contrato Público para Solução Inovadora (CPSI), com execução d
+💰 *R$ 200 mil* · 📅 05/01/2027 16:00 · ⭐ 52
+🔗 https://pncp.gov.br/app/editais/15131560000152/2026/86
+
+*45. São Jorge do Ivaí* (PR) · Contratação de empresa especializada para prestação de serviços de conexão à internet por fibra óptica e Full 
+💰 *R$ 65 mil* · 📦 *R$ 954/mês × 12* · 📅 28/12 08:50 · ⭐ 50
+🔗 https://pncp.gov.br/app/editais/76282649000104/2026/168
+
+*46. Câmara de Ariquemes* (RO) · contratação de empresa especializada para emissão e fornecimento de 01 (um) certificado digital para pessoa ju
 💰 *sigiloso* · 📅 29/12 09:00 · ⭐ 49
 🔗 https://pncp.gov.br/app/editais/04797247000131/2026/33
 
-*48. Inhambupe* (BA) · Contratação de empresa especializada em fornecimento de suprimentos de informática, para suprir as necessidade
+*47. Uiramutã* (RR) · REGISTRO DE PREÇOS PARA FUTURA EVENTUAL PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO PREVENTIVA E CORRETIVA EM COMPUTAD
+💰 *R$ 410 mil* · 📅 28/12 09:00 · ⭐ 48
+🔗 https://pncp.gov.br/app/editais/01612681000101/2026/41
+
+*48. Universidade Federal do Parana* (PR) · Contratação de licenças de software Adobe e Microsoft.
+💰 *R$ 297 mil* · 📅 28/12 09:00 · ⭐ 48
+🔗 https://pncp.gov.br/app/editais/75095679000149/2026/699
+
+*49. Consórcio Montenegro* (RS) 🆕 · Serviços de TI
+💰 *R$ 71 mil* · 📅 01/04/2031 17:00 · ⭐ 48
+🔗 https://pncp.gov.br/app/editais/07662324000134/2026/16
+
+*50. Inhambupe* (BA) · Contratação de empresa especializada em fornecimento de suprimentos de informática, para suprir as necessidade
 💰 *R$ 58 mil* · 📅 04/01/2027 17:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/13647185000172/2026/219
 
-*49. Assembleia Legislativa do Estado de Sao Paulo* (SP) · Fornecimento de certificados digitais
+*51. Assembleia Legislativa do Estado de Sao Paulo* (SP) · Fornecimento de certificados digitais
 💰 *R$ 48 mil* · 📅 06/01/2027 08:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/59952259000185/2027/11
 
-*50. Servico de Assistencia A Saude dos Municipiar* (SP) · Contratação de empresa especializada para o fornecimento de 1 (uma) solução corporativa de segurança para endp
+*52. Capão da Canoa* (RS) 🆕 · Credenciamento por item de instituições de ensino ou escolas especializadas para ministrar, em Capão da Canoa/
+💰 *R$ 45 mil* · 📅 18/01/2027 14:00 · ⭐ 48
+🔗 https://pncp.gov.br/app/editais/90836693000140/2026/966
+
+*53. Servico de Assistencia A Saude dos Municipiar* (SP) · Contratação de empresa especializada para o fornecimento de 1 (uma) solução corporativa de segurança para endp
 💰 *R$ 29 mil* · 📅 20/01/2027 08:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/56024573000100/2027/1
 
-*51. São Gonçalo do Abaeté* (MG) · Contratação de empresa especializada para realização de pesquisa quantitativa de opinião pública, visando aval
+*54. São Gonçalo do Abaeté* (MG) · Contratação de empresa especializada para realização de pesquisa quantitativa de opinião pública, visando aval
 💰 *R$ 20 mil* · 📅 04/01/2027 08:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/18602086000198/2026/47
 
-*52. São Luís de Montes Belos* (GO) · CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA BASEADA EM INTELIGÊNCIA ARTIFICIAL PARA APOIO A ELABORAÇÃO DE RASCUNHOS DE 
+*55. São Luís de Montes Belos* (GO) · CONTRATAÇÃO DE SOLUÇÃO TECNOLÓGICA BASEADA EM INTELIGÊNCIA ARTIFICIAL PARA APOIO A ELABORAÇÃO DE RASCUNHOS DE 
 💰 *R$ 20 mil* · 📅 20/10/2027 14:35 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/02320406000187/2026/30
 
-*53. Ministerio da Gestao e da Inovacao Em Servico* (DF) · Credenciamento centralizado visando à prestação de serviços de Computação em Nuvem de Governo
+*56. Ministerio da Gestao e da Inovacao Em Servico* (DF) · Credenciamento centralizado visando à prestação de serviços de Computação em Nuvem de Governo
 💰 *R$ 3 mil* · 📅 30/12/2036 18:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/00489828000155/2026/858
 
-*54. Cruz Alta* (RS) · Contratação de empresa para implementação e gestão de solução tecnológica de integração de sistemas tributário
+*57. Cruz Alta* (RS) · Contratação de empresa para implementação e gestão de solução tecnológica de integração de sistemas tributário
 💰 *R$ 0 mil* · 📅 18/12/2030 00:00 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/88775390000112/2025/566
 
-*55. Osório* (RS) · O objeto do presente procedimento é o CREDENCIAMENTO DE PESSOAS JURÍDICAS INTERESSADAS EM FORNECER SOLUÇÃO TEC
+*58. Osório* (RS) · O objeto do presente procedimento é o CREDENCIAMENTO DE PESSOAS JURÍDICAS INTERESSADAS EM FORNECER SOLUÇÃO TEC
 💰 *R$ 0 mil* · 📅 09/09/2050 17:30 · ⭐ 48
 🔗 https://pncp.gov.br/app/editais/88814181000130/2025/523
 
-*56. Comissao Nacional de Energia Nuclear* (RJ) 🆕 · Contratação de 25 (vinte e cinco) licenças de uso da plataforma de inteligência artificial generativa Claude, 
+*59. Comissao Nacional de Energia Nuclear* (RJ) · Contratação de 25 (vinte e cinco) licenças de uso da plataforma de inteligência artificial generativa Claude, 
 💰 *R$ 65 mil* · 📅 30/12 08:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/00402552000126/2026/800
 
-*57. Currais Novos Camara Municipal* (RN) 🆕 · Contratação de serviço de e-mail institucional, com assinatura anual em nuvem com, no mínimo, 50gb de capacida
+*60. Currais Novos Camara Municipal* (RN) · Contratação de serviço de e-mail institucional, com assinatura anual em nuvem com, no mínimo, 50gb de capacida
 💰 *R$ 26 mil* · 📅 30/12 08:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/08470502000198/2026/22
 
-*58. Câmara de Paial* (SC) · O presente processo tem por objeto a contratação de empresa técnica na área de informática para que preste ass
+*61. Câmara de Paial* (SC) · O presente processo tem por objeto a contratação de empresa técnica na área de informática para que preste ass
 💰 *R$ 14 mil* · 📅 31/12 00:00 · ⭐ 43
 🔗 https://pncp.gov.br/app/editais/07277022000142/2026/19
 
-*59. Jardim do Serido Camara Municipal* (RN) · Contratação de empresa especializada na confecção de certificados digitais, e-CPF e e-CNPJ (token - A3), para 
-💰 *R$ 1 mil* · 📅 28/12 10:01 · ⭐ 43
+*62. Jardim do Serido Camara Municipal* (RN) · Contratação de empresa especializada na confecção de certificados digitais, e-CPF e e-CNPJ (token - A3), para 
+💰 *R$ 1 mil* · 📅 28/12 10:01 · ⭐ 38
 🔗 https://pncp.gov.br/app/editais/10871937000196/2026/40
 
-*60. Tramandai Camara Municipal de Vereadores* (RS) · AQUISIÃÃO DE CERTIFICADO DIGITAL E-CPF A3 EM NUVEM PARA CÃMARA MUNICIPAL DE VEREADORES DE TRAMANDAÃ/RS
-💰 *R$ 0 mil* · 📅 28/12 19:00 · ⭐ 43
+*63. Tramandai Camara Municipal de Vereadores* (RS) · AQUISIÃÃO DE CERTIFICADO DIGITAL E-CPF A3 EM NUVEM PARA CÃMARA MUNICIPAL DE VEREADORES DE TRAMANDAÃ/RS
+💰 *R$ 0 mil* · 📅 28/12 19:00 · ⭐ 38
 🔗 https://pncp.gov.br/app/editais/89811533000167/2026/57
 
 Nota 0–100: valor 30 · UST/PF/horas 30 · quantidades 15 · prazo 15 · modalidade 10. Sem licença, locação, SaaS, equipamento.

@@ -1,16 +1,16 @@
 {
- "verificado_em": "2026-12-24T14:17",
+ "verificado_em": "2026-12-25T14:15",
  "termos": {
-  "digitalizacao de documentos": 99,
-  "digitalizacao": 181,
-  "digitalizacao de processos": 100,
+  "digitalizacao de documentos": 98,
+  "digitalizacao": 180,
+  "digitalizacao de processos": 99,
   "digitalizacao de prontuarios": 10,
   "digitalizacao de acervo": 12,
   "indexacao": 34,
   "indexacao de documentos": 19,
   "gestao documental": 32,
   "gestao arquivistica": 6,
-  "gestao de documentos": 154,
+  "gestao de documentos": 155,
   "tratamento documental": 15,
   "tratamento arquivistico": 5,
   "organizacao de arquivos": 172,
@@ -20,15 +20,15 @@
   "restauracao de documentos": 35,
   "gerenciamento eletronico de documentos": 100,
   "GED": 20,
-  "OCR": 73,
+  "OCR": 72,
   "classificacao documental": 5,
   "acervo documental": 15,
   "massa documental": 3,
   "preservacao digital": 62,
   "repositorio arquivistico": 0,
-  "guarda de documentos": 77,
+  "guarda de documentos": 76,
   "custodia de documentos": 3,
-  "guarda externa": 197,
+  "guarda externa": 196,
   "microfilmagem": 2,
   "conversao digital": 60,
   "captura de documentos": 34,
@@ -37,14 +37,14 @@
   "tabela de temporalidade": 3,
   "eliminacao de documentos": 25,
   "arquivistica": 7,
-  "arquivo": 527
+  "arquivo": 525
  },
- "examinados": 1237,
+ "examinados": 1235,
  "triados": 33,
  "abertas": 29,
  "soma_estimada": 28418295.169999998,
- "novas": 4,
- "urgentes": 0,
+ "novas": 0,
+ "urgentes": 1,
  "licitacoes": [
   {
    "numero_controle_pncp": "95422986000102-1-000340/2026",
@@ -101,7 +101,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95422986000102/compras/2026/340/arquivos/1"
     }
    ],
-   "dias": 17.779740798483797,
+   "dias": 16.781202318888887,
    "nota": 96,
    "nova": false
   },
@@ -150,7 +150,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/2"
     }
    ],
-   "dias": 26.779879687372688,
+   "dias": 25.781341207777775,
    "nota": 86,
    "nova": false
   },
@@ -212,7 +212,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09485046000112/compras/2026/22/arquivos/1"
     }
    ],
-   "dias": 17.73807413181713,
+   "dias": 16.739535652222223,
    "nota": 86,
    "nova": false
   },
@@ -304,7 +304,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03979572000152/compras/2026/37/arquivos/10"
     }
    ],
-   "dias": 18.82140746515046,
+   "dias": 17.822868985555555,
    "nota": 86,
    "nova": false
   },
@@ -424,7 +424,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 18.73807413181713,
+   "dias": 17.739535652222223,
    "nota": 82,
    "nova": false
   },
@@ -478,7 +478,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/2"
     }
    ],
-   "dias": 10.737379687372686,
+   "dias": 9.738841207777778,
    "nota": 82,
    "nova": false
   },
@@ -542,7 +542,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/2"
     }
    ],
-   "dias": 11.776268576261574,
+   "dias": 10.777730096666668,
    "nota": 82,
    "nova": false
   },
@@ -618,7 +618,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/81531162000158/compras/2026/293/arquivos/5"
     }
    ],
-   "dias": 26.77904635403935,
+   "dias": 25.780507874444442,
    "nota": 82,
    "nova": false
   },
@@ -678,7 +678,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11285282000137/compras/2026/123/arquivos/1"
     }
    ],
-   "dias": 4.36307413181713,
+   "dias": 3.3645356522222225,
    "nota": 77,
    "nova": false
   },
@@ -728,7 +728,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00720532000101/compras/2026/30/arquivos/1"
     }
    ],
-   "dias": 4.779046354039352,
+   "dias": 3.7805078744444445,
    "nota": 75,
    "nova": false
   },
@@ -781,7 +781,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08110991000177/compras/2026/68/arquivos/1"
     }
    ],
-   "dias": 5.758907465150463,
+   "dias": 4.760368985555556,
    "nota": 75,
    "nova": false
   },
@@ -839,9 +839,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/2"
     }
    ],
-   "dias": 26.800574131817132,
+   "dias": 25.80203565222222,
    "nota": 72,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "03184066000177-1-000129/2026",
@@ -901,7 +901,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/2"
     }
    ],
-   "dias": 14.77904635403935,
+   "dias": 13.780507874444444,
    "nota": 70,
    "nova": false
   },
@@ -963,7 +963,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/2"
     }
    ],
-   "dias": 6.73807413181713,
+   "dias": 5.739535652222222,
    "nota": 67,
    "nova": false
   },
@@ -1084,7 +1084,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/16"
     }
    ],
-   "dias": 18.94640746515046,
+   "dias": 17.947868985555555,
    "nota": 66,
    "nova": false
   },
@@ -1131,9 +1131,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/38515573000120/compras/2026/196/arquivos/1"
     }
    ],
-   "dias": 21.94640746515046,
+   "dias": 20.947868985555555,
    "nota": 66,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "64925092000101-1-000082/2026",
@@ -1228,7 +1228,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/12"
     }
    ],
-   "dias": 17.779740798483797,
+   "dias": 16.781202318888887,
    "nota": 66,
    "nova": false
   },
@@ -1278,7 +1278,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1"
     }
    ],
-   "dias": 14.842240798483795,
+   "dias": 13.843702318888889,
    "nota": 64,
    "nova": false
   },
@@ -1320,7 +1320,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13825492000104/compras/2027/1/arquivos/1"
     }
    ],
-   "dias": 13.779740798483795,
+   "dias": 12.781202318888889,
    "nota": 64,
    "nova": false
   },
@@ -1366,7 +1366,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18677591000100/compras/2026/617/arquivos/1"
     }
    ],
-   "dias": 4.779740798483797,
+   "dias": 3.781202318888889,
    "nota": 63,
    "nova": false
   },
@@ -1415,7 +1415,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1"
     }
    ],
-   "dias": 112.15474079848379,
+   "dias": 111.15620231888889,
    "nota": 62,
    "nova": false
   },
@@ -1457,7 +1457,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04293700000172/compras/2026/303/arquivos/1"
     }
    ],
-   "dias": 12.779740798483795,
+   "dias": 11.781202318888889,
    "nota": 60,
    "nova": false
   },
@@ -1501,7 +1501,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76339688000109/compras/2026/199/arquivos/1"
     }
    ],
-   "dias": 27.988074131817132,
+   "dias": 26.98953565222222,
    "nota": 52,
    "nova": false
   },
@@ -1563,7 +1563,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/5"
     }
    ],
-   "dias": 4.73807413181713,
+   "dias": 3.7395356522222225,
    "nota": 47,
    "nova": false
   },
@@ -1612,7 +1612,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509018000113/compras/2026/2764/arquivos/2"
     }
    ],
-   "dias": 4.73807413181713,
+   "dias": 3.7395356522222225,
    "nota": 55,
    "nova": false
   },
@@ -1666,7 +1666,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28715986000103/compras/2026/28/arquivos/3"
     }
    ],
-   "dias": 5.154740798483797,
+   "dias": 4.156202318888889,
    "nota": 49,
    "nova": false
   },
@@ -1709,8 +1709,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17309790000194/compras/2026/212/arquivos/1"
     }
    ],
-   "dias": 3.7384676503356484,
-   "nota": 55,
+   "dias": 2.7399291707407407,
+   "nota": 50,
    "nova": false
   },
   {
@@ -1765,9 +1765,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/4"
     }
    ],
-   "dias": 5.73807413181713,
+   "dias": 4.739535652222222,
    "nota": 41,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "09773169000159-1-000152/2026",
@@ -1829,9 +1829,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/5"
     }
    ],
-   "dias": 4.73807413181713,
+   "dias": 3.7395356522222225,
    "nota": 55,
-   "nova": true
+   "nova": false
   }
  ]
 }

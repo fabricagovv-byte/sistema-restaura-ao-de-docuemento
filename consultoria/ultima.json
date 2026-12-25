@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-24T19:14",
+ "verificado_em": "2026-12-25T19:07",
  "termos": {
   "consultoria em tecnologia": 54,
   "consultoria em tecnologia da informacao": 31,
@@ -41,7 +41,7 @@
  "triados": 6,
  "abertas": 5,
  "soma_estimada": 6095331.529999999,
- "novas": 1,
+ "novas": 0,
  "urgentes": 0,
  "licitacoes": [
   {
@@ -140,7 +140,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 18.531796315891203,
+   "dias": 17.536689119942128,
    "nota": 86,
    "nova": false
   },
@@ -187,7 +187,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/3"
     }
    ],
-   "dias": 12.615129649224537,
+   "dias": 11.620022453275464,
    "nota": 76,
    "nova": false
   },
@@ -228,9 +228,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44720530000180/compras/2026/53/arquivos/1"
     }
    ],
-   "dias": 19.594296315891203,
+   "dias": 18.599189119942128,
    "nota": 70,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "00784088000180-1-000013/2026",
@@ -295,7 +295,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/6"
     }
    ],
-   "dias": 4.781101871446759,
+   "dias": 3.7859946754976854,
    "nota": 65,
    "nova": false
   },
@@ -335,7 +335,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
     }
    ],
-   "dias": 12.572768538113426,
+   "dias": 11.577661342164353,
    "nota": 62,
    "nova": false
   }

@@ -1,59 +1,39 @@
 *🧮 BUSCA DIÁRIA — UST E PONTO DE FUNÇÃO (PF)*
-Fonte: PNCP (pncp.gov.br), verificado em 24/12/2026 14:19 (Brasília).
-117 palavras-chave · 6.087 editais examinados · *100 com proposta aberta* · soma estimada R$ 1.052.851.812,62
-🆕 Novas desde a busca anterior: 18 · ⏳ Encerram em até 3 dias: 0
+Fonte: PNCP (pncp.gov.br), verificado em 25/12/2026 14:20 (Brasília).
+117 palavras-chave · 6.084 editais examinados · *99 com proposta aberta* · soma estimada R$ 1.076.779.591,35
+🆕 Novas desde a busca anterior: 3 · ⏳ Encerram em até 3 dias: 7
 Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
 
-*🆕 NOVAS (18)*
-• INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE (DF) — valor R$ 9.700.412,03 — até 11/01/2027 — https://pncp.gov.br/app/editais/08829974000194/2026/107
-• SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES (RS) — valor R$ 6.514.815,94 — até 13/01/2027 — https://pncp.gov.br/app/editais/87958658000199/2027/39
-• MUNICIPIO DE PORANGATU (GO) — valor R$ 1.794.563,33 — até 13/01/2027 — https://pncp.gov.br/app/editais/01801612000146/2026/896
-• MUNICIPIO DE VINHEDO (SP) — valor R$ 18.426.327,57 — até 15/01/2027 — https://pncp.gov.br/app/editais/46446696000185/2026/469
-• MUNICIPIO DE RIO BRANCO (AC) — valor R$ 7.283.372,37 — até 07/01/2027 — https://pncp.gov.br/app/editais/04034583000122/2026/187
-• INSTITUTO BRASILEIRO DE MUSEUS - IBRAM (DF) — valor R$ 6.368.009,76 — até 12/01/2027 — https://pncp.gov.br/app/editais/10898596000142/2027/1
-• TRIBUNAL REGIONAL FEDERAL DA 6A REGIAO (MG) — valor R$ 5.298.605,78 — até 11/01/2027 — https://pncp.gov.br/app/editais/47784477000179/2027/2
-• CONSORCIO INTERMUNICIPAL DE SAUDE DO ALTO DO RIO PARA (MG) — valor R$ 54.084.397,98 — até 28/12/2026 — https://pncp.gov.br/app/editais/01260691000125/2026/31
-• AGENCIA MUNICIPAL DE TECNOLOGIA DA INFORMACAO E INOVACAO (MS) — valor R$ 15.474.000,00 — até 28/12/2026 — https://pncp.gov.br/app/editais/07337989000172/2026/5
-• MUNICIPIO DE SAO JOAO (PR) — valor R$ 1.343.375,65 — até 18/01/2027 — https://pncp.gov.br/app/editais/76995422000106/2026/182
-• SERVICO AUTONOMO DE AGUA E ESGOTO (MG) — valor R$ 1.306.937,63 — até 12/01/2027 — https://pncp.gov.br/app/editais/22988000000184/2026/59
-• MUNICIPIO DE PEDRA MOLE (SE) — valor R$ 769.883,35 — até 11/01/2027 — https://pncp.gov.br/app/editais/13100482000101/2026/23
-• MUNICIPIO DE CEU AZUL (PR) — valor R$ 686.028,96 — até 18/01/2027 — https://pncp.gov.br/app/editais/76206473000101/2026/269
-• MUNICIPIO DE TAQUARA (RS) — valor R$ 308.857,20 — até 07/01/2027 — https://pncp.gov.br/app/editais/97761407000173/2026/471
-• ESTADO DO CEARA (CE) — valor SIGILOSO — até 15/02/2027 — https://pncp.gov.br/app/editais/07954480000179/2026/20527
-• MUNICIPIO DE PEQUIZEIRO (TO) — valor R$ 1.927.912,51 — até 05/11/2027 — https://pncp.gov.br/app/editais/25086604000123/2025/13
-• MUNICIPIO DE PEQUIZEIRO (TO) — valor R$ 1.927.912,51 — até 05/11/2027 — https://pncp.gov.br/app/editais/25086604000123/2025/16
-• EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH (AM) — valor SIGILOSO — até 28/12/2026 — https://pncp.gov.br/app/editais/15126437000305/2026/5154
+*🆕 NOVAS (3)*
+• JOAO PESSOA TRIBUNAL DE JUSTICA DO ESTADO DA PARAIBA (PB) — valor R$ 6.568.097,36 — até 25/01/2027 — https://pncp.gov.br/app/editais/09283185000163/2026/69
+• SECRETARIA DE ESTADO DE TRABALHO DO DISTRITO FEDERAL (DF) — valor R$ 58.701.470,81 — até 14/01/2027 — https://pncp.gov.br/app/editais/34346776000180/2025/45
+• MUNICIPIO DE APARECIDA (SP) — valor R$ 10.829.400,00 — até 05/01/2027 — https://pncp.gov.br/app/editais/46680518000114/2026/205
+
+*⏳ ENCERRAM EM ATÉ 3 DIAS (7)*
+• 28/12/2026 08:29 — CONSORCIO INTERMUNICIPAL DE SANEAMENTO BASICO E AMBIENTAL NORDESTE GOIANO - CISBAN - GO (GO) — valor SIGILOSO — https://pncp.gov.br/app/editais/18362730000106/2026/23
+• 28/12/2026 08:59 — AGENCIA MUNICIPAL DE TECNOLOGIA DA INFORMACAO E INOVACAO (MS) — valor R$ 15.474.000,00 — https://pncp.gov.br/app/editais/07337989000172/2026/5
+• 28/12/2026 09:00 — MUNICIPIO DE GRACCHO CARDOSO (SE) — valor SIGILOSO — https://pncp.gov.br/app/editais/13112875000127/2026/25
+• 28/12/2026 09:00 — CONSORCIO INTERMUNICIPAL DE SAUDE DO ALTO DO RIO PARA (MG) — valor R$ 54.084.397,98 — https://pncp.gov.br/app/editais/01260691000125/2026/31
+• 28/12/2026 09:00 — SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES (RS) — valor R$ 14.968.377,60 — https://pncp.gov.br/app/editais/87958658000199/2026/1251
+• 28/12/2026 09:00 — EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH (AM) — valor SIGILOSO — https://pncp.gov.br/app/editais/15126437000305/2026/5154
+• 28/12/2026 10:00 — MINISTERIO DA FAZENDA (PA) — valor SIGILOSO — https://pncp.gov.br/app/editais/00394460000141/2026/764
 
 *⭐ UST EM SISTEMAS PRONTOS (licença, locação, SaaS, sistema integrado) (52)*
 
-*1. 🏛️ CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS*
-📍 Araxá/MG
-📑 Pregão - Eletrônico nº 042 · Processo 090 · SRP
-📋 [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZA EM SERVIÇOS DE IMPLANTAÇÃO, OPERAÇÃO E SUPORTE DE PLATAFORMA DE GESTÃODOCUMENTAL EM MODELO SAAS, EM ATENDIMENTO AOS ÓRGÃOS DEMANDANTES
-💰 R$ 45.397.505,44
-📦 145.092.008 páginas/imagens · 30.000 UST · 32.172 horas técnicas
-💵 R$ 6.012,50/mês × 216 meses
-📅 Abertura das propostas: 16/12/2026 16:07
-⏳ Propostas até: 12/01/2027 08:30 (faltam 18 dias)
-⭐ Nota 100/100
-🔗 https://pncp.gov.br/app/editais/19493732000199/2026/95
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/19493732000199/compras/2026/95/arquivos/1
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*2. 🏛️ SECRETARIA DE ESTADO DA ADMINISTRACAO*
+*1. 🏛️ SECRETARIA DE ESTADO DA ADMINISTRACAO*
 📍 Florianópolis/SC
 📑 Concorrência - Eletrônica nº 861 · Processo 30182
 📋 Contratação de serviços de manutenção corretiva, evolutiva e preventiva do Sistema Integrado de Planejamento e Gestão Fiscal do Estado de Santa Catarina – SIGEF/SC (Item 1); o projeto estruturante de framework do SIGEF/SC (Item 2); e a implementação de Intelig
 💰 R$ 88.908.950,00
 📦 559.000 UST
 📅 Abertura das propostas: 17/12/2026 14:00
-⏳ Propostas até: 23/02/2027 13:15 (faltam 60 dias)
+⏳ Propostas até: 23/02/2027 13:15 (faltam 59 dias)
 ⭐ Nota 98/100
 🔗 https://pncp.gov.br/app/editais/82951351000142/2026/832
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/832/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/832/arquivos/1
 
-*3. 🏛️ MUNICIPIO DE VITORIA*
+*2. 🏛️ MUNICIPIO DE VITORIA*
 📍 Vitória/ES
 📑 Pregão - Eletrônico nº 234 · Processo 7794034/2026
 📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O DESENVOLVIMENTO, FORNECIMENTO, IMPLANTAÇÃO, INTEGRAÇÃO, CUSTOMIZAÇÃO, PARAMETRIZAÇÃO, OPERAÇÃO ASSISTIDA, SUSTENTAÇÃO E EVOLUÇÃO DE PLATAFORMA CORPORATIVA INTEGRADA DE DADOS, INTEROPERABILIDADE E CADASTRO ÚNICO MUNIC
@@ -61,62 +41,75 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 23 registros · 1 pontos de função · 72 horas técnicas · 2.200 UST
 💵 R$ 407.021,60/mês × 3 meses
 📅 Abertura das propostas: 16/12/2026 12:00
-⏳ Propostas até: 06/01/2027 09:00 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:00 (faltam 11 dias)
 ⭐ Nota 96/100
 🔗 https://pncp.gov.br/app/editais/27142058000126/2026/802
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/27142058000126/compras/2026/802/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/27142058000126/compras/2026/802/arquivos/2
 
-*4. 🏛️ MUNICIPIO DE RIO DAS OSTRAS*
+*3. 🏛️ MUNICIPIO DE RIO DAS OSTRAS*
 📍 Rio das Ostras/RJ
 📑 Pregão - Eletrônico nº 735 · Processo 40367/2026 · SRP
 📋 CONTRATAÇÃO DE SOLUÇÃO INTEGRADA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) PARA A MODERNIZAÇÃO TECNOLÓGICA, INFORMATIZAÇÃO.
 💰 R$ 17.611.446,60
 📦 3.000 UST (lidas no edital/TR — conferir)
 📅 Abertura das propostas: 22/12/2026 12:00
-⏳ Propostas até: 12/01/2027 09:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 09:00 (faltam 17 dias)
 ⭐ Nota 96/100
 🔗 https://pncp.gov.br/app/editais/39223581000166/2026/128
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/39223581000166/compras/2026/128/arquivos/2
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*5. 🏛️ ESTADO DO RIO DE JANEIRO*
+*4. 🏛️ ESTADO DO RIO DE JANEIRO*
 📍 Rio de Janeiro/RJ
 📑 Pregão - Eletrônico nº PERP07/26 · Processo 150016/071538B/2026 · SRP
 📋 Contratação de empresa especializada para prestação de serviços de fornecimento de solução informatizada destinada à lavratura, impressão e gestão de autos de infração de trânsito, por meio da disponibilização de talonário eletrônico, contemplando o fornecimen
 💰 R$ 11.573.127,12
 📦 125 UST
 📅 Abertura das propostas: 17/12/2026 14:48
-⏳ Propostas até: 06/01/2027 09:59 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:59 (faltam 11 dias)
 ⭐ Nota 92/100
 🔗 https://pncp.gov.br/app/editais/42498600000171/2026/5398
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/42498600000171/compras/2026/5398/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/42498600000171/compras/2026/5398/arquivos/2
 
-*6. 🏛️ INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE* 🆕
+*5. 🏛️ INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE*
 📍 Brasília/DF
 📑 Pregão - Eletrônico nº 50 · Processo 02070.001225/2026-22
 📋 Contratação de solução de tecnologia da informação e comunicação de desenvolvimento, manutenção e sustentação de software, na modalidade de Alocação de Perfil Profissional de TI, vinculado ao alcance de resultados e ao atendimento de níveis mínimos de serviço 
 💰 R$ 9.700.412,03
 📦 3.350 pontos de função
 📅 Abertura das propostas: 24/12/2026 10:00
-⏳ Propostas até: 11/01/2027 10:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 10:00 (faltam 16 dias)
 ⭐ Nota 92/100
 🔗 https://pncp.gov.br/app/editais/08829974000194/2026/107
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/08829974000194/compras/2026/107/arquivos/9
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/08829974000194/compras/2026/107/arquivos/2
 
-*7. 🏛️ SESC-SERVICO SOCIAL DO COMERCIO-ADMINISTRACAO REGIONAL DO DF*
+*6. 🏛️ SESC-SERVICO SOCIAL DO COMERCIO-ADMINISTRACAO REGIONAL DO DF*
 📍 Brasília/DF
 📑 Pregão - Eletrônico nº 59 · Processo 66142/2026 · SRP
 📋 Registro de preços para contratação de empresa especializada para prestação de serviços de solução integrada de tecnologia da informação
 💰 R$ 5.316.081,24
 📦 2.400 UST
 📅 Abertura das propostas: 18/12/2026 12:00
-⏳ Propostas até: 04/01/2027 10:00 (faltam 10 dias)
+⏳ Propostas até: 04/01/2027 10:00 (faltam 9 dias)
 ⭐ Nota 92/100
 🔗 https://pncp.gov.br/app/editais/03288908000483/2026/57
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03288908000483/compras/2026/57/arquivos/2
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*7. 🏛️ JOAO PESSOA TRIBUNAL DE JUSTICA DO ESTADO DA PARAIBA* 🆕
+📍 João Pessoa/PB
+📑 Pregão - Eletrônico nº 75 · Processo 015414162026815
+📋 Contratação de empresa especializada na prestação de Serviços Gerenciados de Segurança da Informação (MSS – Managed Security Services), compreendendo a implantação e a operação de Centro de Operações de Segurança (SOC – Security Operations Center), com platafo
+💰 R$ 6.568.097,36
+📦 1 UST
+📅 Abertura das propostas: 21/12/2026 09:00
+⏳ Propostas até: 25/01/2027 09:00 (faltam 30 dias)
+⭐ Nota 88/100
+🔗 https://pncp.gov.br/app/editais/09283185000163/2026/69
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/09283185000163/compras/2026/69/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
 *8. 🏛️ AGENCIA NACIONAL DO PETROLEO, GAS NATURAL E BIOCOMBUSTIVEIS*
@@ -126,7 +119,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 4.012.500,00
 📦 3.560 pontos de função
 📅 Abertura das propostas: 17/12/2026 08:00
-⏳ Propostas até: 05/01/2027 10:00 (faltam 11 dias)
+⏳ Propostas até: 05/01/2027 10:00 (faltam 10 dias)
 ⭐ Nota 88/100
 🔗 https://pncp.gov.br/app/editais/02313673000127/2026/148
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/02313673000127/compras/2026/148/arquivos/1
@@ -140,7 +133,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 1.000 horas técnicas · 3.000 UST (lidas no edital/TR — conferir)
 💵 R$ 56.297,87/mês × 12 meses
 📅 Abertura das propostas: 16/12/2026 12:00
-⏳ Propostas até: 05/01/2027 09:59 (faltam 11 dias)
+⏳ Propostas até: 05/01/2027 09:59 (faltam 10 dias)
 ⭐ Nota 88/100
 🔗 https://pncp.gov.br/app/editais/92963560000160/2026/1655
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/92963560000160/compras/2026/1655/arquivos/1
@@ -153,7 +146,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.298.246,24
 📦 1.000 UST
 📅 Abertura das propostas: 09/12/2026 14:00
-⏳ Propostas até: 15/01/2027 13:15 (faltam 21 dias)
+⏳ Propostas até: 15/01/2027 13:15 (faltam 20 dias)
 ⭐ Nota 88/100
 🔗 https://pncp.gov.br/app/editais/82951351000142/2026/809
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/809/arquivos/1
@@ -166,13 +159,13 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 20.626.525,10
 📦 500 UST (lidas no edital/TR — conferir)
 📅 Abertura das propostas: 10/12/2026 13:40
-⏳ Propostas até: 29/12/2026 09:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 09:00 (faltam 3 dias)
 ⭐ Nota 87/100
 🔗 https://pncp.gov.br/app/editais/13927819000140/2026/163
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13927819000140/compras/2026/163/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*12. 🏛️ SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES* 🆕
+*12. 🏛️ SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES*
 📍 Porto Alegre/RS
 📑 Pregão - Eletrônico nº 9016 · Processo 26/1300-0000441-3
 📋 Contratação de solução tecnológica integrada destinada à gestão dos processos de Saúde e Segurança do Trabalho (SST) para atendimento das exigências administrativas, legais e operacionais decorrentes da Fase IV do e-Social, pela Secretaria de Planejamento, Ges
@@ -180,7 +173,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 300 horas técnicas · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 104.758,51/mês × 60 meses
 📅 Abertura das propostas: 23/12/2026 15:30
-⏳ Propostas até: 13/01/2027 09:00 (faltam 19 dias)
+⏳ Propostas até: 13/01/2027 09:00 (faltam 18 dias)
 ⭐ Nota 78/100
 🔗 https://pncp.gov.br/app/editais/87958658000199/2027/39
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/87958658000199/compras/2027/39/arquivos/1
@@ -194,7 +187,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 1.000 horas técnicas · 500 UST (lidas no edital/TR — conferir)
 💵 R$ 43.749,65/mês × 12 meses
 📅 Abertura das propostas: 18/12/2026 11:53
-⏳ Propostas até: 11/01/2027 09:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 09:00 (faltam 16 dias)
 ⭐ Nota 78/100
 🔗 https://pncp.gov.br/app/editais/03788239000166/2026/286
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03788239000166/compras/2026/286/arquivos/1
@@ -207,7 +200,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 1.440 UST
 📅 Abertura das propostas: 11/12/2026 08:00
-⏳ Propostas até: 06/01/2027 09:30 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:30 (faltam 11 dias)
 ⭐ Nota 78/100
 🔗 https://pncp.gov.br/app/editais/33683111000107/2026/94
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/33683111000107/compras/2026/94/arquivos/3
@@ -220,7 +213,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 52.678.842,84
 📦 3.000 horas técnicas · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 14/12/2026 09:00
-⏳ Propostas até: 29/12/2026 09:29 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 09:29 (faltam 3 dias)
 ⭐ Nota 77/100
 🔗 https://pncp.gov.br/app/editais/27080563000193/2026/192
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/27080563000193/compras/2026/192/arquivos/1
@@ -233,76 +226,76 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 26.887.619,52
 📦 3.011.976 páginas/imagens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 10/12/2026 15:00
-⏳ Propostas até: 28/12/2026 15:00 (faltam 4 dias)
+⏳ Propostas até: 28/12/2026 15:00 (faltam 3 dias)
 ⭐ Nota 77/100
 🔗 https://pncp.gov.br/app/editais/36901264000163/2026/818
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/36901264000163/compras/2026/818/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*17. 🏛️ MUNICIPIO DE PORANGATU* 🆕
+*17. 🏛️ MUNICIPIO DE PORANGATU*
 📍 Porangatu/GO
 📑 Pregão - Eletrônico nº (20524) | 52-0 · Processo 12851/2026
 📋 CONTRATAÇÃO DE SERVIÇOS TÉCNICOS PARA ATENDER A PORTARIA MDR Nº 3.242/2022 E A LEI COMPLEMENTAR Nº 214/2025, COM FINS DE ATUALIZAÇÃO DE BASE ADASTRAL IMOBILIÁRIA E BASE CARTOGRÁFICA, COM A UTILIZAÇÃO DE RECURSOS DE COLETA DE IMAGENS AÉREAS E FOTOS FRONTAIS, CO
 💰 R$ 1.794.563,33
 📦 58.000 registros · 60 horas técnicas · 20.000 páginas/imagens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 09:00
-⏳ Propostas até: 13/01/2027 08:00 (faltam 19 dias)
+⏳ Propostas até: 13/01/2027 08:00 (faltam 18 dias)
 ⭐ Nota 74/100
 🔗 https://pncp.gov.br/app/editais/01801612000146/2026/896
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/01801612000146/compras/2026/896/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*18. 🏛️ MINISTERIO DA FAZENDA*
-📍 Belém/PA
-📑 Pregão - Eletrônico nº 15 · Processo 2026/323
-📋 Contratação de empresa prestação de Serviços Gerenciados de Segurança Operacional Cibernética (SOC), no modelo de Cyber Fusion Center (CFC), compreendendo a disponibilização, implementação, integração, operação, sustentação e evolução contínua de solução integ
-💰 SIGILOSO
-📦 5.000 UST (lidas no edital/TR — conferir) · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 07/12/2026 08:00
-⏳ Propostas até: 28/12/2026 10:00 (faltam 3 dias)
-⭐ Nota 73/100
-🔗 https://pncp.gov.br/app/editais/00394460000141/2026/764
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00394460000141/compras/2026/764/arquivos/3
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*19. 🏛️ CONSORCIO INTERMUNICIPAL DA REGIAO OESTE METROPOLITANA DE SAO PAULO*
+*18. 🏛️ CONSORCIO INTERMUNICIPAL DA REGIAO OESTE METROPOLITANA DE SAO PAULO*
 📍 Barueri/SP
 📑 Pregão - Eletrônico nº 015 · Processo 229/2026
 📋 Contratação de empresa especializada para a prestação de serviços contínuos de videomonitoramento urbano inteligente, sob regime de locação de ativos, com implantação, operação, manutenção e integração do Sistema Regional de Monitoramento dos municípios consor
 💰 R$ 29.255.002,20
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 17/12/2026 17:00
-⏳ Propostas até: 07/01/2027 09:45 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 09:45 (faltam 12 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/20301484000116/2026/53
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/20301484000116/compras/2026/53/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*20. 🏛️ MUNICIPIO DE VINHEDO* 🆕
+*19. 🏛️ MUNICIPIO DE VINHEDO*
 📍 Vinhedo/SP
 📑 Pregão - Eletrônico nº PE 114/2026 · Processo 13066/2026
 📋 CONTRATAÇÃO DE PLATAFORMA INTEGRADA DE INFORMAÇÃO E RELACIONAMENTO (SIM VINHEDO 4.0), COMPREENDENDO, DE FORMA INTEGRADA E INDISSOCIÁVEL, LICENCIAMENTO SAAS DE PLATAFORMA TECNOLÓGICA EM NUVEM, SERVIÇOS DE IMPLANTAÇÃO, ATENDIMENTO AO CIDADÃO (BPO) NAS CENTRAIS S
 💰 R$ 18.426.327,57
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 09:00
-⏳ Propostas até: 15/01/2027 09:00 (faltam 21 dias)
+⏳ Propostas até: 15/01/2027 09:00 (faltam 20 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/46446696000185/2026/469
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46446696000185/compras/2026/469/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*21. 🏛️ MUNICIPIO DE ARAUCARIA*
+*20. 🏛️ MUNICIPIO DE ARAUCARIA*
 📍 Araucária/PR
 📑 Pregão - Eletrônico nº 2 · Processo 128857/2026 · SRP
 📋 Contratação de empresa especializada na prestação de locação de equipamentos de tecnologia da informação, com fornecimento de desktops, notebooks, monitores, smartphones e tablets, com fornecimento de equipamentos novos, compatíveis com as demandas administrat
 💰 R$ 16.453.320,60
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 08/12/2026 09:00
-⏳ Propostas até: 06/01/2027 09:00 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:00 (faltam 11 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/76105535000199/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76105535000199/compras/2027/1/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*21. 🏛️ MUNICIPIO DE APARECIDA* 🆕
+📍 Aparecida/SP
+📑 Pregão - Eletrônico nº 54 · Processo PC 000174/2026
+📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SERVIÇOS EM SOLUÇÃO INTEGRADA DE SEGURANÇA, COM IMPLANTAÇÃO DE SISTEMA DE VIDEOMONITORAMENTO URBANO IP, CONTEMPLANDO EQUIPAMENTOS, SOFTWARES, INFRAESTRUTURA E SERVIÇOS TÉCNICOS ESPECIALIZADOS, PARA O CE
+💰 R$ 10.829.400,00
+📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+📅 Abertura das propostas: 09/12/2026 08:00
+⏳ Propostas até: 05/01/2027 08:59 (faltam 10 dias)
+⭐ Nota 72/100
+🔗 https://pncp.gov.br/app/editais/46680518000114/2026/205
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46680518000114/compras/2026/205/arquivos/1
+📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/46680518000114/compras/2026/205/arquivos/3
 
 *22. 🏛️ SECRETARIA MUNICIPAL DE HABITACAO*
 📍 São Paulo/SP
@@ -311,7 +304,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 54.545.282,17
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 20/01/2027 09:00 (faltam 26 dias)
+⏳ Propostas até: 20/01/2027 09:00 (faltam 25 dias)
 ⭐ Nota 70/100
 🔗 https://pncp.gov.br/app/editais/46392106000189/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46392106000189/compras/2027/1/arquivos/3
@@ -324,7 +317,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 7.003.499,97
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 17/12/2026 17:00
-⏳ Propostas até: 08/01/2027 09:00 (faltam 14 dias)
+⏳ Propostas até: 08/01/2027 09:00 (faltam 13 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/46177523000109/2026/312
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/1
@@ -337,20 +330,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 6.688.633,30
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 11/12/2026 19:30
-⏳ Propostas até: 06/01/2027 09:00 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:00 (faltam 11 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/46523031000128/2026/208
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46523031000128/compras/2026/208/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/46523031000128/compras/2026/208/arquivos/2
 
-*25. 🏛️ TRIBUNAL REGIONAL FEDERAL DA 6A REGIAO* 🆕
+*25. 🏛️ TRIBUNAL REGIONAL FEDERAL DA 6A REGIAO*
 📍 Belo Horizonte/MG
 📑 Pregão - Eletrônico nº 3 · Processo 0010506-77.2026.4.06.8000
 📋 Contratação de Serviços Especializados de Sustentação e Evolução dos Sistemas de Business Intelligence, Analytics e Governança do Ecossistema Analítico do TRF6 (Data-SEIS), por empresa especializada na plataforma AWS (Amazon Web Services) para extração, transf
 💰 R$ 5.298.605,78
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 11/01/2027 10:30 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 10:30 (faltam 16 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/47784477000179/2027/2
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/47784477000179/compras/2027/2/arquivos/1
@@ -363,40 +356,26 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 564.228,60
 📦 1.082 horas técnicas · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 16/12/2026 00:01
-⏳ Propostas até: 19/01/2027 08:59 (faltam 25 dias)
+⏳ Propostas até: 19/01/2027 08:59 (faltam 24 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/75904524000106/2026/498
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/75904524000106/compras/2026/498/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/75904524000106/compras/2026/498/arquivos/3
 
-*27. 🏛️ CONSORCIO INTERMUNICIPAL DE SAUDE DO ALTO DO RIO PARA* 🆕
-📍 Pará de Minas/MG
-📑 Pregão - Eletrônico nº 18 · Processo 61/2026 · SRP
-📋 Registro de Preços para eventual contratação de empresa especializada na prestação de serviços técnicos especializados de gestão patrimonial imobiliária, compreendendo a identificação, o levantamento, o cadastramento, o inventário, a avaliação, a regularização
-💰 R$ 54.084.397,98
-📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 14/12/2026 08:55
-⏳ Propostas até: 28/12/2026 09:00 (faltam 3 dias)
-⭐ Nota 67/100
-🔗 https://pncp.gov.br/app/editais/01260691000125/2026/31
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/01260691000125/compras/2026/31/arquivos/1
+*27. 🏛️ MINISTERIO DA FAZENDA*
+📍 Belém/PA
+📑 Pregão - Eletrônico nº 15 · Processo 2026/323
+📋 Contratação de empresa prestação de Serviços Gerenciados de Segurança Operacional Cibernética (SOC), no modelo de Cyber Fusion Center (CFC), compreendendo a disponibilização, implementação, integração, operação, sustentação e evolução contínua de solução integ
+💰 SIGILOSO
+📦 5.000 UST (lidas no edital/TR — conferir) · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+📅 Abertura das propostas: 07/12/2026 08:00
+⏳ Propostas até: 28/12/2026 10:00 (faltam 2 dias)
+⭐ Nota 68/100
+🔗 https://pncp.gov.br/app/editais/00394460000141/2026/764
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00394460000141/compras/2026/764/arquivos/3
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*28. 🏛️ AGENCIA MUNICIPAL DE TECNOLOGIA DA INFORMACAO E INOVACAO* 🆕
-📍 Campo Grande/MS
-📑 Pregão - Eletrônico nº 171 · Processo 034281/2025-61
-📋 Contratação de serviços técnicos continuados especializados na área de Tecnologia da Informação – TI, compreendendo a operação e manutenção de uma Central de Serviços (Service Desk) de atendimento e suporte técnico de 1º nível (remoto) e 2º nível (presencial e
-💰 R$ 15.474.000,00
-📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-💵 R$ 644.750,00/mês × 24 meses
-📅 Abertura das propostas: 04/12/2026 09:00
-⏳ Propostas até: 28/12/2026 08:59 (faltam 3 dias)
-⭐ Nota 67/100
-🔗 https://pncp.gov.br/app/editais/07337989000172/2026/5
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07337989000172/compras/2026/5/arquivos/1
-📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/07337989000172/compras/2026/5/arquivos/3
-
-*29. 🏛️ MUNICIPIO DE OURINHOS*
+*28. 🏛️ MUNICIPIO DE OURINHOS*
 📍 Ourinhos/SP
 📑 Pregão - Eletrônico nº 43 · Processo 4000242/2026
 📋 CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE DISPONIBILIZAÇÃO, EM REGIME DE LOCAÇÃO, IMPLANTAÇÃO, INSTALAÇÃO, CONFIGURAÇÃO, OPERAÇÃO TÉCNICA, MANUTENÇÃO PREVENTIVA E CORRETIVA E SUPORTE DE SOLUÇÃO INTEGRADA DE FISCALIZ
@@ -404,91 +383,118 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 4.281,24/mês × 960 meses
 📅 Abertura das propostas: 21/12/2026 00:00
-⏳ Propostas até: 18/01/2027 08:59 (faltam 24 dias)
+⏳ Propostas até: 18/01/2027 08:59 (faltam 23 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/53415717000160/2026/93
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/53415717000160/compras/2026/93/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/53415717000160/compras/2026/93/arquivos/2
 
-*30. 🏛️ MUNICIPIO DE CRUZEIRO DA FORTALEZA*
+*29. 🏛️ MUNICIPIO DE CRUZEIRO DA FORTALEZA*
 📍 Cruzeiro da Fortaleza/MG
 📑 Pregão - Eletrônico nº 033 · Processo 096
 📋 [LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE SOFTWARE DE GESTÃO PÚBLICA, INCLUINDO IMPLANTAÇÃO (CONVERSÃO OU MIGRAÇÃO DE DADOS), CAPACITAÇÃO DE USUÁRIOS, ALTERAÇÕES LEGAIS, CORREÇÕES, ATUALIZAÇÕES E SUPORTE TÉCNIC
 💰 R$ 4.109.999,83
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 16/12/2026 09:16
-⏳ Propostas até: 08/01/2027 08:00 (faltam 14 dias)
+⏳ Propostas até: 08/01/2027 08:00 (faltam 13 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/18468041000172/2026/50
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18468041000172/compras/2026/50/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*31. 🏛️ MUNICIPIO DE FRANCO DA ROCHA*
+*30. 🏛️ MUNICIPIO DE FRANCO DA ROCHA*
 📍 Franco da Rocha/SP
 📑 Pregão - Eletrônico nº 062/2026R · Processo 1474/2026
 📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA QUE CONTEMPLE, DE MANEIRA INTEGRADA, A DISPONIBILIZAÇÃO DE SISTEMAS DE GESTÃO E APLICATIVOS, PARA AUTOMAÇÃO DAS AÇÕES DOS AGENTES COMUNITÁRIOS DE SAÚDE (ACS), PARA FORTALECIMENTO DO PEC e-SUS APS
 💰 R$ 1.921.327,29
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 18/12/2026 17:30
-⏳ Propostas até: 07/01/2027 10:00 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 10:00 (faltam 12 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/46523080000160/2026/230
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46523080000160/compras/2026/230/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*32. 🏛️ MUNICIPIO DE ITU*
+*31. 🏛️ MUNICIPIO DE ITU*
 📍 Itu/SP
 📑 Pregão - Eletrônico nº 88/2026 · Processo 13812/2026
 📋 CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DESTINADOS À INTELIGÊNCIA ADMINISTRATIVA, CONTEMPLANDO IMPLANTAÇÃO, TREINAMENTO, SUPORTE E MANUTENÇÃO DE “SISTEMA INTEGRADO DE GESTÃO DA RECUPERAÇÃO DE ATIVOS E CONTROLE INTEGRADO DA DÍVIDA”, SOB A FORMA DE LIC
 💰 R$ 1.844.886,92
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 18/12/2026 15:00
-⏳ Propostas até: 14/01/2027 08:50 (faltam 20 dias)
+⏳ Propostas até: 14/01/2027 08:50 (faltam 19 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/46634440000100/2026/352
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46634440000100/compras/2026/352/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*33. 🏛️ SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)*
+*32. 🏛️ SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)*
 📍 Brasília/DF
 📑 Pregão - Eletrônico nº 44 · Processo SERPRO-PSI-2026/00074
 📋 Contratação de subscrição, sob demanda, de softwares da plataforma Elastic Stack e serviço técnico especializado.
 💰 SIGILOSO
 📦 2 horas técnicas · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 11/12/2026 08:00
-⏳ Propostas até: 06/01/2027 09:29 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 09:29 (faltam 11 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/33683111000107/2026/93
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/33683111000107/compras/2026/93/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*34. 🏛️ MINAS GERAIS SECRETARIA DE ESTADO DA SAUDE*
+*33. 🏛️ MINAS GERAIS SECRETARIA DE ESTADO DA SAUDE*
 📍 Belo Horizonte/MG
 📑 Pregão - Eletrônico nº 25 · Processo 1321127 000025/2026
 📋 CONTRATAÇÃO DA PRESTAÇÃO DE SERVIÇOS E LOCAÇÃO DE SOFTWARE
 💰 NÃO LOCALIZADO
 📦 1 horas técnicas · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 11/12/2026 13:39
-⏳ Propostas até: 11/01/2027 10:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 10:00 (faltam 16 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/18715516000188/2026/173
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18715516000188/compras/2026/173/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*35. 🏛️ MUNICIPIO DE EXTREMA*
+*34. 🏛️ CONSORCIO INTERMUNICIPAL DE SAUDE DO ALTO DO RIO PARA*
+📍 Pará de Minas/MG
+📑 Pregão - Eletrônico nº 18 · Processo 61/2026 · SRP
+📋 Registro de Preços para eventual contratação de empresa especializada na prestação de serviços técnicos especializados de gestão patrimonial imobiliária, compreendendo a identificação, o levantamento, o cadastramento, o inventário, a avaliação, a regularização
+💰 R$ 54.084.397,98
+📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+📅 Abertura das propostas: 14/12/2026 08:55
+⏳ Propostas até: 28/12/2026 09:00 (faltam 2 dias)
+⭐ Nota 62/100
+🔗 https://pncp.gov.br/app/editais/01260691000125/2026/31
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/01260691000125/compras/2026/31/arquivos/1
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*35. 🏛️ AGENCIA MUNICIPAL DE TECNOLOGIA DA INFORMACAO E INOVACAO*
+📍 Campo Grande/MS
+📑 Pregão - Eletrônico nº 171 · Processo 034281/2025-61
+📋 Contratação de serviços técnicos continuados especializados na área de Tecnologia da Informação – TI, compreendendo a operação e manutenção de uma Central de Serviços (Service Desk) de atendimento e suporte técnico de 1º nível (remoto) e 2º nível (presencial e
+💰 R$ 15.474.000,00
+📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+💵 R$ 644.750,00/mês × 24 meses
+📅 Abertura das propostas: 04/12/2026 09:00
+⏳ Propostas até: 28/12/2026 08:59 (faltam 2 dias)
+⭐ Nota 62/100
+🔗 https://pncp.gov.br/app/editais/07337989000172/2026/5
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07337989000172/compras/2026/5/arquivos/1
+📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/07337989000172/compras/2026/5/arquivos/3
+
+*36. 🏛️ MUNICIPIO DE EXTREMA*
 📍 Extrema/MG
 📑 Pregão - Eletrônico nº 000151 · Processo 000506/2026
 📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO INTEGRADA PARA GESTÃO ELETRÔNICA DE DOCUMENTOS, PROCESSOS ADMINISTRATIVOS, PROTOCOLOS, COMUNICAÇÃO INTERNA E ATENDIMENTO AO CIDADÃO, DISPONIBILIZADA EM AMBIENTE SOFTWARE AS A SERVICE SAAS, CONTE
 💰 R$ 3.633.773,37
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 09/12/2026 16:30
-⏳ Propostas até: 29/12/2026 09:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 09:00 (faltam 3 dias)
 ⭐ Nota 59/100
 🔗 https://pncp.gov.br/app/editais/18677591000100/2026/617
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18677591000100/compras/2026/617/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*36. 🏛️ MUNICIPIO DE CANDEIAS DO JAMARI*
+*37. 🏛️ MUNICIPIO DE CANDEIAS DO JAMARI*
 📍 Candeias do Jamari/RO
 📑 Pregão - Eletrônico nº 024 · Processo 0000691.02.01-2026
 📋 [LICITANET] - Contratação de empresa para prestação de serviços de locação de software em modelo Software as a Service (SaaS), compreendendo cessão/licenciamento, hospedagem em nuvem e demais serviços correlatos, visando atender às necessidades da Prefeitura M
@@ -496,26 +502,26 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 182.785,15/mês × 12 meses
 📅 Abertura das propostas: 26/11/2026 15:09
-⏳ Propostas até: 29/12/2026 10:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 10:00 (faltam 3 dias)
 ⭐ Nota 59/100
 🔗 https://pncp.gov.br/app/editais/63761902000160/2026/129
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/63761902000160/compras/2026/129/arquivos/4
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*37. 🏛️ MUNICIPIO DE ADUSTINA*
+*38. 🏛️ MUNICIPIO DE ADUSTINA*
 📍 Adustina/BA
 📑 Pregão - Eletrônico nº 024 · Processo 305/2026
 📋 [LICITANET] - Contratação de empresa especializada para fornecimento de solução integrada de sistema de gestão pública municipal, em ambiente online, incluindo licenciamento, implantação, migração de dados, treinamento, suporte técnico, manutenção, provimento 
 💰 R$ 706.376,21
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 09/12/2026 23:54
-⏳ Propostas até: 04/01/2027 10:00 (faltam 10 dias)
+⏳ Propostas até: 04/01/2027 10:00 (faltam 9 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/16298929000189/2026/39
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*38. 🏛️ MUNICIPIO DE CEU AZUL* 🆕
+*39. 🏛️ MUNICIPIO DE CEU AZUL*
 📍 Céu Azul/PR
 📑 Pregão - Eletrônico nº PCE 87 · Processo 255/2026
 📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO CONTINUADA DESERVIÇOS DE VIDEOMONITORAMENTO E ALARME A DISTÂNCIA, COM CENTRAL DEOPERAÇÕES, EQUIPAMENTOS EM LOCAÇÃO, MANUTENÇÃO, ASSISTÊNCIA TÉCNICA EPRONTA RESPOSTA PRESENCIAL
@@ -523,36 +529,23 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 590,69/mês × 168 meses
 📅 Abertura das propostas: 02/12/2026 08:00
-⏳ Propostas até: 18/01/2027 08:00 (faltam 24 dias)
+⏳ Propostas até: 18/01/2027 08:00 (faltam 23 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/76206473000101/2026/269
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76206473000101/compras/2026/269/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*39. 🏛️ MUNICIPIO DE PORTO BELO*
+*40. 🏛️ MUNICIPIO DE PORTO BELO*
 📍 Porto Belo/SC
 📑 Pregão - Eletrônico nº PCE 94 · Processo 368/2026 · SRP
 📋 REGISTRO DE PREÇO - Contratação de empresa especializada para fornecimento de solução tecnológica destinada à gestão da mobilidade urbana compreendendo o fornecimento de licenças de uso de sistemas/aplicativos, equipamentos e solução SaaS para atender às neces
 💰 R$ 666.582,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 09/12/2026 09:00
-⏳ Propostas até: 05/01/2027 08:30 (faltam 11 dias)
+⏳ Propostas até: 05/01/2027 08:30 (faltam 10 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/82575812000120/2026/559
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/559/arquivos/2
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*40. 🏛️ MUNICIPIO DE PORTO BELO*
-📍 Porto Belo/SC
-📑 Pregão - Eletrônico nº 368 · Processo 382 / 2026 - 2126 · SRP
-📋 [Portal de Compras Públicas] - REGISTRO DE PREÇO - Contratação de empresa especializada para fornecimento de solução tecnológica destinada à gestão da mobilidade urbana compreendendo o fornecimento de licenças de uso de sistemas/aplicativos, equipamentos e sol
-💰 R$ 666.582,00
-📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 09/12/2026 15:00
-⏳ Propostas até: 05/01/2027 08:30 (faltam 11 dias)
-⭐ Nota 58/100
-🔗 https://pncp.gov.br/app/editais/82575812000120/2026/571
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
 *41. 🏛️ CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SAO PAULO*
@@ -562,7 +555,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 567.846,97
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 21/12/2026 09:00
-⏳ Propostas até: 12/01/2027 11:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 11:00 (faltam 17 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/63106843000197/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/63106843000197/compras/2027/1/arquivos/1
@@ -575,7 +568,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 545.979,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 17/12/2026 17:00
-⏳ Propostas até: 08/01/2027 09:00 (faltam 14 dias)
+⏳ Propostas até: 08/01/2027 09:00 (faltam 13 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/17935388000115/2026/138
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/17935388000115/compras/2026/138/arquivos/1
@@ -588,7 +581,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 990.158,40
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 18/12/2026 09:00
-⏳ Propostas até: 17/02/2027 09:30 (faltam 54 dias)
+⏳ Propostas até: 17/02/2027 09:30 (faltam 53 dias)
 ⭐ Nota 56/100
 🔗 https://pncp.gov.br/app/editais/76919083000189/2026/222
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76919083000189/compras/2026/222/arquivos/1
@@ -601,7 +594,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 15/12/2026 08:59
-⏳ Propostas até: 06/01/2027 08:59 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 08:59 (faltam 11 dias)
 ⭐ Nota 54/100
 🔗 https://pncp.gov.br/app/editais/15344304000143/2026/34
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/15344304000143/compras/2026/34/arquivos/1
@@ -614,7 +607,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 22/12/2026 08:00
-⏳ Propostas até: 22/01/2027 09:59 (faltam 28 dias)
+⏳ Propostas até: 22/01/2027 09:59 (faltam 27 dias)
 ⭐ Nota 54/100
 🔗 https://pncp.gov.br/app/editais/07237373000120/2026/94
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07237373000120/compras/2026/94/arquivos/2
@@ -627,7 +620,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 15/12/2026 08:00
-⏳ Propostas até: 07/01/2027 09:29 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 09:29 (faltam 12 dias)
 ⭐ Nota 54/100
 🔗 https://pncp.gov.br/app/editais/15126437000305/2026/4538
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/4538/arquivos/3
@@ -640,20 +633,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 05/11/2026 12:00
-⏳ Propostas até: 06/01/2027 12:00 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 12:00 (faltam 11 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/83102293000145/2026/377
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/83102293000145/compras/2026/377/arquivos/4
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*48. 🏛️ ESTADO DO CEARA* 🆕
+*48. 🏛️ ESTADO DO CEARA*
 📍 Fortaleza/CE
 📑 Concorrência - Eletrônica nº 313 · Processo 30032.001523/2026-12
 📋 Contratação de Assinatura de Solução de Inteligência Artificial Generativa em modelo *Software as a Service* (SaaS),contemplando a disponibilização de plataforma corporativa unificada, acesso a múltiplos modelos de IA, geração de conteúdo multimídia e serviços
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 05/01/2027 08:01
-⏳ Propostas até: 15/02/2027 10:00 (faltam 52 dias)
+⏳ Propostas até: 15/02/2027 10:00 (faltam 51 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/07954480000179/2026/20527
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/20527/arquivos/3
@@ -666,53 +659,53 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 14/12/2026 10:30
-⏳ Propostas até: 29/12/2026 09:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 09:00 (faltam 3 dias)
 ⭐ Nota 49/100
 🔗 https://pncp.gov.br/app/editais/13114533000146/2026/6
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13114533000146/compras/2026/6/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*50. 🏛️ CONSORCIO INTERMUNICIPAL DE SANEAMENTO BASICO E AMBIENTAL NORDESTE GOIANO - CISBAN - GO*
-📍 Buritinópolis/GO
-📑 Pregão - Eletrônico nº 09 · Processo 09
-📋 [Portal de Compras Públicas] - Contratação de empresa(s) especializada(s) para prestação de serviços de infraestrutura, logística e apoio técnico à realização de eventos, compreendendo a locação, instalação, operação, manutenção e desmontagem de equipamentos, 
-💰 SIGILOSO
-📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 14/12/2026 09:00
-⏳ Propostas até: 28/12/2026 08:29 (faltam 3 dias)
-⭐ Nota 49/100
-🔗 https://pncp.gov.br/app/editais/18362730000106/2026/23
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18362730000106/compras/2026/23/arquivos/1
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*51. 🏛️ MUNICIPIO DE COARI*
+*50. 🏛️ MUNICIPIO DE COARI*
 📍 Coari/AM
 📑 Pregão - Eletrônico nº 096 · Processo 8219/2026-SEMSA · SRP
 📋 Registro de preço para eventual contratação de serviços de disponibilização de solução integrada de sistemas de informação laboratorial (LIS) e sistema de gestão hospitalar (SGH/HIS), com prontuário eletrônico do paciente (PEP), incluindo desenvolvimento, cust
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 14/12/2026 09:00
-⏳ Propostas até: 30/12/2026 09:00 (faltam 5 dias)
+⏳ Propostas até: 30/12/2026 09:00 (faltam 4 dias)
 ⭐ Nota 49/100
 🔗 https://pncp.gov.br/app/editais/04262432000121/2026/203
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04262432000121/compras/2026/203/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*52. 🏛️ INFORMATICA DE MUNICIPIOS ASSOCIADOS S A IMA*
+*51. 🏛️ INFORMATICA DE MUNICIPIOS ASSOCIADOS S A IMA*
 📍 Campinas/SP
 📑 Pregão - Eletrônico nº 015/2026 · Processo 015/2026
 📋 Contratação de empresa especializada visando a operacionalização do Acordo de Cooperação Técnica SEI IMA.2026.00000637-06 firmado entre a INFORMÁTICA DE MUNICÍPIOS ASSOCIADOS S/A - IMA e a ZOHO CORPORATION BRASIL TECNOLOGIA LTDA, para fornecimento, SOB DEMANDA
 💰 R$ 100,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 10/12/2026 10:00
-⏳ Propostas até: 06/01/2027 10:00 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 10:00 (faltam 11 dias)
 ⭐ Nota 48/100
 🔗 https://pncp.gov.br/app/editais/48197859000169/2026/6
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/48197859000169/compras/2026/6/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
+*52. 🏛️ CONSORCIO INTERMUNICIPAL DE SANEAMENTO BASICO E AMBIENTAL NORDESTE GOIANO - CISBAN - GO*
+📍 Buritinópolis/GO
+📑 Pregão - Eletrônico nº 09 · Processo 09
+📋 [Portal de Compras Públicas] - Contratação de empresa(s) especializada(s) para prestação de serviços de infraestrutura, logística e apoio técnico à realização de eventos, compreendendo a locação, instalação, operação, manutenção e desmontagem de equipamentos, 
+💰 SIGILOSO
+📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+📅 Abertura das propostas: 14/12/2026 09:00
+⏳ Propostas até: 28/12/2026 08:29 (faltam 2 dias)
+⭐ Nota 44/100
+🔗 https://pncp.gov.br/app/editais/18362730000106/2026/23
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18362730000106/compras/2026/23/arquivos/1
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*🧮 OUTRAS COM UST (manutenção, sustentação, suporte, desenvolvimento) (40)*
+
+*🧮 OUTRAS COM UST (manutenção, sustentação, suporte, desenvolvimento) (39)*
 
 *1. 🏛️ MUNICIPIO DE COTIA*
 📍 Cotia/SP
@@ -721,7 +714,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 5.259.419,16
 📦 10.000 UST
 📅 Abertura das propostas: 21/12/2026 08:00
-⏳ Propostas até: 11/01/2027 23:59 (faltam 18 dias)
+⏳ Propostas até: 11/01/2027 23:59 (faltam 17 dias)
 ⭐ Nota 96/100
 🔗 https://pncp.gov.br/app/editais/46523049000120/2026/194
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/46523049000120/compras/2026/194/arquivos/1
@@ -734,7 +727,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 23.448.998,04
 📦 34.800 UST
 📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 30/12/2026 10:00 (faltam 5 dias)
+⏳ Propostas até: 30/12/2026 10:00 (faltam 4 dias)
 ⭐ Nota 95/100
 🔗 https://pncp.gov.br/app/editais/06750525000120/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/06750525000120/compras/2027/1/arquivos/1
@@ -747,7 +740,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 38.591.842,15
 📦 924 UST
 📅 Abertura das propostas: 10/12/2026 10:00
-⏳ Propostas até: 07/01/2027 09:00 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 09:00 (faltam 12 dias)
 ⭐ Nota 92/100
 🔗 https://pncp.gov.br/app/editais/00394429000100/2026/3121
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/3121/arquivos/6
@@ -760,7 +753,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.509.192,00
 📦 10.200 horas técnicas · 10.200 UST (lidas no edital/TR — conferir) · 763 PF (lidos no edital/TR — conferir)
 📅 Abertura das propostas: 04/12/2026 14:00
-⏳ Propostas até: 12/02/2027 13:15 (faltam 49 dias)
+⏳ Propostas até: 12/02/2027 13:15 (faltam 48 dias)
 ⭐ Nota 90/100
 🔗 https://pncp.gov.br/app/editais/82951351000142/2026/795
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/795/arquivos/1
@@ -773,7 +766,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 19.344.618,48
 📦 132 pontos de função
 📅 Abertura das propostas: 14/12/2026 09:00
-⏳ Propostas até: 29/12/2026 10:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 10:00 (faltam 3 dias)
 ⭐ Nota 87/100
 🔗 https://pncp.gov.br/app/editais/05526783000165/2026/96
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/05526783000165/compras/2026/96/arquivos/1
@@ -786,7 +779,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.113.101,31
 📦 1 pontos de função
 📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 14/01/2027 09:00 (faltam 20 dias)
+⏳ Propostas até: 14/01/2027 09:00 (faltam 19 dias)
 ⭐ Nota 84/100
 🔗 https://pncp.gov.br/app/editais/02291730000114/2027/12
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/02291730000114/compras/2027/12/arquivos/1
@@ -799,7 +792,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 96.859.142,40
 📦 840 PF (lidos no edital/TR — conferir)
 📅 Abertura das propostas: 21/12/2026 11:00
-⏳ Propostas até: 12/01/2027 14:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 14:00 (faltam 17 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/28538734000148/2027/12
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/28538734000148/compras/2027/12/arquivos/1
@@ -812,65 +805,78 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 13.500 UST
 📅 Abertura das propostas: 08/12/2026 08:00
-⏳ Propostas até: 04/01/2027 10:00 (faltam 10 dias)
+⏳ Propostas até: 04/01/2027 10:00 (faltam 9 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/49582441000138/2026/56
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/49582441000138/compras/2026/56/arquivos/4
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*9. 🏛️ TRIBUNAL DE JUSTICA DO ESTADO DO RIO DE JANEIRO*
+*9. 🏛️ SECRETARIA DE ESTADO DE TRABALHO DO DISTRITO FEDERAL* 🆕
+📍 Brasília/DF
+📑 Pregão - Eletrônico nº 90037 · Processo 04035000052952511 · SRP
+📋 Registro de preços para a contratação de empresa especializada na implantação e manutenção de pavimento asfáltico, compreendendo recapeamento e implantação de microrrevestimento, nas Áreas de Desenvolvimento Econômico e Áreas Adjacentes do Distrito Federal, de
+💰 R$ 58.701.470,81
+📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+📅 Abertura das propostas: 24/12/2026 08:00
+⏳ Propostas até: 14/01/2027 10:00 (faltam 19 dias)
+⭐ Nota 72/100
+🔗 https://pncp.gov.br/app/editais/34346776000180/2025/45
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/34346776000180/compras/2025/45/arquivos/2
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*10. 🏛️ TRIBUNAL DE JUSTICA DO ESTADO DO RIO DE JANEIRO*
 📍 Rio de Janeiro/RJ
 📑 Pregão - Eletrônico nº 498 · Processo 2026-06096608
 📋 Prestação de serviços na área de tecnologia da informação, de forma continuada, por demandas sucessivas e limitadas às necessidades do Tribunal de Justiça do Estado do Rio de Janeiro (TJRJ), consistentes na SUSTENTAÇÃO E PROJETOS DE SISTEMAS da ÁREA FINANCEIRA
 💰 R$ 28.500.747,30
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 18/12/2026 11:00
-⏳ Propostas até: 11/01/2027 15:00 (faltam 18 dias)
+⏳ Propostas até: 11/01/2027 15:00 (faltam 17 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/28538734000148/2027/11
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/28538734000148/compras/2027/11/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*10. 🏛️ PERNAMBUCO TRIBUNAL DE JUSTICA*
+*11. 🏛️ PERNAMBUCO TRIBUNAL DE JUSTICA*
 📍 Recife/PE
 📑 Pregão - Eletrônico nº 66 · Processo 0066.2026.CEL.PE.0028.TJPE
 📋 Contratação de serviços terceirizados de apoio técnico especializado em Desenvolvimento e Sustentação de Sistemas de Informação e Business Intelligence (BI)
 💰 R$ 22.076.890,75
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 07/01/2027 14:00
-⏳ Propostas até: 25/01/2027 10:00 (faltam 31 dias)
+⏳ Propostas até: 25/01/2027 10:00 (faltam 30 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/11431327000134/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/11431327000134/compras/2027/1/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*11. 🏛️ MUNICIPIO DE PORTO VELHO*
+*12. 🏛️ MUNICIPIO DE PORTO VELHO*
 📍 Porto Velho/RO
 📑 Concorrência - Eletrônica nº 100 · Processo 019.005233/2026-47
 📋 Contratação de empresa ou consórcio de empresas especializadas em engenharia, sob o regime de contratação integrada (art. 6º, inciso XXXII, e art. 46, inciso V, da Lei nº 14.133/2021), para elaboração dos estudos complementares e dos Projetos Básico e Executiv
 💰 R$ 89.081.999,99
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 13:30
-⏳ Propostas até: 01/04/2027 09:30 (faltam 97 dias)
+⏳ Propostas até: 01/04/2027 09:30 (faltam 96 dias)
 ⭐ Nota 70/100
 🔗 https://pncp.gov.br/app/editais/05903125000145/2027/13
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/05903125000145/compras/2027/13/arquivos/3
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/05903125000145/compras/2027/13/arquivos/1
 
-*12. 🏛️ MUNICIPIO DE RIO BRANCO* 🆕
+*13. 🏛️ MUNICIPIO DE RIO BRANCO*
 📍 Rio Branco/AC
 📑 Pregão - Eletrônico nº 48 · Processo 072/2026 · SRP
 📋 Contratação de empresa especializada para prestação de serviços continuados de suporte técnico, manutenção preventiva, corretiva e evolutiva do parque de videomonitoramento urbano e infraestrutura da Rede Metropolitana de Fibra Óptica do município de Rio Branc
 💰 R$ 7.283.372,37
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 17/12/2026 10:00
-⏳ Propostas até: 07/01/2027 10:00 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 10:00 (faltam 12 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/04034583000122/2026/187
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/187/arquivos/8
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/187/arquivos/3
 
-*13. 🏛️ INSTITUTO BRASILEIRO DE MUSEUS - IBRAM* 🆕
+*14. 🏛️ INSTITUTO BRASILEIRO DE MUSEUS - IBRAM*
 📍 Brasília/DF
 📑 Pregão - Eletrônico nº 20 · Processo 01415.002278/2026-50
 📋 Contratação de serviços comuns e continuados de operação de infraestrutura e atendimento aos usuários de Tecnologia da Informação e Comunicação – TIC,
@@ -878,26 +884,26 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA) · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 98.614,46/mês × 24 meses
 📅 Abertura das propostas: 24/12/2026 08:00
-⏳ Propostas até: 12/01/2027 10:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 10:00 (faltam 17 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/10898596000142/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/10898596000142/compras/2027/1/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*14. 🏛️ MINAS GERAIS SECRETARIA DE ESTADO DA EDUCACAO*
+*15. 🏛️ MINAS GERAIS SECRETARIA DE ESTADO DA EDUCACAO*
 📍 Belo Horizonte/MG
 📑 Pregão - Eletrônico nº 117 · Processo 1261347 000117/2025
 📋 Prestação de serviços de digitalização de acordo com a legislação vigente e microfilmagem eletrônica de documentos.
 💰 R$ 6.070.575,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 17/12/2026 11:41
-⏳ Propostas até: 20/01/2027 09:00 (faltam 26 dias)
+⏳ Propostas até: 20/01/2027 09:00 (faltam 25 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/18715599000105/2025/756
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*15. 🏛️ JUSTICA FEDERAL DE PRIMEIRA INSTANCIA*
+*16. 🏛️ JUSTICA FEDERAL DE PRIMEIRA INSTANCIA*
 📍 Fortaleza/CE
 📑 Pregão - Eletrônico nº 30 · Processo 0005620-98.2026.4.05.7600
 📋 Contratação de serviços técnicos continuados e especializados de tecnologia da informação e comunicação - TIC, com mão de obra residente.
@@ -905,36 +911,23 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 266.527,09/mês × 12 meses
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 11/01/2027 10:00 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 10:00 (faltam 16 dias)
 ⭐ Nota 68/100
 🔗 https://pncp.gov.br/app/editais/00508903000188/2027/25
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/25/arquivos/4
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/25/arquivos/1
 
-*16. 🏛️ TRIBUNAL DE CONTAS DA UNIAO*
+*17. 🏛️ TRIBUNAL DE CONTAS DA UNIAO*
 📍 Brasília/DF
 📑 Pregão - Eletrônico nº 10 · Processo 016.659/2025-2 · SRP
 📋 Contratação, por SRP, de extensão de garantia e expansão para equipamento de armazenamento SAN de alto desempenho, do fabricante Pure Storage, modelo FlashArray4, e extensão de garantia para equipamentos do fabricante Pure Storage, modelos FlashArray e FlashBl
 💰 R$ 71.124.540,89
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 15/12/2026 08:00
-⏳ Propostas até: 30/12/2026 10:30 (faltam 5 dias)
+⏳ Propostas até: 30/12/2026 10:30 (faltam 4 dias)
 ⭐ Nota 67/100
 🔗 https://pncp.gov.br/app/editais/00414607000118/2027/22
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00414607000118/compras/2027/22/arquivos/1
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*17. 🏛️ SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES*
-📍 Porto Alegre/RS
-📑 Pregão - Eletrônico nº 9351 · Processo 25/1204-0004960-8
-📋 Contratação de empresa especializada para a prestação dos serviços de desenvolvimento e manutenção evolutiva, adaptativa e corretiva de sistemas de informação para a Polícia Civil do Rio Grande do Sul, em Porto Alegre/RS, conforme anexo VI - Termo de Referênci
-💰 R$ 14.968.377,60
-📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 07/12/2026 09:00
-⏳ Propostas até: 28/12/2026 09:00 (faltam 3 dias)
-⭐ Nota 67/100
-🔗 https://pncp.gov.br/app/editais/87958658000199/2026/1251
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/87958658000199/compras/2026/1251/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
 *18. 🏛️ SECRETARIA DE ESTADO DO DESENVOLVIMENTO URBANO E SUSTENTABILIDADE*
@@ -944,7 +937,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 11.846.192,04
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 17/11/2026 09:00
-⏳ Propostas até: 29/12/2026 08:30 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 08:30 (faltam 3 dias)
 ⭐ Nota 65/100
 🔗 https://pncp.gov.br/app/editais/34841267000123/2026/196
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/34841267000123/compras/2026/196/arquivos/1
@@ -957,7 +950,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 3.546.648,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 01/12/2026 08:00
-⏳ Propostas até: 12/01/2027 14:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 14:00 (faltam 17 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/03983541000175/2026/250
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03983541000175/compras/2026/250/arquivos/1
@@ -970,50 +963,50 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.886.742,84
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA) · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 18/12/2026 08:00
-⏳ Propostas até: 08/01/2027 13:00 (faltam 14 dias)
+⏳ Propostas até: 08/01/2027 13:00 (faltam 13 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/00508903000188/2027/24
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*21. 🏛️ MUNICIPIO DE SAO JOAO* 🆕
+*21. 🏛️ MUNICIPIO DE SAO JOAO*
 📍 São João/PR
 📑 Pregão - Eletrônico nº 48 · Processo 90.077/2026 · SRP
 📋 Contratação empresa especializada para fornecimento, instalação, configuração, integração, treinamento operacional, suporte técnico e manutenção preventiva e corretiva de sistema de videomonitoramento urbano e predial com arquitetura híbrida descentralizada e 
 💰 R$ 1.343.375,65
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 18/01/2027 09:00 (faltam 24 dias)
+⏳ Propostas até: 18/01/2027 09:00 (faltam 23 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/76995422000106/2026/182
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76995422000106/compras/2026/182/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*22. 🏛️ SERVICO AUTONOMO DE AGUA E ESGOTO* 🆕
+*22. 🏛️ SERVICO AUTONOMO DE AGUA E ESGOTO*
 📍 Oliveira/MG
 📑 Pregão - Eletrônico nº PRE 17 · Processo 31/2026
 📋 A presente contratação destina-se à seleção de empresa(s) especializada(s) para execução de serviços comuns de engenharia e fornecimento de insumos/equipamentos para a adequação e recuperação (Retrofit) da Estação de Tratamento de Efluentes (ETE) Oliveira - La
 💰 R$ 1.306.937,63
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 17:00
-⏳ Propostas até: 12/01/2027 08:30 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 08:30 (faltam 17 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/22988000000184/2026/59
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/22988000000184/compras/2026/59/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*23. 🏛️ AGENCIA NACIONAL DO CINEMA*
-📍 Rio de Janeiro/RJ
-📑 Pregão - Eletrônico nº 78 · Processo 01416.005525/2026-60
-📋 Contratação de serviços especializados de desenvolvimento, manutenção, sustentação e garantia da qualidade de soluções de software da ANCINE, com aferição por resultados e níveis mínimos de serviço
-💰 R$ 5.690.574,00
-📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 15/12/2026 08:00
-⏳ Propostas até: 30/12/2026 10:45 (faltam 5 dias)
-⭐ Nota 63/100
-🔗 https://pncp.gov.br/app/editais/04884574000120/2026/53
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04884574000120/compras/2026/53/arquivos/28
-📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/04884574000120/compras/2026/53/arquivos/25
+*23. 🏛️ SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES*
+📍 Porto Alegre/RS
+📑 Pregão - Eletrônico nº 9351 · Processo 25/1204-0004960-8
+📋 Contratação de empresa especializada para a prestação dos serviços de desenvolvimento e manutenção evolutiva, adaptativa e corretiva de sistemas de informação para a Polícia Civil do Rio Grande do Sul, em Porto Alegre/RS, conforme anexo VI - Termo de Referênci
+💰 R$ 14.968.377,60
+📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
+📅 Abertura das propostas: 07/12/2026 09:00
+⏳ Propostas até: 28/12/2026 09:00 (faltam 2 dias)
+⭐ Nota 62/100
+🔗 https://pncp.gov.br/app/editais/87958658000199/2026/1251
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/87958658000199/compras/2026/1251/arquivos/1
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
 *24. 🏛️ MUNICIPIO DE CAPINZAL*
 📍 Capinzal/SC
@@ -1023,7 +1016,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 120 horas técnicas · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 2.800,00/mês × 12 meses
 📅 Abertura das propostas: 18/12/2026 12:00
-⏳ Propostas até: 15/01/2027 07:30 (faltam 21 dias)
+⏳ Propostas até: 15/01/2027 07:30 (faltam 20 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/82939406000107/2026/260
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/82939406000107/compras/2026/260/arquivos/3
@@ -1036,20 +1029,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 309.626,12
 📦 200 horas técnicas · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 08/12/2026 16:42
-⏳ Propostas até: 05/01/2027 09:00 (faltam 11 dias)
+⏳ Propostas até: 05/01/2027 09:00 (faltam 10 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/01614225000109/2026/378
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/01614225000109/compras/2026/378/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*26. 🏛️ MUNICIPIO DE PEDRA MOLE* 🆕
+*26. 🏛️ MUNICIPIO DE PEDRA MOLE*
 📍 Pedra Mole/SE
 📑 Pregão - Eletrônico nº 18 · Processo 74 · SRP
 📋 REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESAS ESPECIALIZADAS EM FORNECIMENTO DE MATERIAIS E EQUIPAMENTOS DE INFORMATICA PARA DIVERSAS SECRETARIAS E FUNDOS DESTE MUNICÍPIO DE PEDRA MOLE/SE.
 💰 R$ 769.883,35
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 11/01/2027 08:30 (faltam 17 dias)
+⏳ Propostas até: 11/01/2027 08:30 (faltam 16 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/13100482000101/2026/23
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13100482000101/compras/2026/23/arquivos/1
@@ -1062,7 +1055,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 650.670,57
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 21/12/2026 17:00
-⏳ Propostas até: 12/01/2027 08:30 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 08:30 (faltam 17 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/45131885000104/2026/536
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/45131885000104/compras/2026/536/arquivos/1
@@ -1075,7 +1068,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 493.074,00
 📦 30.000 registros · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 11/12/2026 14:38
-⏳ Propostas até: 29/12/2026 10:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 10:00 (faltam 3 dias)
 ⭐ Nota 57/100
 🔗 https://pncp.gov.br/app/editais/13809405000117/2026/95
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13809405000117/compras/2026/95/arquivos/1
@@ -1088,7 +1081,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 02/12/2026 17:00
-⏳ Propostas até: 13/01/2027 09:00 (faltam 19 dias)
+⏳ Propostas até: 13/01/2027 09:00 (faltam 18 dias)
 ⭐ Nota 54/100
 🔗 https://pncp.gov.br/app/editais/83052191000162/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/83052191000162/compras/2027/1/arquivos/1
@@ -1101,7 +1094,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 16/12/2026 09:00
-⏳ Propostas até: 12/01/2027 09:00 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 09:00 (faltam 17 dias)
 ⭐ Nota 54/100
 🔗 https://pncp.gov.br/app/editais/15126437000305/2027/9
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/6
@@ -1114,7 +1107,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 965.000,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 11/12/2026 08:00
-⏳ Propostas até: 29/12/2026 13:30 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 13:30 (faltam 3 dias)
 ⭐ Nota 53/100
 🔗 https://pncp.gov.br/app/editais/25053190000136/2026/399
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/25053190000136/compras/2026/399/arquivos/2
@@ -1127,7 +1120,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 471.319,86
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 04/01/2027 08:00
-⏳ Propostas até: 19/01/2027 09:00 (faltam 25 dias)
+⏳ Propostas até: 19/01/2027 09:00 (faltam 24 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/51258192000171/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/51258192000171/compras/2027/1/arquivos/1
@@ -1140,7 +1133,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 427.531,68
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 07/12/2026 08:30
-⏳ Propostas até: 06/01/2027 08:30 (faltam 12 dias)
+⏳ Propostas até: 06/01/2027 08:30 (faltam 11 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/83102855000150/2026/140
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/83102855000150/compras/2026/140/arquivos/1
@@ -1153,7 +1146,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 341.733,26
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 22/12/2026 10:30
-⏳ Propostas até: 12/01/2027 10:30 (faltam 18 dias)
+⏳ Propostas até: 12/01/2027 10:30 (faltam 17 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/00671513000124/2026/153
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00671513000124/compras/2026/153/arquivos/1
@@ -1166,13 +1159,13 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 324.000,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 16/12/2026 00:00
-⏳ Propostas até: 05/01/2027 07:45 (faltam 11 dias)
+⏳ Propostas até: 05/01/2027 07:45 (faltam 10 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/95990255000155/2026/95
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/95990255000155/compras/2026/95/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*36. 🏛️ MUNICIPIO DE TAQUARA* 🆕
+*36. 🏛️ MUNICIPIO DE TAQUARA*
 📍 Taquara/RS
 📑 Pregão - Eletrônico nº 214 · Processo 214/2026
 📋 A presente licitação tem por finalidade a contratação de empresa especializada na prestação de serviços de internet, intranet, transporte de dados, suporte a firewall e Hotspot, conforme Termo de Referência, Memorial Descritivo e projeto, bem como demais docum
@@ -1180,7 +1173,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 💵 R$ 11.353,40/mês × 12 meses
 📅 Abertura das propostas: 08/12/2026 09:30
-⏳ Propostas até: 07/01/2027 08:29 (faltam 13 dias)
+⏳ Propostas até: 07/01/2027 08:29 (faltam 12 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/97761407000173/2026/471
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/97761407000173/compras/2026/471/arquivos/2
@@ -1193,49 +1186,36 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 04/12/2026 10:00
-⏳ Propostas até: 29/12/2026 10:00 (faltam 4 dias)
+⏳ Propostas até: 29/12/2026 10:00 (faltam 3 dias)
 ⭐ Nota 49/100
 🔗 https://pncp.gov.br/app/editais/00394460000141/2027/11
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00394460000141/compras/2027/11/arquivos/2
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*38. 🏛️ MUNICIPIO DE GRACCHO CARDOSO*
-📍 Graccho Cardoso/SE
-📑 Pregão - Eletrônico nº 14 · Processo 90/2026
-📋 [LICITANET] - Contratação de empresa especializada no fornecimento de sistema web integrado de gestão pública municipal, em ambiente de nuvem, compreendendo os serviços de implantação, manutenção corretiva, adaptativa e evolutiva, suporte técnico, treinamento 
-💰 SIGILOSO
-📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 10/12/2026 18:33
-⏳ Propostas até: 28/12/2026 09:00 (faltam 3 dias)
-⭐ Nota 49/100
-🔗 https://pncp.gov.br/app/editais/13112875000127/2026/25
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13112875000127/compras/2026/25/arquivos/1
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*39. 🏛️ MUNICIPIO DE FRUTAL*
+*38. 🏛️ MUNICIPIO DE FRUTAL*
 📍 Frutal/MG
 📑 Pregão - Eletrônico nº 148 · Processo 389
 📋 [LICITANET] - Contratação de empresa especializada em segurança da informação para a prestação de serviços técnicos de auditoria de segurança cibernética, mediante execução de Testes de Intrusão (Pentest), nas modalidades interna e/ou externa, conforme escopo 
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 15/12/2026 16:01
-⏳ Propostas até: 30/12/2026 09:00 (faltam 5 dias)
+⏳ Propostas até: 30/12/2026 09:00 (faltam 4 dias)
 ⭐ Nota 49/100
 🔗 https://pncp.gov.br/app/editais/18449132000160/2026/175
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18449132000160/compras/2026/175/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*40. 🏛️ MUNICIPIO DE SAO JOAQUIM DA BARRA*
-📍 São Joaquim da Barra/SP
-📑 Pregão - Eletrônico nº 096 · Processo 2334/2026
-📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, BEM COMO MONITORAMENTO ELETRÔNICO 24 (VINTE E QUATRO) HORAS DOS SISTEMAS DE SEGURANÇA ELETRÔNICA (CFTV E ALARMES), INSTALADOS NAS UNIDADES ESCOLARES
-💰 R$ 416.528,00
+*39. 🏛️ MUNICIPIO DE GRACCHO CARDOSO*
+📍 Graccho Cardoso/SE
+📑 Pregão - Eletrônico nº 14 · Processo 90/2026
+📋 [LICITANET] - Contratação de empresa especializada no fornecimento de sistema web integrado de gestão pública municipal, em ambiente de nuvem, compreendendo os serviços de implantação, manutenção corretiva, adaptativa e evolutiva, suporte técnico, treinamento 
+💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
-📅 Abertura das propostas: 03/12/2026 17:00
-⏳ Propostas até: 28/12/2026 08:00 (faltam 3 dias)
-⭐ Nota 47/100
-🔗 https://pncp.gov.br/app/editais/59851543000165/2026/180
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/59851543000165/compras/2026/180/arquivos/1
+📅 Abertura das propostas: 10/12/2026 18:33
+⏳ Propostas até: 28/12/2026 09:00 (faltam 2 dias)
+⭐ Nota 44/100
+🔗 https://pncp.gov.br/app/editais/13112875000127/2026/25
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13112875000127/compras/2026/25/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
 *📎 DISPENSAS, CREDENCIAMENTOS E OUTRAS (8)*
@@ -1247,7 +1227,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 12.906.029,76
 📦 252 horas técnicas · 36 páginas/imagens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 04/01/2027 08:00
-⏳ Propostas até: 31/12/2027 08:00 (faltam 371 dias)
+⏳ Propostas até: 31/12/2027 08:00 (faltam 370 dias)
 ⭐ Nota 76/100
 🔗 https://pncp.gov.br/app/editais/05106805000138/2026/17
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/11
@@ -1260,7 +1240,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 10.148.232,00
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 07/01/2026 09:00
-⏳ Propostas até: 31/12/2026 08:00 (faltam 6 dias)
+⏳ Propostas até: 31/12/2026 08:00 (faltam 5 dias)
 ⭐ Nota 61/100
 🔗 https://pncp.gov.br/app/editais/05106805000138/2025/27
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2025/27/arquivos/6
@@ -1273,33 +1253,33 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 3.826.360,50
 📦 14.153 pontos de função
 📅 Abertura das propostas: 01/08/2024 09:00
-⏳ Propostas até: 30/06/2027 09:00 (faltam 187 dias)
+⏳ Propostas até: 30/06/2027 09:00 (faltam 186 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/62655246000159/2024/145
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/62655246000159/compras/2024/145/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*4. 🏛️ MUNICIPIO DE PEQUIZEIRO* 🆕
+*4. 🏛️ MUNICIPIO DE PEQUIZEIRO*
 📍 Pequizeiro/TO
 📑 Credenciamento nº 05 · Processo 979/2025
 📋 [LICITANET] - DESTINADO A ATENDER DESPESAS COM CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM FORNECIMENTO DE PRODUTOS DE INFORMÁTICA COMO (MATERIAL PERMANENTE, INSUMO E SERVIÇOS) PARA ATENDER AS DEMANDAS DA SECRETARIA DE ADMINISTRAÇÃO E DEMAIS SECRETARIAS MUNICIPAIS
 💰 R$ 1.927.912,51
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 05/11/2025 00:00
-⏳ Propostas até: 05/11/2027 00:00 (faltam 315 dias)
+⏳ Propostas até: 05/11/2027 00:00 (faltam 314 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/25086604000123/2025/13
 📥 Edital: NÃO LOCALIZADO no PNCP
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/25086604000123/compras/2025/13/arquivos/1
 
-*5. 🏛️ MUNICIPIO DE PEQUIZEIRO* 🆕
+*5. 🏛️ MUNICIPIO DE PEQUIZEIRO*
 📍 Pequizeiro/TO
 📑 Credenciamento nº 5 · Processo 979/2025
 📋 [LICITANET] - Constitui objeto do presente instrumento de convocação CREDENCIAMENTO para contratação de empresa, especializada, em fornecimento de produtos de informática material permanente, insumo e serviços, para atender as demandas da Prefeitura Municipal 
 💰 R$ 1.927.912,51
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 05/11/2025 00:00
-⏳ Propostas até: 05/11/2027 23:59 (faltam 316 dias)
+⏳ Propostas até: 05/11/2027 23:59 (faltam 315 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/25086604000123/2025/16
 📥 Edital: NÃO LOCALIZADO no PNCP
@@ -1312,7 +1292,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.079.991,81
 📦 NÃO LOCALIZADO nos itens · UST citada no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 22/04/2026 08:00
-⏳ Propostas até: 21/04/2027 18:00 (faltam 118 dias)
+⏳ Propostas até: 21/04/2027 18:00 (faltam 117 dias)
 ⭐ Nota 58/100
 🔗 https://pncp.gov.br/app/editais/10882594000165/2026/122
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/10882594000165/compras/2026/122/arquivos/15
@@ -1325,21 +1305,21 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 769.791,64
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 23/09/2026 18:00
-⏳ Propostas até: 23/03/2027 23:59 (faltam 89 dias)
+⏳ Propostas até: 23/03/2027 23:59 (faltam 88 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/08184111000107/2026/30
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/08184111000107/compras/2026/30/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*8. 🏛️ EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH* 🆕
+*8. 🏛️ EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH*
 📍 Manaus/AM
 📑 Dispensa nº 51 · Processo 23531.014509/2026-84
 📋 Fornecimento de componentes de Tecnologia da Informação destinados à manutenção, reposição e sustentação da infraestrutura tecnológica do Hospital Universitário Getúlio Vargas da Universidade Federal do Amazonas (HUGV-Ufam).
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens · PF citado no edital/TR (quantidade NÃO LOCALIZADA)
 📅 Abertura das propostas: 21/12/2026 09:00
-⏳ Propostas até: 28/12/2026 09:00 (faltam 3 dias)
-⭐ Nota 43/100
+⏳ Propostas até: 28/12/2026 09:00 (faltam 2 dias)
+⭐ Nota 38/100
 🔗 https://pncp.gov.br/app/editais/15126437000305/2026/5154
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5154/arquivos/2
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5154/arquivos/1
