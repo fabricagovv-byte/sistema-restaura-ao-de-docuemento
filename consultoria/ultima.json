@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-25T19:07",
+ "verificado_em": "2026-12-26T18:03",
  "termos": {
   "consultoria em tecnologia": 54,
   "consultoria em tecnologia da informacao": 31,
@@ -42,7 +42,7 @@
  "abertas": 5,
  "soma_estimada": 6095331.529999999,
  "novas": 0,
- "urgentes": 0,
+ "urgentes": 1,
  "licitacoes": [
   {
    "numero_controle_pncp": "76105634000170-1-000321/2026",
@@ -140,7 +140,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 17.536689119942128,
+   "dias": 16.581087347488424,
    "nota": 86,
    "nova": false
   },
@@ -187,7 +187,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/3"
     }
    ],
-   "dias": 11.620022453275464,
+   "dias": 10.66442068082176,
    "nota": 76,
    "nova": false
   },
@@ -228,8 +228,48 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44720530000180/compras/2026/53/arquivos/1"
     }
    ],
-   "dias": 18.599189119942128,
+   "dias": 17.643587347488424,
    "nota": 70,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "62577929000135-1-000035/2026",
+   "orgao_cnpj": "62577929000135",
+   "orgao_nome": "(UO) ESP-PRODESP-CIA.PROC DE DADOS EST. SP",
+   "unidade_nome": "ESP-CIA. PROCESSAMENTO DE DADOS ESTADO SP",
+   "municipio_nome": "Taboão da Serra",
+   "uf": "SP",
+   "numero_sequencial": "35",
+   "ano": "2026",
+   "esfera_nome": "Estadual",
+   "termos": [
+    "governanca de dados"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "4",
+   "processo": "359.00000183/2026-11",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-11T08:00:00",
+   "encerramento": "2027-01-06T08:59:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de plataforma para segurança cibernética que realiza avaliação do nível de risco corporativo e tecnológico, com monitoramento de maturidade e auditoria, governança de segurança da informação, controles de pricacidade de dados.",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=53320105000042026",
+   "link_pncp": "https://pncp.gov.br/app/editais/62577929000135/2026/35",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Comunicado 3 e edital.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
+    }
+   ],
+   "dias": 10.622059569710649,
+   "nota": 62,
    "nova": false
   },
   {
@@ -295,48 +335,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/6"
     }
    ],
-   "dias": 3.7859946754976854,
-   "nota": 65,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "62577929000135-1-000035/2026",
-   "orgao_cnpj": "62577929000135",
-   "orgao_nome": "(UO) ESP-PRODESP-CIA.PROC DE DADOS EST. SP",
-   "unidade_nome": "ESP-CIA. PROCESSAMENTO DE DADOS ESTADO SP",
-   "municipio_nome": "Taboão da Serra",
-   "uf": "SP",
-   "numero_sequencial": "35",
-   "ano": "2026",
-   "esfera_nome": "Estadual",
-   "termos": [
-    "governanca de dados"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "4",
-   "processo": "359.00000183/2026-11",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-11T08:00:00",
-   "encerramento": "2027-01-06T08:59:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de plataforma para segurança cibernética que realiza avaliação do nível de risco corporativo e tecnológico, com monitoramento de maturidade e auditoria, governança de segurança da informação, controles de pricacidade de dados.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=53320105000042026",
-   "link_pncp": "https://pncp.gov.br/app/editais/62577929000135/2026/35",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Comunicado 3 e edital.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
-    }
-   ],
-   "dias": 11.577661342164353,
-   "nota": 62,
+   "dias": 2.8303929030439816,
+   "nota": 60,
    "nova": false
   }
  ]
