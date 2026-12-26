@@ -1,0 +1,157 @@
+[
+ {
+  "fonte": "pncp",
+  "inicio": "2026-12-26T06:19:47.308417",
+  "fim": "2026-12-26T06:50:27.315546",
+  "status": "ok",
+  "parametros": {
+   "modo": "propostas",
+   "dias": 1,
+   "modalidades": [
+    6,
+    4,
+    8,
+    7,
+    5,
+    12,
+    9,
+    1,
+    3,
+    2,
+    10,
+    11,
+    13
+   ],
+   "ufs": null,
+   "so_publicacao": false
+  },
+  "lidos": 22229,
+  "novos": 22229,
+  "atualizados": 0,
+  "erros": 0,
+  "chamadas": 449,
+  "mensagem": null
+ },
+ {
+  "fonte": "pncp",
+  "inicio": "2026-12-26T06:50:27.323219",
+  "fim": "2026-12-26T06:56:55.496666",
+  "status": "ok",
+  "parametros": {
+   "modo": "diario",
+   "dias": 3,
+   "modalidades": [
+    6,
+    4,
+    8,
+    7,
+    5,
+    12,
+    9,
+    1,
+    3,
+    2,
+    10,
+    11,
+    13
+   ],
+   "ufs": null,
+   "so_publicacao": false
+  },
+  "lidos": 3848,
+  "novos": 2748,
+  "atualizados": 0,
+  "erros": 0,
+  "chamadas": 98,
+  "mensagem": null
+ },
+ {
+  "fonte": "pncp",
+  "inicio": "2026-12-26T06:56:55.503533",
+  "fim": "2026-12-26T07:04:43.824821",
+  "status": "parcial",
+  "parametros": {
+   "modo": "diario",
+   "dias": 30,
+   "modalidades": [
+    6,
+    4,
+    7,
+    5
+   ],
+   "ufs": null,
+   "so_publicacao": true
+  },
+  "lidos": 2350,
+  "novos": 2221,
+  "atualizados": 0,
+  "erros": 1,
+  "chamadas": 63,
+  "mensagem": "FalhaTemporaria: HTTP 503 persistente"
+ },
+ {
+  "fonte": "comprasgov",
+  "inicio": "2026-12-26T07:04:43.839177",
+  "fim": "2026-12-26T07:05:18.641950",
+  "status": "ok",
+  "parametros": {
+   "dias": 7
+  },
+  "lidos": 2567,
+  "novos": 1259,
+  "atualizados": 7,
+  "erros": 0,
+  "chamadas": 17,
+  "mensagem": null
+ },
+ {
+  "fonte": "querido_diario",
+  "inicio": "2026-12-26T07:14:03.089656",
+  "fim": "2026-12-26T07:14:18.495566",
+  "status": "erro",
+  "parametros": {
+   "termos": [
+    "digitalização",
+    "indexação",
+    "gestão documental",
+    "fábrica de software",
+    "sustentação de sistemas",
+    "desenvolvimento de software",
+    "tratamento de dados",
+    "manutenção de software",
+    "licença de uso de software",
+    "sistema de gestão",
+    "inteligência artificial",
+    "arquivo",
+    "microfilmagem",
+    "educação a distância",
+    "EAD",
+    "plataforma educacional",
+    "pesquisa de opinião",
+    "pesquisa de satisfação",
+    "inovação",
+    "ponto de função",
+    "unidade de serviço técnico",
+    "digitalização de documentos",
+    "gestão eletrônica de documentos",
+    "digitalização de acervo",
+    "digitalização de prontuários",
+    "indexação de documentos",
+    "processamento de documentos",
+    "tratamento documental",
+    "locação de software",
+    "computação em nuvem",
+    "outsourcing",
+    "sustentação",
+    "registro de preços tecnologia"
+   ],
+   "dias": 15
+  },
+  "lidos": 0,
+  "novos": 0,
+  "atualizados": 0,
+  "erros": 1,
+  "chamadas": 4,
+  "mensagem": "FalhaTemporaria: HTTP 503 persistente"
+ }
+]
