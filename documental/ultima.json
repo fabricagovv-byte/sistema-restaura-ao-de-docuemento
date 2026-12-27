@@ -1,5 +1,5 @@
 {
- "verificado_em": "2026-12-26T13:27",
+ "verificado_em": "2026-12-27T13:58",
  "termos": {
   "digitalizacao de documentos": 98,
   "digitalizacao": 180,
@@ -44,7 +44,7 @@
  "abertas": 29,
  "soma_estimada": 28418295.169999998,
  "novas": 0,
- "urgentes": 7,
+ "urgentes": 10,
  "licitacoes": [
   {
    "numero_controle_pncp": "95422986000102-1-000340/2026",
@@ -101,7 +101,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95422986000102/compras/2026/340/arquivos/1"
     }
    ],
-   "dias": 15.814218407175927,
+   "dias": 14.792521670057871,
    "nota": 96,
    "nova": false
   },
@@ -150,7 +150,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/2"
     }
    ],
-   "dias": 24.814357296064813,
+   "dias": 23.79266055894676,
    "nota": 86,
    "nova": false
   },
@@ -212,7 +212,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09485046000112/compras/2026/22/arquivos/1"
     }
    ],
-   "dias": 15.77255174050926,
+   "dias": 14.750855003391205,
    "nota": 86,
    "nova": false
   },
@@ -304,7 +304,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03979572000152/compras/2026/37/arquivos/10"
     }
    ],
-   "dias": 16.855885073842593,
+   "dias": 15.834188336724539,
    "nota": 86,
    "nova": false
   },
@@ -424,7 +424,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 16.77255174050926,
+   "dias": 15.750855003391205,
    "nota": 82,
    "nova": false
   },
@@ -478,7 +478,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/2"
     }
    ],
-   "dias": 8.771857296064814,
+   "dias": 7.750160558946759,
    "nota": 82,
    "nova": false
   },
@@ -542,7 +542,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/2"
     }
    ],
-   "dias": 9.810746184953704,
+   "dias": 8.789049447835648,
    "nota": 82,
    "nova": false
   },
@@ -618,61 +618,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/81531162000158/compras/2026/293/arquivos/5"
     }
    ],
-   "dias": 24.81352396273148,
+   "dias": 23.791827225613428,
    "nota": 82,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "08110991000177-1-000068/2026",
-   "orgao_cnpj": "08110991000177",
-   "orgao_nome": "MUNICIPIO DE GALINHOS",
-   "unidade_nome": "Prefeitura Municipal de Galinhos/RN",
-   "municipio_nome": "Galinhos",
-   "uf": "RN",
-   "numero_sequencial": "68",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "indexacao",
-    "indexacao de documentos",
-    "organizacao de arquivos",
-    "organizacao de documentos",
-    "arquivo"
-   ],
-   "cats": [
-    "digitalizacao",
-    "indexacao"
-   ],
-   "valor": 136431.08,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "24",
-   "processo": "069841324/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-11T08:00:00",
-   "encerramento": "2026-12-30T08:30:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[Portal de Compras Públicas] - OBTENÇÃO DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE SERVIÇO DE DIGITALIZAÇÃO DE DOCUMENTOS COM FORNECIMENTO DE MÃO DE OBRA ESPECIALIZADA PARA OPERACIONALIZAÇÃO, DIGITALIZAÇÃO, INDEXAÇÃO DE DOCUMENTOS DA PREFEITURA MUNICIPAL DE GALINHOS/RN (SEGUNDA CHAMADA)",
-   "info": "",
-   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Galinhos-1101/RPE-24-2026-2026-531641",
-   "link_pncp": "https://pncp.gov.br/app/editais/08110991000177/2026/68",
-   "n_itens": 2,
-   "vol": {
-    "pagina": 100000
-   },
-   "mensal": 2202.59,
-   "meses": 12,
-   "arquivos": [
-    {
-     "titulo": "EDITAL_-_PREG_O_024-2026_-_SERVI_O_DE_DIGITALIZA__O__SEGUNDA_CHAMADA_.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08110991000177/compras/2026/68/arquivos/1"
-    }
-   ],
-   "dias": 3.7933850738425927,
-   "nota": 75,
    "nova": false
   },
   {
@@ -729,7 +676,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/2"
     }
    ],
-   "dias": 24.835051740509257,
+   "dias": 23.813355003391205,
    "nota": 72,
    "nova": false
   },
@@ -789,7 +736,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11285282000137/compras/2026/123/arquivos/1"
     }
    ],
-   "dias": 2.3975517405092592,
+   "dias": 1.3758550033912036,
    "nota": 72,
    "nova": false
   },
@@ -851,7 +798,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/2"
     }
    ],
-   "dias": 12.813523962731482,
+   "dias": 11.791827225613426,
    "nota": 70,
    "nova": false
   },
@@ -901,7 +848,60 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00720532000101/compras/2026/30/arquivos/1"
     }
    ],
-   "dias": 2.8135239627314816,
+   "dias": 1.7918272256134258,
+   "nota": 70,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "08110991000177-1-000068/2026",
+   "orgao_cnpj": "08110991000177",
+   "orgao_nome": "MUNICIPIO DE GALINHOS",
+   "unidade_nome": "Prefeitura Municipal de Galinhos/RN",
+   "municipio_nome": "Galinhos",
+   "uf": "RN",
+   "numero_sequencial": "68",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "digitalizacao de documentos",
+    "digitalizacao",
+    "indexacao",
+    "indexacao de documentos",
+    "organizacao de arquivos",
+    "organizacao de documentos",
+    "arquivo"
+   ],
+   "cats": [
+    "digitalizacao",
+    "indexacao"
+   ],
+   "valor": 136431.08,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "24",
+   "processo": "069841324/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-11T08:00:00",
+   "encerramento": "2026-12-30T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[Portal de Compras Públicas] - OBTENÇÃO DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE SERVIÇO DE DIGITALIZAÇÃO DE DOCUMENTOS COM FORNECIMENTO DE MÃO DE OBRA ESPECIALIZADA PARA OPERACIONALIZAÇÃO, DIGITALIZAÇÃO, INDEXAÇÃO DE DOCUMENTOS DA PREFEITURA MUNICIPAL DE GALINHOS/RN (SEGUNDA CHAMADA)",
+   "info": "",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Galinhos-1101/RPE-24-2026-2026-531641",
+   "link_pncp": "https://pncp.gov.br/app/editais/08110991000177/2026/68",
+   "n_itens": 2,
+   "vol": {
+    "pagina": 100000
+   },
+   "mensal": 2202.59,
+   "meses": 12,
+   "arquivos": [
+    {
+     "titulo": "EDITAL_-_PREG_O_024-2026_-_SERVI_O_DE_DIGITALIZA__O__SEGUNDA_CHAMADA_.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08110991000177/compras/2026/68/arquivos/1"
+    }
+   ],
+   "dias": 2.771688336724537,
    "nota": 70,
    "nova": false
   },
@@ -963,7 +963,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/2"
     }
    ],
-   "dias": 4.772551740509259,
+   "dias": 3.750855003391204,
    "nota": 67,
    "nova": false
   },
@@ -1084,7 +1084,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/16"
     }
    ],
-   "dias": 16.980885073842593,
+   "dias": 15.959188336724539,
    "nota": 66,
    "nova": false
   },
@@ -1131,7 +1131,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/38515573000120/compras/2026/196/arquivos/1"
     }
    ],
-   "dias": 19.980885073842593,
+   "dias": 18.959188336724537,
    "nota": 66,
    "nova": false
   },
@@ -1228,7 +1228,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/12"
     }
    ],
-   "dias": 15.814218407175927,
+   "dias": 14.792521670057871,
    "nota": 66,
    "nova": false
   },
@@ -1278,7 +1278,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1"
     }
    ],
-   "dias": 12.876718407175927,
+   "dias": 11.85502167005787,
    "nota": 64,
    "nova": false
   },
@@ -1320,7 +1320,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13825492000104/compras/2027/1/arquivos/1"
     }
    ],
-   "dias": 11.814218407175925,
+   "dias": 10.79252167005787,
    "nota": 64,
    "nova": false
   },
@@ -1369,7 +1369,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1"
     }
    ],
-   "dias": 110.18921840717593,
+   "dias": 109.16752167005787,
    "nota": 62,
    "nova": false
   },
@@ -1411,7 +1411,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04293700000172/compras/2026/303/arquivos/1"
     }
    ],
-   "dias": 10.814218407175925,
+   "dias": 9.79252167005787,
    "nota": 60,
    "nova": false
   },
@@ -1457,7 +1457,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18677591000100/compras/2026/617/arquivos/1"
     }
    ],
-   "dias": 2.814218407175926,
+   "dias": 1.7925216700578703,
    "nota": 58,
    "nova": false
   },
@@ -1501,7 +1501,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76339688000109/compras/2026/199/arquivos/1"
     }
    ],
-   "dias": 26.022551740509257,
+   "dias": 25.000855003391205,
    "nota": 52,
    "nova": false
   },
@@ -1563,7 +1563,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/5"
     }
    ],
-   "dias": 2.7725517405092592,
+   "dias": 1.7508550033912036,
    "nota": 42,
    "nova": false
   },
@@ -1612,7 +1612,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509018000113/compras/2026/2764/arquivos/2"
     }
    ],
-   "dias": 2.7725517405092592,
+   "dias": 1.7508550033912036,
    "nota": 50,
    "nova": false
   },
@@ -1666,8 +1666,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28715986000103/compras/2026/28/arquivos/3"
     }
    ],
-   "dias": 3.189218407175926,
-   "nota": 49,
+   "dias": 2.1675216700578703,
+   "nota": 44,
    "nova": false
   },
   {
@@ -1709,7 +1709,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17309790000194/compras/2026/212/arquivos/1"
     }
    ],
-   "dias": 1.7729452590277779,
+   "dias": 0.7512485219097222,
    "nota": 50,
    "nova": false
   },
@@ -1765,8 +1765,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/4"
     }
    ],
-   "dias": 3.7725517405092592,
-   "nota": 41,
+   "dias": 2.750855003391204,
+   "nota": 36,
    "nova": false
   },
   {
@@ -1829,7 +1829,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/5"
     }
    ],
-   "dias": 2.7725517405092592,
+   "dias": 1.7508550033912036,
    "nota": 50,
    "nova": false
   }
