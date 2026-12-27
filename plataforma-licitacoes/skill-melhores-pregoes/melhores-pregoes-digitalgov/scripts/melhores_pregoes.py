@@ -49,7 +49,7 @@ RAMO_ITEM = re.compile(r"digitaliza(?!dor)|indexa|\bocr\b|\bust\b|ponto de funca
                        r"sustentacao|horas? tecnic|organizacao (de|do|da)? ?(acervo|arquivo|documen)|gestao documental|tratamento documental|higieniza")
 NUVEM_LOTE = re.compile(r"nuvem|\bcloud\b|hospedagem|data ?center")
 IMPR = re.compile(r"impressao,? (e )?copia|copia,? (e )?impressao|servicos? (continuos? |continuados? )?de impressao|outsourcing|reprografia|copiadora|multifuncion|produtos? graficos?|materia(l|is) graficos?|servicos? graficos?|\bgrafica\b|confeccao de (impressos|carimbos|banners)")
-EQUIP2 = re.compile(r"hiperconvergen|exadata|appliance|\bstorage\b|painel de led|paineis de led|led modular|telao|\bnotebooks?\b|computadores")
+EQUIP2 = re.compile(r"hiperconvergen|exadata|appliance|\bstorage\b|painel de led|paineis de led|led modular|telao|\bnotebooks?\b|computadores|^(fornecimento de |aquisicao de )?(scanners?|impressoras?|nobreaks?|switch(es)?|servidores de rede)\b")
 AQUIS = re.compile(r"^(registro de precos?( para| de)?( a| o)?( futura| eventual| e| futuras| eventuais)* )?(aquisicao|compra)\b")
 SERV_NOSSO = re.compile(r"\bservicos?\b|prestacao de servico|desenvolvimento de|manutencao (corretiva|evolutiva|de sistema)")
 GARANTIA = re.compile(r"extensao de garantia|garantia do fabricante|renovacao (de |das |da |do )?(subscric|licenc|garantia|suporte)")
@@ -140,7 +140,7 @@ def material(i):
     return len(i) > 5 and i[5] == "M" and not R.ITEM_SERVICO.search(n(f"{i[1]} {i[2]}"))
 
 
-def avaliar(x, agora):
+def avaliar(x, agora, urgencia=True):
     """Devolve (aprovada?, motivo_fora, cats, alertas, por_que, linha, nota, pts)."""
     obj = n(re.sub(r"^\[[^\]]*\]\s*-?\s*", "", x["obj"]))
     o = obj + " " + n(x.get("info"))
@@ -178,7 +178,9 @@ def avaliar(x, agora):
     m = R.NAO_ESTRELA.search(obj)
     if m and m.group(0) not in ("whatsapp", "sms", "bem-estar"):
         return fora("não é da nossa linha (" + m.group(0) + ")")
-    saas = bool((g == "L" or R.LICENCA_FORTE.search(obj)) and not R.DOCUMENTAL.search(obj) and not R.SOFTWARE_FORTE.search(obj))
+    servico_puro = re.search(r"central de servicos|service ?desk|servicos? tecnicos? (continuados|especializados)|mao de obra|postos? de trabalho|suporte tecnico (de|aos) (1|primeiro|usuarios)", obj)
+    saas = bool((g == "L" or R.LICENCA_FORTE.search(obj)) and not R.DOCUMENTAL.search(obj) and not R.SOFTWARE_FORTE.search(obj)
+                and not (servico_puro and not R.LICENCA_FORTE.search(obj)))
     if saas and not SAAS.search(o + " " + t):
         return fora("licença/locação sem SaaS")
     v = x.get("v") or 0
@@ -279,10 +281,10 @@ def avaliar(x, agora):
         sc -= 1.5
         at.append("prazo muito longo")
     if hrs < 24:
-        sc -= 5
+        sc -= 5 if urgencia else 0
         at.insert(0, "fecha em menos de 24 horas")
     elif hrs < 48:
-        sc -= 2
+        sc -= 2 if urgencia else 0
         at.insert(0, "fecha em menos de 2 dias")
     elif hrs < 9999:
         pq.append(f"{int(hrs // 24)} dias para preparar")
@@ -315,6 +317,7 @@ def main():
     p.add_argument("--palavra", help="só as que têm essa palavra-chave (ex.: digitalização, UST, fixo mensal)")
     p.add_argument("--min-nota", type=float, default=7.0, help="nota mínima do ranking (padrão 7)")
     p.add_argument("--por-palavra", type=int, default=15, help="quantas mostrar por palavra-chave no melhores.md (padrão 15; 0 = todas)")
+    p.add_argument("--sem-conferir", action="store_true", help="não confere no PNCP, na hora, se as aprovadas seguem abertas")
     p.add_argument("--saida")
     a = p.parse_args()
     agora = datetime.datetime.now(BRT).replace(tzinfo=None)
@@ -329,11 +332,16 @@ def main():
         pasta = B.cmd_coletar(ns)
         abertas = json.load(open(os.path.join(pasta, "abertas.json"), encoding="utf-8"))
         fonte = "coleta nova no PNCP"
+    for x in abertas:  # o link com www abre direto no navegador
+        if (x.get("lp") or "").startswith("https://pncp.gov.br/"):
+            x["lp"] = "https://www." + x["lp"][len("https://"):]
     if a.ufs:
         ufs = {u.strip().upper() for u in a.ufs.split(",")}
         abertas = [x for x in abertas if x.get("uf") in ufs]
     agora_s = agora.strftime("%Y-%m-%dT%H:%M")
     abertas = [x for x in abertas if (x.get("fe") or "") > agora_s]
+    paradas = Counter(x.get("sit") for x in abertas if re.search(r"suspens|revogad|anulad|cancelad|desert|fracassad", n(x.get("sit"))))
+    abertas = [x for x in abertas if not re.search(r"suspens|revogad|anulad|cancelad|desert|fracassad", n(x.get("sit")))]
     total = len(abertas)
     hoje = agora.date()
     if a.hoje or a.amanha or a.semana or a.ate:
@@ -346,9 +354,10 @@ def main():
         else:
             lim_ini, lim_fim = hoje, datetime.date.fromisoformat(a.ate)
         abertas = [x for x in abertas if lim_ini.isoformat() <= x["fe"][:10] <= lim_fim.isoformat()]
+    periodo = bool(a.hoje or a.amanha or a.semana or a.ate)  # quem pediu um período já sabe que fecha logo: não tira nota por isso
     apr, fora = [], []
     for x in abertas:
-        ok, mot, cats, at, pq, linha, nota, pts = avaliar(x, agora)
+        ok, mot, cats, at, pq, linha, nota, pts = avaliar(x, agora, urgencia=not periodo)
         if ok:
             apr.append(dict(x, cats=cats, at=at, pq=pq, linha=linha, nota=nota, pts=pts))
         elif mot not in ("fora do ramo", "sem palavra-chave nossa"):
@@ -360,6 +369,37 @@ def main():
             vistos.add(chave)
             unicas.append(x)
     apr = unicas
+    conferidas = 0
+    if not a.sem_conferir and apr:  # a coleta pode ter horas: confere agora, no PNCP, se cada aprovada segue aberta
+        from concurrent.futures import ThreadPoolExecutor
+
+        def situacao(x):
+            return B.http(f"{B.PNCP}/api/consulta/v1/orgaos/{x['cnpj']}/compras/{x['ano']}/{x['seq']}", tentativas=4)
+        with ThreadPoolExecutor(max(1, min(a.threads, 6))) as ex:
+            atual = list(ex.map(situacao, apr))
+        seguem = []
+        for x, d in zip(apr, atual):
+            if not isinstance(d, dict):
+                x["at"] = x["at"] + ["situação não conferida agora (PNCP não respondeu)"]
+                seguem.append(x)
+                continue
+            conferidas += 1
+            sit = d.get("situacaoCompraNome") or ""
+            fe = (d.get("dataEncerramentoProposta") or "")[:16]
+            if sit and not re.search(r"divulgada", n(sit)):
+                paradas[sit + " (conferido agora)"] += 1
+                fora.append(dict(x, motivo=f"{sit} (conferido agora no PNCP)"))
+            elif fe and fe <= agora_s:
+                fora.append(dict(x, motivo="proposta já encerrada (conferido agora no PNCP)"))
+            else:
+                if fe and fe != x["fe"][:16]:
+                    x["at"] = x["at"] + [f"data mudou para {dt(fe)} (conferido agora)"]
+                    x["fe"] = fe
+                seguem.append(x)
+        if periodo:
+            seguem = [x for x in seguem if lim_ini.isoformat() <= x["fe"][:10] <= lim_fim.isoformat()]
+        apr = seguem
+        print(f"conferidas agora no PNCP: {conferidas} de {len(atual)}", file=sys.stderr)
     if a.palavra:
         alvo = n(a.palavra)
         apr = [x for x in apr if any(alvo in n(c) for c in x["cats"])]
@@ -368,7 +408,9 @@ def main():
     # ---------------- melhores.md (pronto para o chat)
     L = [f"# Melhores pregões DigitalGov · {agora:%d/%m/%Y %H:%M} (horário de Brasília)", "",
          f"Fonte: API oficial do PNCP, {fonte}. Abertas lidas: {total}. Passaram no filtro rigoroso: {len(apr)}. "
-         f"Com nota {str(a.min_nota).replace('.', ',')} ou mais: {len(top)}.", "",
+         f"Com nota {str(a.min_nota).replace('.', ',')} ou mais: {len(top)}."
+         + (f" Tiradas por estarem suspensas, revogadas ou anuladas: {sum(paradas.values())}." if paradas else "")
+         + (f" Situação conferida agora no PNCP: {conferidas}." if conferidas else ""), "",
          f"## 🏆 Mais qualidade (nota {str(a.min_nota).replace('.', ',')} ou mais, de 0 a 10)", ""]
     for k, x in enumerate(top, 1):
         aviso = (" · ⚠️ " + "; ".join(x["at"])) if x["at"] else ""

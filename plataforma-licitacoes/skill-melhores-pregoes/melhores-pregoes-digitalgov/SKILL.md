@@ -38,7 +38,7 @@ Coleta todas as licitações com proposta aberta no PNCP (API oficial), aplica o
 
 ## Filtro rigoroso (o script já aplica)
 
-Sai: produto/equipamento/hardware, impressão e gráfica, internet/telefonia, locação de equipamento e comodato, garantia ou renovação de licença, valor simbólico (abaixo de R$ 1.000), microfilme, credenciamento só de pessoa física/MEI, material acima de 30% do valor, licença/locação sem SaaS.
+Sai: suspensa, revogada ou anulada (o script confere de novo no PNCP, na hora, cada aprovada), produto/equipamento/hardware, impressão e gráfica, internet/telefonia, locação de equipamento e comodato, garantia ou renovação de licença, valor simbólico (abaixo de R$ 1.000), microfilme, credenciamento só de pessoa física/MEI, material acima de 30% do valor, licença/locação sem SaaS.
 
 Fica com alerta: SaaS (pode, desde que tenha serviço), lote misto (só parte do valor é serviço nosso), item de licença ou nuvem no lote, credenciamento de pessoa jurídica, prazo muito longo.
 
