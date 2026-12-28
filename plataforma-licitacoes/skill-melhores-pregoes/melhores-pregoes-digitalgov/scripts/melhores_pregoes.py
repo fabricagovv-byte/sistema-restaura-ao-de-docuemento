@@ -46,15 +46,15 @@ COMODATO = re.compile(r"comodato|locacao de (equipamentos|computador|notebook|im
 CRED_PF = re.compile(r"credenciamento[^.;]{0,120}(pessoas? fisicas?|\bmei\b|microempreendedor|profissionais? autonomos?)")
 LIC_ITEM = re.compile(r"licenc|subscri|assinatura|cessao de (uso|direito)|direito de uso|locacao (mensal )?(de|do) (sistema|software|solucao|plataforma)")
 RAMO_ITEM = re.compile(r"digitaliza(?!dor)|indexa|\bocr\b|\bust\b|ponto de funcao|desenvolvimento|manutencao (corretiva|evolutiva|adaptativa|perfectiva)|"
-                       r"sustentacao|horas? tecnic|organizacao (de|do|da)? ?(acervo|arquivo|documen)|gestao documental|tratamento documental|higieniza")
+                       r"sustentacao|horas? tecnic|organizacao (de|do|da)? ?(acervo|arquivo|documen)|gestao documental|tratamento documental|higieniza(cao|r)? (de |do |da |dos |das )?(documentos|acervo|processos|arquivo|livros|prontuarios)")
 NUVEM_LOTE = re.compile(r"nuvem|\bcloud\b|hospedagem|data ?center")
 IMPR = re.compile(r"impressao,? (e )?copia|copia,? (e )?impressao|servicos? (continuos? |continuados? )?de impressao|outsourcing|reprografia|copiadora|multifuncion|produtos? graficos?|materia(l|is) graficos?|servicos? graficos?|\bgrafica\b|confeccao de (impressos|carimbos|banners)")
 EQUIP2 = re.compile(r"hiperconvergen|exadata|appliance|\bstorage\b|painel de led|paineis de led|led modular|telao|\bnotebooks?\b|computadores|^(fornecimento de |aquisicao de )?(scanners?|impressoras?|nobreaks?|switch(es)?|servidores de rede)\b")
-AQUIS = re.compile(r"^(registro de precos?( para| de)?( a| o)?( futura| eventual| e| futuras| eventuais)* )?(aquisicao|compra)\b")
+AQUIS = re.compile(r"^(registro de precos?( para| de)?( a| o)?( futura| eventual| e| futuras| eventuais)* )?(aquisicao|compra|fornecimento de (equipamentos|materiais|materias|insumos|produtos))\b|^materia(l|is) de consumo")
 SERV_NOSSO = re.compile(r"\bservicos?\b|prestacao de servico|desenvolvimento de|manutencao (corretiva|evolutiva|de sistema)")
 GARANTIA = re.compile(r"extensao de garantia|garantia do fabricante|renovacao (de |das |da |do )?(subscric|licenc|garantia|suporte)")
 OUTROS_FORA = re.compile(r"rede eletrica|eletrific|subestac|traducao|interpretacao de (libras|idiomas)|legendagem|comunicacao (social|institucional)|publicidade|propaganda|"
-                         r"marketing|assessoria de imprensa|organizacao de eventos|radiolog|radiograf|raio[- ]?x|assistencia a saude|profissionais (liberais|de saude|da saude)|plantoes|medicos")
+                         r"marketing|assessoria de imprensa|organizacao de eventos|radiolog|radiograf|raio[- ]?x|assistencia a saude|profissionais (liberais|de saude|da saude)|plantoes|medicos|profissionais para|area da saude|concessao de descontos|fiscalizacao (eletronica )?de (velocidade|transito)|infracoes de transito|radares?\b|manutencao preventiva e corretiva (de |dos |em )?equipamentos de informatica")
 FORTES2 = re.compile(r"digitaliza(?!dor)|gestao documental|\bged\b|indexa|arquivo (publico|municipal|central|geral)|\bust\b|pontos? de funcao|fabrica de software|"
                      r"desenvolvimento[^.;]{0,40}(sistema|software)|sustentacao (de|do|dos) (sistema|software)|(software|sistema informatizado|prontuario eletronico)[^.;]{0,60}saude|"
                      r"pesquisas? (de (opiniao|satisfacao|clima|demanda|campo)|quantitativ|qualitativ|eleitora)")
@@ -68,7 +68,7 @@ SW = ("💻 Desenvolvimento de software", "🛠️ Manutenção de software", "�
 RX = {
     "📄 Digitalização": (r"digitaliza(?!dor)", "ot"),
     "🔎 Indexação": (r"indexa|\bocr\b", "ot"),
-    "🗂️ Organização documental": (r"organizacao (de |do |da |dos )?(acervo|arquivo|documen)|tratamento (tecnico|documental|de acervo)|arquivistic|higieniza|gestao de arquivo|arquivo (publico|municipal|central|geral)|servicos? (tecnicos? )?(mensal )?(especializados? )?em arquivo", "ot"),
+    "🗂️ Organização documental": (r"organizacao (de |do |da |dos )?(acervo|arquivo|documen)|tratamento (tecnico|documental|de acervo)|arquivistic|higieniza(cao|r)? (de |do |da |dos |das )?(documentos|acervo|processos|arquivo|livros|prontuarios)|gestao de arquivo|arquivo (publico|municipal|central|geral)|servicos? (tecnicos? )?(mensal )?(especializados? )?em arquivo", "ot"),
     "🗃️ Gestão documental / GED": (r"\bged\b|gestao documental|gestao de documentos|gerenciamento eletronico de documentos|gestao eletronica de documentos|\becm\b", "ot"),
     "💻 Desenvolvimento de software": (r"desenvolvimento[^.;]{0,60}(sistema|software|aplicativ|aplicac|portal|soluc|plataforma)|fabrica de software|implementacao agil", "ot"),
     "🛠️ Manutenção de software": (r"manutenc(ao|oes) (corretiva|evolutiva|adaptativa|perfectiva)[^.;]{0,120}(sistema|software|aplica|solucao|portal|plataforma|\berp\b|modulos)|manutencao (de|do|dos) (sistema|software)|manutencao[^.;]{0,60}(software|aplicac|solucoes de software)", "ot"),
@@ -369,7 +369,7 @@ def main():
             vistos.add(chave)
             unicas.append(x)
     apr = unicas
-    conferidas = 0
+    conferidas, avisos = 0, []
     if not a.sem_conferir and apr:  # a coleta pode ter horas: confere agora, no PNCP, se cada aprovada segue aberta
         from concurrent.futures import ThreadPoolExecutor
 
@@ -389,6 +389,7 @@ def main():
             if sit and not re.search(r"divulgada", n(sit)):
                 paradas[sit + " (conferido agora)"] += 1
                 fora.append(dict(x, motivo=f"{sit} (conferido agora no PNCP)"))
+                avisos.append((x, f"está **{sit.lower()}** no PNCP"))
             elif fe and fe <= agora_s:
                 fora.append(dict(x, motivo="proposta já encerrada (conferido agora no PNCP)"))
             else:
@@ -397,6 +398,10 @@ def main():
                     x["fe"] = fe
                 seguem.append(x)
         if periodo:
+            for x in seguem:
+                if not lim_ini.isoformat() <= x["fe"][:10] <= lim_fim.isoformat():
+                    fora.append(dict(x, motivo=f"data mudou para {dt(x['fe'])}, fora do período (conferido agora no PNCP)"))
+                    avisos.append((x, f"**mudou de data para {dt(x['fe'])}**, fora do período pedido"))
             seguem = [x for x in seguem if lim_ini.isoformat() <= x["fe"][:10] <= lim_fim.isoformat()]
         apr = seguem
         print(f"conferidas agora no PNCP: {conferidas} de {len(atual)}", file=sys.stderr)
@@ -412,6 +417,10 @@ def main():
          + (f" Tiradas por estarem suspensas, revogadas ou anuladas: {sum(paradas.values())}." if paradas else "")
          + (f" Situação conferida agora no PNCP: {conferidas}." if conferidas else ""), "",
          f"## 🏆 Mais qualidade (nota {str(a.min_nota).replace('.', ',')} ou mais, de 0 a 10)", ""]
+    if avisos:
+        L += ["**⚠️ Mudaram agora (conferido no PNCP):**"]
+        L += [f"- {x['mun']}/{x['uf']} · {brl_curto(x.get('v'))} · {curto(x['obj'], 80)} · {txt} · [PNCP]({x['lp']})" for x, txt in avisos]
+        L.append("")
     for k, x in enumerate(top, 1):
         aviso = (" · ⚠️ " + "; ".join(x["at"])) if x["at"] else ""
         L.append(f"{k}º · **{str(x['nota']).replace('.', ',')}** · {dt(x['fe'])} · {x['mun']}/{x['uf']} · **{brl_curto(x.get('v'))}** · "
