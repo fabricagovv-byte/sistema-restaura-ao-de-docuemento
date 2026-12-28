@@ -89,7 +89,7 @@ ORDEM = ["📄 Digitalização", "🔎 Indexação", "🗂️ Organização docu
          "📊 BI / dados / IA", "☁️ Nuvem / data center", "🧭 Consultoria TIC", "🏥 Sistema / software de saúde", "🎓 EAD / aulas online", "🔬 Pesquisa"]
 U_UST = re.compile(r"\bust\b|\bu\.s\.t\b|unidades? de servicos? tecnicos?")
 U_PROV = re.compile(r"^(und|un|unid)\.? servicos? tecnicos?|^servicos? tecnicos?")
-U_PF = re.compile(r"ponto|\bpf\b|\bp\.f\b")
+U_PF = re.compile(r"pontos? de funcao|\bpf\b|\bp\.f\b")  # "ponto de rede" nao e ponto de funcao
 U_HORA = re.compile(r"^h$|^hr|hora|\bhst\b|homem")
 U_MES = re.compile(r"\bmes\b|meses|mensal")
 
