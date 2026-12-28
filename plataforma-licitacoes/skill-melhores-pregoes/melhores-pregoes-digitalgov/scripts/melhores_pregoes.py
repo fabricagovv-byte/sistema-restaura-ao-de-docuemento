@@ -49,12 +49,13 @@ RAMO_ITEM = re.compile(r"digitaliza(?!dor)|indexa|\bocr\b|\bust\b|ponto de funca
                        r"sustentacao|horas? tecnic|organizacao (de|do|da)? ?(acervo|arquivo|documen)|gestao documental|tratamento documental|higieniza(cao|r)? (de |do |da |dos |das )?(documentos|acervo|processos|arquivo|livros|prontuarios)")
 NUVEM_LOTE = re.compile(r"nuvem|\bcloud\b|hospedagem|data ?center")
 IMPR = re.compile(r"impressao,? (e )?copia|copia,? (e )?impressao|servicos? (continuos? |continuados? )?de impressao|outsourcing|reprografia|copiadora|multifuncion|produtos? graficos?|materia(l|is) graficos?|servicos? graficos?|\bgrafica\b|confeccao de (impressos|carimbos|banners)")
+SUPORTE_HORA = re.compile(r"sem fornecimento de pecas|horas? tecnicas? de (servicos de )?(manutencao e )?suporte")
 EQUIP2 = re.compile(r"hiperconvergen|exadata|appliance|\bstorage\b|painel de led|paineis de led|led modular|telao|\bnotebooks?\b|computadores|^(fornecimento de |aquisicao de )?(scanners?|impressoras?|nobreaks?|switch(es)?|servidores de rede)\b")
 AQUIS = re.compile(r"^(registro de precos?( para| de)?( a| o)?( futura| eventual| e| futuras| eventuais)* )?(aquisicao|compra|fornecimento de (equipamentos|materiais|materias|insumos|produtos))\b|^materia(l|is) de consumo")
 SERV_NOSSO = re.compile(r"\bservicos?\b|prestacao de servico|desenvolvimento de|manutencao (corretiva|evolutiva|de sistema)")
 GARANTIA = re.compile(r"extensao de garantia|garantia do fabricante|renovacao (de |das |da |do )?(subscric|licenc|garantia|suporte)")
 OUTROS_FORA = re.compile(r"rede eletrica|eletrific|subestac|traducao|interpretacao de (libras|idiomas)|legendagem|comunicacao (social|institucional)|publicidade|propaganda|"
-                         r"marketing|assessoria de imprensa|organizacao de eventos|radiolog|radiograf|raio[- ]?x|assistencia a saude|profissionais (liberais|de saude|da saude)|plantoes|medicos|profissionais para|area da saude|concessao de descontos|fiscalizacao (eletronica )?de (velocidade|transito)|infracoes de transito|radares?\b|manutencao preventiva e corretiva (de |dos |em )?equipamentos de informatica")
+                         r"marketing|assessoria de imprensa|organizacao de eventos|radiolog|radiograf|raio[- ]?x|assistencia a saude|profissionais (liberais|de saude|da saude)|plantoes|medicos|profissionais para|area da saude|concessao de descontos|fiscalizacao (eletronica )?de (velocidade|transito)|infracoes de transito|radares?\b|manutencao preventiva e corretiva (de |dos |em )?equipamentos de informatica|instituic(ao|oes) de ensino superior|bolsas? de estudos?")
 FORTES2 = re.compile(r"digitaliza(?!dor)|gestao documental|\bged\b|indexa|arquivo (publico|municipal|central|geral)|\bust\b|pontos? de funcao|fabrica de software|"
                      r"desenvolvimento[^.;]{0,40}(sistema|software)|sustentacao (de|do|dos) (sistema|software)|(software|sistema informatizado|prontuario eletronico)[^.;]{0,60}saude|"
                      r"pesquisas? (de (opiniao|satisfacao|clima|demanda|campo)|quantitativ|qualitativ|eleitora)")
@@ -156,7 +157,7 @@ def avaliar(x, agora, urgencia=True):
         return fora("microfilme")
     if g == "P" or IMPR.search(obj):
         return fora("impressão")
-    if g == "Q" or EQUIP2.search(obj) or (AQUIS.search(obj) and not SERV_NOSSO.search(obj)):
+    if g == "Q" or (EQUIP2.search(obj) and not SUPORTE_HORA.search(o)) or (AQUIS.search(obj) and not SERV_NOSSO.search(obj)):
         return fora("equipamento/produto")
     if g == "F" or (R.TELECOM.search(obj) and not FORTES2.search(obj)):
         return fora("internet/telefonia")
