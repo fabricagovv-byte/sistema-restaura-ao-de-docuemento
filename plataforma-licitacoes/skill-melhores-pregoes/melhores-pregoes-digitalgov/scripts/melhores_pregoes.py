@@ -55,7 +55,7 @@ AQUIS = re.compile(r"^(registro de precos?( para| de)?( a| o)?( futura| eventual
 SERV_NOSSO = re.compile(r"\bservicos?\b|prestacao de servico|desenvolvimento de|manutencao (corretiva|evolutiva|de sistema)")
 GARANTIA = re.compile(r"extensao de garantia|garantia do fabricante|renovacao (de |das |da |do )?(subscric|licenc|garantia|suporte)")
 OUTROS_FORA = re.compile(r"rede eletrica|eletrific|subestac|traducao|interpretacao de (libras|idiomas)|legendagem|comunicacao (social|institucional)|publicidade|propaganda|"
-                         r"marketing|assessoria de imprensa|organizacao de eventos|radiolog|radiograf|raio[- ]?x|assistencia a saude|profissionais (liberais|de saude|da saude)|plantoes|medicos|profissionais para|area da saude|concessao de descontos|fiscalizacao (eletronica )?de (velocidade|transito)|infracoes de transito|radares?\b|manutencao preventiva e corretiva (de |dos |em )?equipamentos de informatica|instituic(ao|oes) de ensino superior|bolsas? de estudos?")
+                         r"marketing|assessoria de imprensa|organizacao de eventos|radiolog|radiograf|raio[- ]?x|assistencia a saude|profissionais (liberais|de saude|da saude)|plantoes|medicos|profissionais para|area da saude|concessao de descontos|fiscalizacao (eletronica )?de (velocidade|transito)|infracoes de transito|radares?\b|manutencao preventiva e corretiva (de |dos |em )?equipamentos de informatica|instituic(ao|oes) de ensino superior|bolsas? de estudos?|realizacao de eventos|estruturas? (para|destinad[oa]s a) (realizacao de )?eventos|\bpalcos?\b|pneus?\b|borracharia|projetos? (de )?(arquitetura|arquitetonicos?)|geotecnia")
 FORTES2 = re.compile(r"digitaliza(?!dor)|gestao documental|\bged\b|indexa|arquivo (publico|municipal|central|geral)|\bust\b|pontos? de funcao|fabrica de software|"
                      r"desenvolvimento[^.;]{0,40}(sistema|software)|sustentacao (de|do|dos) (sistema|software)|(software|sistema informatizado|prontuario eletronico)[^.;]{0,60}saude|"
                      r"pesquisas? (de (opiniao|satisfacao|clima|demanda|campo)|quantitativ|qualitativ|eleitora)")
@@ -167,11 +167,16 @@ def avaliar(x, agora, urgencia=True):
         return fora("garantia ou renovação de licença")
     if CRED_PF.search(o):
         return fora("credenciamento só de pessoa física/MEI")
-    m = R.NAO_E_NOSSO.search(obj) or OUTROS_FORA.search(obj)
+    generico = len(obj) < 45 and not FORTES2.search(obj)  # objeto vago ("Prestação de Serviços"): decide pelos itens
+    m = R.NAO_E_NOSSO.search(obj) or OUTROS_FORA.search(obj) or (generico and OUTROS_FORA.search(" ".join(n(i[2]) for i in (x.get("it") or [])[:30])))
     if m and not FORTES2.search(obj):
         return fora("fora do ramo")
     us0 = [n(i[1]) for i in its]
-    unid_nossa = any(U_UST.search(u) or U_PF.search(u) for u in us0)
+    # UST/PF só conta com contexto de TI: há prefeituras que chamam qualquer serviço (pneu, maquiagem, colheita) de "UST"
+    ctx_ti = re.search(r"tecnolog|sistema|software|informat|\bti\b|\btic\b|suporte tecnico|desenvolviment|dados|digitaliz|document|nuvem|servidor|seguranca da informacao|\bredes?\b|por demanda", t + " " + obj)
+    unid_nossa = bool(ctx_ti) and any(U_UST.search(u) or U_PF.search(u) for u in us0)
+    if not ctx_ti and not FORTES2.search(obj) and any(U_UST.search(u) or U_PF.search(u) for u in us0):
+        return fora("não é da nossa linha")  # "UST" de decoração, pneu, colheita...
     itens_nossos = FORTES2.search(t) and re.search(r"servic", obj) and re.search(r"tecnolog|sistema|software|solucao|plataforma|informat|documen|arquiv|apoio tecnico|\bti\b|\btic\b", obj)
     if g is None and not (FORTES2.search(obj) or re.search(RX["🔬 Pesquisa"][0], obj) or unid_nossa or itens_nossos
                           or (R.objeto_generico(obj) and FORTES2.search(t))):
