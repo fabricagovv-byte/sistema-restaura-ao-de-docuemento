@@ -1,48 +1,48 @@
 {
- "verificado_em": "2026-12-27T18:55",
+ "verificado_em": "2026-12-30T19:32",
  "termos": {
-  "consultoria em tecnologia": 54,
-  "consultoria em tecnologia da informacao": 31,
-  "consultoria de TI": 11,
-  "consultoria em TIC": 14,
-  "consultoria em informatica": 15,
-  "assessoria em tecnologia": 42,
-  "assessoria em tecnologia da informacao": 13,
-  "assessoria em informatica": 18,
-  "consultoria especializada em sistemas": 66,
-  "consultoria tecnica especializada": 167,
-  "consultoria em transformacao digital": 1,
-  "transformacao digital": 54,
-  "governanca de TI": 1,
-  "governanca de dados": 14,
-  "plano diretor de tecnologia da informacao": 5,
-  "PDTI": 2,
-  "PDTIC": 1,
-  "consultoria em seguranca da informacao": 22,
-  "LGPD": 20,
-  "protecao de dados pessoais": 85,
-  "encarregado de dados": 5,
-  "DPO": 1,
+  "consultoria em tecnologia": 49,
+  "consultoria em tecnologia da informacao": 28,
+  "consultoria de TI": 7,
+  "consultoria em TIC": 12,
+  "consultoria em informatica": 13,
+  "assessoria em tecnologia": 43,
+  "assessoria em tecnologia da informacao": 14,
+  "assessoria em informatica": 19,
+  "consultoria especializada em sistemas": 63,
+  "consultoria tecnica especializada": 162,
+  "consultoria em transformacao digital": 2,
+  "transformacao digital": 57,
+  "governanca de TI": 0,
+  "governanca de dados": 12,
+  "plano diretor de tecnologia da informacao": 8,
+  "PDTI": 3,
+  "PDTIC": 0,
+  "consultoria em seguranca da informacao": 21,
+  "LGPD": 27,
+  "protecao de dados pessoais": 84,
+  "encarregado de dados": 7,
+  "DPO": 2,
   "consultoria em gestao de processos": 28,
-  "mapeamento de processos": 51,
-  "escritorio de projetos": 94,
-  "gestao de projetos de TI": 7,
-  "consultoria em dados": 41,
+  "mapeamento de processos": 54,
+  "escritorio de projetos": 92,
+  "gestao de projetos de TI": 6,
+  "consultoria em dados": 39,
   "consultoria em inteligencia artificial": 1,
   "consultoria em nuvem": 10,
-  "consultoria em infraestrutura de TI": 3,
-  "auditoria de sistemas": 50,
+  "consultoria em infraestrutura de TI": 2,
+  "auditoria de sistemas": 45,
   "auditoria de TI": 2,
-  "assessoria tecnica em sistemas": 82,
-  "governo digital": 45,
-  "cidade inteligente": 5
+  "assessoria tecnica em sistemas": 77,
+  "governo digital": 49,
+  "cidade inteligente": 4
  },
- "examinados": 646,
+ "examinados": 643,
  "triados": 6,
  "abertas": 5,
- "soma_estimada": 6095331.529999999,
- "novas": 0,
- "urgentes": 1,
+ "soma_estimada": 5962298.239999999,
+ "novas": 1,
+ "urgentes": 0,
  "licitacoes": [
   {
    "numero_controle_pncp": "76105634000170-1-000321/2026",
@@ -140,9 +140,69 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 15.544787567083334,
+   "dias": 12.519178116400463,
    "nota": 86,
    "nova": false
+  },
+  {
+   "numero_controle_pncp": "59307595000175-1-000262/2026",
+   "orgao_cnpj": "59307595000175",
+   "orgao_nome": "MUNICIPIO DE SAO CAETANO DO SUL",
+   "unidade_nome": "PREFEITURA MUNICIPAL DE SAO CAETANO DO SUL",
+   "municipio_nome": "São Caetano do Sul",
+   "uf": "SP",
+   "numero_sequencial": "262",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "LGPD",
+    "protecao de dados pessoais",
+    "encarregado de dados",
+    "DPO"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "16",
+   "processo": "8273/2025",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-28T00:00:00",
+   "encerramento": "2027-01-14T09:29:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS PARA ADEQUAÇÃO DA PREFEITURA MUNICIPAL DE SÃO CAETANO DO SUL À LEI GERAL DE PROTEÇÃO DADOS, INCLUINDO SUBSCRIÇÃO DE SOFTWARE DE GERENCIAMENTO DO PROGRAMA DE PRIVACIDADE E ATENDIMENTO DE TITULARES COM GARANTIA DE ATUALIZAÇÕES, IMPLANTAÇÃO E SUPORTE TÉCNICO PELO PRAZO DE 12 (DOZE) MESES.",
+   "info": "",
+   "link_origem": null,
+   "link_pncp": "https://pncp.gov.br/app/editais/59307595000175/2026/262",
+   "n_itens": 9,
+   "vol": {
+    "hora": 300
+   },
+   "arquivos": [
+    {
+     "titulo": "EDITAL PE 162026 PC SEI 8273202567 LGPD",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/59307595000175/compras/2026/262/arquivos/1"
+    },
+    {
+     "titulo": "Publicacao de edital",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/59307595000175/compras/2026/262/arquivos/2"
+    },
+    {
+     "titulo": "2 VERSAO EDITAL",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/59307595000175/compras/2026/262/arquivos/3"
+    },
+    {
+     "titulo": "Publicacao resumo edital",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/59307595000175/compras/2026/262/arquivos/4"
+    }
+   ],
+   "dias": 14.580983671956018,
+   "nota": 72,
+   "nova": true
   },
   {
    "numero_controle_pncp": "17312597000102-1-000007/2026",
@@ -187,8 +247,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/3"
     }
    ],
-   "dias": 9.628120900416667,
-   "nota": 76,
+   "dias": 6.602511449733797,
+   "nota": 71,
    "nova": false
   },
   {
@@ -228,7 +288,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/44720530000180/compras/2026/53/arquivos/1"
     }
    ],
-   "dias": 16.607287567083333,
+   "dias": 13.581678116400463,
    "nota": 70,
    "nova": false
   },
@@ -252,8 +312,8 @@
    "processo": "359.00000183/2026-11",
    "modalidade": "Pregão - Eletrônico",
    "srp": false,
-   "abertura": "2026-12-11T08:00:00",
-   "encerramento": "2027-01-06T08:59:00",
+   "abertura": "2026-12-29T08:00:00",
+   "encerramento": "2027-01-15T08:59:00",
    "situacao": "Divulgada no PNCP",
    "objeto": "Contratação de plataforma para segurança cibernética que realiza avaliação do nível de risco corporativo e tecnológico, com monitoramento de maturidade e auditoria, governança de segurança da informação, controles de pricacidade de dados.",
    "info": null,
@@ -263,80 +323,13 @@
    "vol": {},
    "arquivos": [
     {
-     "titulo": "Comunicado 3 e edital.pdf",
+     "titulo": "Comunicado n 4 + Edital Completo (Publicar).pdf",
      "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/4"
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/5"
     }
    ],
-   "dias": 9.585759789305556,
+   "dias": 15.560150338622684,
    "nota": 62,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "00784088000180-1-000013/2026",
-   "orgao_cnpj": "00784088000180",
-   "orgao_nome": "MUNICIPIO DE IPU - CAMARA MUNICIPAL",
-   "unidade_nome": "CÂMARA MUNICIPAL DE IPU",
-   "municipio_nome": "Ipu",
-   "uf": "CE",
-   "numero_sequencial": "13",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "consultoria em tecnologia",
-    "consultoria em tecnologia da informacao",
-    "consultoria de TI",
-    "consultoria especializada em sistemas",
-    "consultoria tecnica especializada",
-    "consultoria em seguranca da informacao",
-    "consultoria em dados",
-    "consultoria em infraestrutura de TI"
-   ],
-   "cats": [],
-   "valor": 133033.29,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "CMI-10.12.26-02-PE",
-   "processo": "0000120261204000186",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-11T00:00:00",
-   "encerramento": "2026-12-29T13:59:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada para prestação de serviços técnicos profissionais de consultoria em Tecnologia da Informação, com foco na implantação, configuração, integração, segurança, acessibilidade, desempenho e suporte técnico dos meios, sistemas e funcionalidades de TI usados para transparência ativa e passiva. O escopo visa a adequação técnica dos recursos tecnológicos aos critérios aplicáveis da ATRICON/PNTP (Programa Nacional de Transparência Pública), em conformidade com os requisitos tecnológicos decorrentes da Lei nº 12.527/2011 (LAI), junto à Câmara Municipal de Ipu/CE.",
-   "info": "",
-   "link_origem": "http://precodereferencia.m2atecnologia.com.br/c/xHF0pLYNQvStzoorKvOYuw.TBWUjFejB0WV/",
-   "link_pncp": "https://pncp.gov.br/app/editais/00784088000180/2026/13",
-   "n_itens": 2,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Edital",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/1"
-    },
-    {
-     "titulo": "Aviso",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/3"
-    },
-    {
-     "titulo": "Estudo Técnico Preliminar",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/4"
-    },
-    {
-     "titulo": "Anexo - Edital",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/5"
-    },
-    {
-     "titulo": "Minuta de contrato",
-     "tipo": "Minuta do Contrato",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00784088000180/compras/2026/13/arquivos/6"
-    }
-   ],
-   "dias": 1.7940931226388888,
-   "nota": 60,
    "nova": false
   }
  ]

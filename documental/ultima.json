@@ -1,50 +1,50 @@
 {
- "verificado_em": "2026-12-27T13:58",
+ "verificado_em": "2026-12-30T14:41",
  "termos": {
-  "digitalizacao de documentos": 98,
-  "digitalizacao": 180,
-  "digitalizacao de processos": 99,
-  "digitalizacao de prontuarios": 10,
-  "digitalizacao de acervo": 12,
-  "indexacao": 34,
-  "indexacao de documentos": 19,
-  "gestao documental": 32,
-  "gestao arquivistica": 6,
-  "gestao de documentos": 155,
+  "digitalizacao de documentos": 86,
+  "digitalizacao": 168,
+  "digitalizacao de processos": 93,
+  "digitalizacao de prontuarios": 7,
+  "digitalizacao de acervo": 11,
+  "indexacao": 29,
+  "indexacao de documentos": 16,
+  "gestao documental": 28,
+  "gestao arquivistica": 7,
+  "gestao de documentos": 156,
   "tratamento documental": 15,
   "tratamento arquivistico": 5,
-  "organizacao de arquivos": 173,
-  "organizacao de acervo": 22,
-  "organizacao de documentos": 239,
+  "organizacao de arquivos": 175,
+  "organizacao de acervo": 27,
+  "organizacao de documentos": 234,
   "higienizacao documental": 9,
-  "restauracao de documentos": 35,
+  "restauracao de documentos": 34,
   "gerenciamento eletronico de documentos": 100,
-  "GED": 20,
-  "OCR": 72,
-  "classificacao documental": 5,
-  "acervo documental": 15,
+  "GED": 21,
+  "OCR": 65,
+  "classificacao documental": 7,
+  "acervo documental": 13,
   "massa documental": 3,
-  "preservacao digital": 62,
+  "preservacao digital": 55,
   "repositorio arquivistico": 0,
-  "guarda de documentos": 76,
-  "custodia de documentos": 3,
-  "guarda externa": 196,
+  "guarda de documentos": 85,
+  "custodia de documentos": 4,
+  "guarda externa": 195,
   "microfilmagem": 2,
-  "conversao digital": 61,
-  "captura de documentos": 34,
-  "escaneamento": 31,
+  "conversao digital": 64,
+  "captura de documentos": 39,
+  "escaneamento": 33,
   "avaliacao documental": 9,
   "tabela de temporalidade": 3,
-  "eliminacao de documentos": 25,
-  "arquivistica": 7,
-  "arquivo": 526
+  "eliminacao de documentos": 26,
+  "arquivistica": 9,
+  "arquivo": 501
  },
- "examinados": 1237,
- "triados": 33,
- "abertas": 29,
- "soma_estimada": 28418295.169999998,
- "novas": 0,
- "urgentes": 10,
+ "examinados": 1195,
+ "triados": 26,
+ "abertas": 22,
+ "soma_estimada": 29228582.61,
+ "novas": 3,
+ "urgentes": 1,
  "licitacoes": [
   {
    "numero_controle_pncp": "95422986000102-1-000340/2026",
@@ -101,7 +101,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95422986000102/compras/2026/340/arquivos/1"
     }
    ],
-   "dias": 14.792521670057871,
+   "dias": 11.762551486909723,
    "nota": 96,
    "nova": false
   },
@@ -150,9 +150,111 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/2"
     }
    ],
-   "dias": 23.79266055894676,
+   "dias": 20.76269037579861,
    "nota": 86,
    "nova": false
+  },
+  {
+   "numero_controle_pncp": "04892707002316-1-000023/2026",
+   "orgao_cnpj": "04892707002316",
+   "orgao_nome": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
+   "unidade_nome": "SUPERINTENDÊNCIA REGIONAL NO ESTADO MARANHÃO",
+   "municipio_nome": "São Luís",
+   "uf": "MA",
+   "numero_sequencial": "23",
+   "ano": "2026",
+   "esfera_nome": "Federal",
+   "termos": [
+    "digitalizacao de documentos",
+    "digitalizacao",
+    "digitalizacao de acervo",
+    "indexacao",
+    "indexacao de documentos",
+    "gestao documental",
+    "gestao arquivistica",
+    "gestao de documentos",
+    "organizacao de arquivos",
+    "organizacao de acervo",
+    "organizacao de documentos",
+    "higienizacao documental",
+    "restauracao de documentos",
+    "gerenciamento eletronico de documentos",
+    "GED",
+    "classificacao documental",
+    "acervo documental",
+    "guarda de documentos",
+    "custodia de documentos",
+    "guarda externa",
+    "avaliacao documental",
+    "eliminacao de documentos",
+    "arquivistica",
+    "arquivo"
+   ],
+   "cats": [
+    "triagem"
+   ],
+   "valor": 4261492.56,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "13",
+   "processo": "50615.001639/2025-19",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-28T08:00:00",
+   "encerramento": "2027-01-12T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de serviços contínuos de gestão documental, a serem executados sem regime de dedicação exclusiva de mão de obra.  (CONTRATAÇÃO 393030 - 013/2026 (PNCP) - Edital SAPE/DNIT n. 368/2026. https://www1.dnit.gov.br/editais/consulta/resumoEdital.asp?NUMIDEdital=11344). ",
+   "info": "Contratação de serviços contínuos de gestão documental, a serem executados sem regime de dedicação exclusiva de mão de obra.  (CONTRATAÇÃO 393030 - 013/2026 (PNCP) - Edital SAPE/DNIT n. 368/2026. https://www1.dnit.gov.br/editais/consulta/resumoEdital.asp?NUMIDEdital=11344). ",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39303005000132026",
+   "link_pncp": "https://pncp.gov.br/app/editais/04892707002316/2026/23",
+   "n_itens": 12,
+   "vol": {
+    "metro_linear": 1
+   },
+   "arquivos": [
+    {
+     "titulo": "Edital 368 2026 e anexos.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/1"
+    },
+    {
+     "titulo": "Diagnostico - SRE Maranhao.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/2"
+    },
+    {
+     "titulo": "24/2025.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/3"
+    },
+    {
+     "titulo": "3/2026.pdf",
+     "tipo": "Mapa de Riscos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/4"
+    },
+    {
+     "titulo": "2/2026.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/5"
+    },
+    {
+     "titulo": "SEI_DNIT - 26663055 - 1 Errata.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/6"
+    },
+    {
+     "titulo": "SEI_DNIT - 26663044 - Decisao de Impugnacao ao Edital ASP.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/7"
+    },
+    {
+     "titulo": "SEI_DNIT - 26663051 - Decisao de Impugnacao ao Edital TECHNOCOPY .pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/8"
+    }
+   ],
+   "dias": 12.804218153576388,
+   "nota": 86,
+   "nova": true
   },
   {
    "numero_controle_pncp": "09485046000112-1-000022/2026",
@@ -212,7 +314,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09485046000112/compras/2026/22/arquivos/1"
     }
    ],
-   "dias": 14.750855003391205,
+   "dias": 11.720884820243056,
    "nota": 86,
    "nova": false
   },
@@ -304,7 +406,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03979572000152/compras/2026/37/arquivos/10"
     }
    ],
-   "dias": 15.834188336724539,
+   "dias": 12.804218153576388,
    "nota": 86,
    "nova": false
   },
@@ -424,125 +526,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 15.750855003391205,
-   "nota": 82,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "05193057000178-1-000213/2026",
-   "orgao_cnpj": "05193057000178",
-   "orgao_nome": "MUNICIPIO DE PARAGOMINAS",
-   "unidade_nome": "PREFEITURA MUNICIPAL DE PARAGOMINAS",
-   "municipio_nome": "Paragominas",
-   "uf": "PA",
-   "numero_sequencial": "213",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "gestao de documentos",
-    "restauracao de documentos",
-    "gerenciamento eletronico de documentos",
-    "GED"
-   ],
-   "cats": [
-    "digitalizacao",
-    "ged",
-    "guarda"
-   ],
-   "valor": 1983739.3,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "9/2026-00088-SRP",
-   "processo": "31.074/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-14T18:00:00",
-   "encerramento": "2027-01-04T07:59:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços de preparação e digitalização de documentos físicos, com produção de representantes digitais juridicamente qualificados quando aplicável, e na locação de solução tecnológica de Gerenciamento Eletrônico de Documentos – GED, em ambiente web com armazenamento seguro em nuvem, incluindo implantação, parametrização,\nhospedagem, manutenção, atualizações, suporte, treinamento, segurança, backup, restauração, exportação e transição, para atendimento das unidades participantes do Município de Paragominas/PA.",
-   "info": "",
-   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PA/Prefeitura-Municipal-de-Paragominas-1131/RPE-9-2026-00088-SRP-2026-2026-531955",
-   "link_pncp": "https://pncp.gov.br/app/editais/05193057000178/2026/213",
-   "n_itens": 2,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITAL_E_SEUS_ANEXOS_GED.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/1"
-    },
-    {
-     "titulo": "TR_DIGITALIZACAO-GED.pdf",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/2"
-    }
-   ],
-   "dias": 7.750160558946759,
-   "nota": 82,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "04329527000115-1-000028/2026",
-   "orgao_cnpj": "04329527000115",
-   "orgao_nome": "CONSELHO REGIONAL DE EDUCACAO FISICA DA 10 REGIAO",
-   "unidade_nome": "CONSELHO REGIONAL DE EDUCAÇAO FISICA 10A- PB",
-   "municipio_nome": "João Pessoa",
-   "uf": "PB",
-   "numero_sequencial": "28",
-   "ano": "2026",
-   "esfera_nome": "Federal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "digitalizacao de processos",
-    "indexacao",
-    "indexacao de documentos",
-    "gestao documental",
-    "gestao de documentos",
-    "tratamento documental",
-    "organizacao de documentos",
-    "gerenciamento eletronico de documentos",
-    "GED",
-    "classificacao documental",
-    "guarda de documentos",
-    "custodia de documentos"
-   ],
-   "cats": [
-    "digitalizacao",
-    "ged",
-    "guarda",
-    "indexacao",
-    "triagem"
-   ],
-   "valor": 1391634.19,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "27",
-   "processo": "047/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-16T09:00:00",
-   "encerramento": "2027-01-05T08:55:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de solução integrada de gestão documental e gerenciamento eletrônico de documentos (GED), compreendendo serviços de organização, tratamento, digitalização, indexação, transporte, guarda e custódia de documentos, além de licenciamento de software, armazenamento de informações, automatização de processos e apoio tecnológico, para atendimento das necessidades do CREF10/PB, mediante Sistema de Registro de Preços.",
-   "info": "Esclarece-se, para fins da sessão pública de lances e do julgamento, que, embora no SIASG/Compras tenha sido cadastrado apenas o item de GED, o registro das propostas iniciais, a formulação dos lances e a apresentação da proposta final pelo licitante melhor classificado deverão considerar o preço estimado global do objeto, conforme o Termo de Referência. A proposta final, a ser apresentada quando da convocação do licitante melhor classificado, deverá observar as regras previstas no edital e em seus anexos, inclusive quanto ao modelo de composição de custos e preços.",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92775905000272026",
-   "link_pncp": "https://pncp.gov.br/app/editais/04329527000115/2026/28",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "CREF10PB - GED - Edital e anexos.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/1"
-    },
-    {
-     "titulo": "CREF10PB - GED - Edital e anexos 2.zip",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/2"
-    }
-   ],
-   "dias": 8.789049447835648,
+   "dias": 12.720884820243056,
    "nota": 82,
    "nova": false
   },
@@ -618,8 +602,131 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/81531162000158/compras/2026/293/arquivos/5"
     }
    ],
-   "dias": 23.791827225613428,
+   "dias": 20.761857042465277,
    "nota": 82,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "05193057000178-1-000213/2026",
+   "orgao_cnpj": "05193057000178",
+   "orgao_nome": "MUNICIPIO DE PARAGOMINAS",
+   "unidade_nome": "PREFEITURA MUNICIPAL DE PARAGOMINAS",
+   "municipio_nome": "Paragominas",
+   "uf": "PA",
+   "numero_sequencial": "213",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "digitalizacao de documentos",
+    "digitalizacao",
+    "gestao de documentos",
+    "restauracao de documentos",
+    "gerenciamento eletronico de documentos",
+    "GED"
+   ],
+   "cats": [
+    "digitalizacao",
+    "ged",
+    "guarda"
+   ],
+   "valor": 1983739.3,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "9/2026-00088-SRP",
+   "processo": "31.074/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-14T18:00:00",
+   "encerramento": "2027-01-04T07:59:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços de preparação e digitalização de documentos físicos, com produção de representantes digitais juridicamente qualificados quando aplicável, e na locação de solução tecnológica de Gerenciamento Eletrônico de Documentos – GED, em ambiente web com armazenamento seguro em nuvem, incluindo implantação, parametrização,\nhospedagem, manutenção, atualizações, suporte, treinamento, segurança, backup, restauração, exportação e transição, para atendimento das unidades participantes do Município de Paragominas/PA.",
+   "info": "",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/PA/Prefeitura-Municipal-de-Paragominas-1131/RPE-9-2026-00088-SRP-2026-2026-531955",
+   "link_pncp": "https://pncp.gov.br/app/editais/05193057000178/2026/213",
+   "n_itens": 2,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL_E_SEUS_ANEXOS_GED.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/1"
+    },
+    {
+     "titulo": "TR_DIGITALIZACAO-GED.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/2"
+    },
+    {
+     "titulo": "Decisao_Impugnacao_IDEIA_GOOD_-_PE_9-2026-00088-SRP.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05193057000178/compras/2026/213/arquivos/3"
+    }
+   ],
+   "dias": 4.7201903757986114,
+   "nota": 77,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "04329527000115-1-000028/2026",
+   "orgao_cnpj": "04329527000115",
+   "orgao_nome": "CONSELHO REGIONAL DE EDUCACAO FISICA DA 10 REGIAO",
+   "unidade_nome": "CONSELHO REGIONAL DE EDUCAÇAO FISICA 10A- PB",
+   "municipio_nome": "João Pessoa",
+   "uf": "PB",
+   "numero_sequencial": "28",
+   "ano": "2026",
+   "esfera_nome": "Federal",
+   "termos": [
+    "digitalizacao de documentos",
+    "digitalizacao",
+    "digitalizacao de processos",
+    "indexacao",
+    "indexacao de documentos",
+    "gestao documental",
+    "gestao de documentos",
+    "tratamento documental",
+    "organizacao de documentos",
+    "gerenciamento eletronico de documentos",
+    "GED",
+    "classificacao documental",
+    "guarda de documentos",
+    "custodia de documentos"
+   ],
+   "cats": [
+    "digitalizacao",
+    "ged",
+    "guarda",
+    "indexacao",
+    "triagem"
+   ],
+   "valor": 1391634.19,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "27",
+   "processo": "047/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-16T09:00:00",
+   "encerramento": "2027-01-05T08:55:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de solução integrada de gestão documental e gerenciamento eletrônico de documentos (GED), compreendendo serviços de organização, tratamento, digitalização, indexação, transporte, guarda e custódia de documentos, além de licenciamento de software, armazenamento de informações, automatização de processos e apoio tecnológico, para atendimento das necessidades do CREF10/PB, mediante Sistema de Registro de Preços.",
+   "info": "Esclarece-se, para fins da sessão pública de lances e do julgamento, que, embora no SIASG/Compras tenha sido cadastrado apenas o item de GED, o registro das propostas iniciais, a formulação dos lances e a apresentação da proposta final pelo licitante melhor classificado deverão considerar o preço estimado global do objeto, conforme o Termo de Referência. A proposta final, a ser apresentada quando da convocação do licitante melhor classificado, deverá observar as regras previstas no edital e em seus anexos, inclusive quanto ao modelo de composição de custos e preços.",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92775905000272026",
+   "link_pncp": "https://pncp.gov.br/app/editais/04329527000115/2026/28",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "CREF10PB - GED - Edital e anexos.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/1"
+    },
+    {
+     "titulo": "CREF10PB - GED - Edital e anexos 2.zip",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/2"
+    }
+   ],
+   "dias": 5.7590792646875,
+   "nota": 77,
    "nova": false
   },
   {
@@ -676,67 +783,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/2"
     }
    ],
-   "dias": 23.813355003391205,
-   "nota": 72,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "11285282000137-1-000123/2026",
-   "orgao_cnpj": "11285282000137",
-   "orgao_nome": "FUNDACAO ESTATAL DE SAUDE DO PANTANAL",
-   "unidade_nome": "FESP - FUNDAÇÃO ESTATAL DE SAÚDE DO PANTANAL",
-   "municipio_nome": "Coxim",
-   "uf": "MS",
-   "numero_sequencial": "123",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "digitalizacao de prontuarios",
-    "digitalizacao de acervo",
-    "indexacao",
-    "indexacao de documentos",
-    "tratamento documental",
-    "higienizacao documental",
-    "gerenciamento eletronico de documentos",
-    "GED",
-    "OCR",
-    "acervo documental",
-    "guarda de documentos",
-    "arquivo"
-   ],
-   "cats": [
-    "digitalizacao",
-    "indexacao",
-    "ocr"
-   ],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "051",
-   "processo": "123/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-17T23:00:00",
-   "encerramento": "2026-12-28T23:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada na prestação de serviços de digitalização e gerenciamento eletrônico dos prontuários médicos sob a guarda do Serviço de Arquivo Médico e Estatística (SAME) do Hospital Regional de Coxim – FESP, contemplando o acervo físico existente e a demanda documental corrente, incluindo tratamento, digitalização, OCR, indexação, certificação digital, armazenamento, fornecimento de mão de obra, equipamentos, softwares, infraestrutura tecnológica, treinamento, manutenção e",
-   "info": null,
-   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]5zi90__g8_EhI2cQdHVxX5bwuj3iBCJT4lRsgOquh_k3bU/HcIpwT3QEn_nlHqwoJC7Y4765tUs3Ul8dZ5tXS9FBw78uVU92rUCc9TyjjBI=",
-   "link_pncp": "https://pncp.gov.br/app/editais/11285282000137/2026/123",
-   "n_itens": 5,
-   "vol": {
-    "pagina": 1500000,
-    "hora": 100
-   },
-   "arquivos": [
-    {
-     "titulo": "Edital_Servio_Digitalizao",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/11285282000137/compras/2026/123/arquivos/1"
-    }
-   ],
-   "dias": 1.3758550033912036,
+   "dias": 20.783384820243054,
    "nota": 72,
    "nova": false
   },
@@ -798,173 +845,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/2"
     }
    ],
-   "dias": 11.791827225613426,
+   "dias": 8.761857042465278,
    "nota": 70,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "00720532000101-1-000030/2026",
-   "orgao_cnpj": "00720532000101",
-   "orgao_nome": "CONSELHO FEDERAL DE BIOLOGIA",
-   "unidade_nome": "CONSELHO FEDERAL DE BIOLOGIA",
-   "municipio_nome": "Brasília",
-   "uf": "DF",
-   "numero_sequencial": "30",
-   "ano": "2026",
-   "esfera_nome": "Federal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "indexacao",
-    "indexacao de documentos",
-    "conversao digital"
-   ],
-   "cats": [
-    "digitalizacao",
-    "guarda",
-    "indexacao"
-   ],
-   "valor": 145000.0,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "13",
-   "processo": "2026/000418.00-0",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-10T09:00:00",
-   "encerramento": "2026-12-29T08:59:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada para a prestação de serviços de digitalização de documentos, com certificação digital no padrão da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), incluindo a preparação dos documentos físicos para digitalização, a conversão dos documentos para formato digital, o acondicionamento e devolução dos documentos físicos após a digitalização, a inserção de metadados específicos nos documentos digitalizados e o respectivo armazenamento.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38911305000132026",
-   "link_pncp": "https://pncp.gov.br/app/editais/00720532000101/2026/30",
-   "n_itens": 1,
-   "vol": {
-    "pagina": 500000
-   },
-   "arquivos": [
-    {
-     "titulo": "02 - Edital Pregao Eletronico n 13.2026_Digitalizacao de documentos - final.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00720532000101/compras/2026/30/arquivos/1"
-    }
-   ],
-   "dias": 1.7918272256134258,
-   "nota": 70,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "08110991000177-1-000068/2026",
-   "orgao_cnpj": "08110991000177",
-   "orgao_nome": "MUNICIPIO DE GALINHOS",
-   "unidade_nome": "Prefeitura Municipal de Galinhos/RN",
-   "municipio_nome": "Galinhos",
-   "uf": "RN",
-   "numero_sequencial": "68",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "indexacao",
-    "indexacao de documentos",
-    "organizacao de arquivos",
-    "organizacao de documentos",
-    "arquivo"
-   ],
-   "cats": [
-    "digitalizacao",
-    "indexacao"
-   ],
-   "valor": 136431.08,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "24",
-   "processo": "069841324/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-11T08:00:00",
-   "encerramento": "2026-12-30T08:30:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[Portal de Compras Públicas] - OBTENÇÃO DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE SERVIÇO DE DIGITALIZAÇÃO DE DOCUMENTOS COM FORNECIMENTO DE MÃO DE OBRA ESPECIALIZADA PARA OPERACIONALIZAÇÃO, DIGITALIZAÇÃO, INDEXAÇÃO DE DOCUMENTOS DA PREFEITURA MUNICIPAL DE GALINHOS/RN (SEGUNDA CHAMADA)",
-   "info": "",
-   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RN/Prefeitura-Municipal-de-Galinhos-1101/RPE-24-2026-2026-531641",
-   "link_pncp": "https://pncp.gov.br/app/editais/08110991000177/2026/68",
-   "n_itens": 2,
-   "vol": {
-    "pagina": 100000
-   },
-   "mensal": 2202.59,
-   "meses": 12,
-   "arquivos": [
-    {
-     "titulo": "EDITAL_-_PREG_O_024-2026_-_SERVI_O_DE_DIGITALIZA__O__SEGUNDA_CHAMADA_.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08110991000177/compras/2026/68/arquivos/1"
-    }
-   ],
-   "dias": 2.771688336724537,
-   "nota": 70,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "67996852000151-1-000040/2026",
-   "orgao_cnpj": "67996852000151",
-   "orgao_nome": "CONSORCIO NACIONAL DE INTEGRACAO FEDERATIVA - CNIF",
-   "unidade_nome": "CONSÓRCIO NACIONAL DE INTEGRAÇÃO FEDERATIVA ",
-   "municipio_nome": "Brasília",
-   "uf": "DF",
-   "numero_sequencial": "40",
-   "ano": "2026",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "digitalizacao de acervo",
-    "indexacao",
-    "indexacao de documentos",
-    "gestao documental",
-    "gestao arquivistica",
-    "gestao de documentos",
-    "tratamento documental",
-    "tratamento arquivistico",
-    "GED",
-    "acervo documental",
-    "arquivistica"
-   ],
-   "cats": [
-    "digitalizacao",
-    "ged",
-    "indexacao",
-    "triagem"
-   ],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "00007326",
-   "processo": "00007326",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-15T22:00:00",
-   "encerramento": "2026-12-31T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Registro de preços para futura e eventual contratação de empresa especializada na execução de solução integrada de gestão documental, tratamento arquivístico, digitalização, indexação, gestão de acervo digital e Gestão Eletrônica de Documentos (GED), conforme as condições e especificações do Termo de Referência, para atendimento às demandas do Consórcio Nacional de Integração Federativa - CNIF e de seus entes filiados, pelo período de 12 (doze) meses.",
-   "info": "",
-   "link_origem": "HTTPS://CNIF.LICITAPP.COM.BR/",
-   "link_pncp": "https://pncp.gov.br/app/editais/67996852000151/2026/40",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "07_Edital_e_Anexos_Final_assinado.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/1"
-    },
-    {
-     "titulo": "08_Termo_de_Referencia_e_Anexos_assinado.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/2"
-    }
-   ],
-   "dias": 3.750855003391204,
-   "nota": 67,
    "nova": false
   },
   {
@@ -1082,9 +964,39 @@
      "titulo": "MANIFESTACAO_TECNICA_ESCLARECIMENTO_MSANDERS_PE60-2026_assinado.pdf",
      "tipo": "Outros Documentos",
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/16"
+    },
+    {
+     "titulo": "RESPOSTA__AO_PEDIDO_DE__IMPUGNA__O_-_IDEIA_GOOD_SOLU__ES_PARA_INTERNET_LTDA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/17"
+    },
+    {
+     "titulo": "MANIFESTACAO_TECNICA_IMPUGNACAO_EVOLVY_PE60-2026_assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/18"
+    },
+    {
+     "titulo": "MANIFESTACAO_TECNICA_IMPUGNACAO_IDEIA_GOOD_22-12_PE60-2026_assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/19"
+    },
+    {
+     "titulo": "PARECER_JUR_DICO_N_476_de_26_impugna__o_assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/20"
+    },
+    {
+     "titulo": "PARECER_JUR_DICO_N_477_de_26_impugna__o_de_Edital_assinado.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/21"
+    },
+    {
+     "titulo": "ERRATA_01_PE60-2026..pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/22"
     }
    ],
-   "dias": 15.959188336724539,
+   "dias": 12.929218153576388,
    "nota": 66,
    "nova": false
   },
@@ -1131,7 +1043,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/38515573000120/compras/2026/196/arquivos/1"
     }
    ],
-   "dias": 18.959188336724537,
+   "dias": 15.929218153576388,
    "nota": 66,
    "nova": false
   },
@@ -1228,7 +1140,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/12"
     }
    ],
-   "dias": 14.792521670057871,
+   "dias": 11.762551486909723,
    "nota": 66,
    "nova": false
   },
@@ -1278,7 +1190,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1"
     }
    ],
-   "dias": 11.85502167005787,
+   "dias": 8.825051486909723,
    "nota": 64,
    "nova": false
   },
@@ -1320,7 +1232,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13825492000104/compras/2027/1/arquivos/1"
     }
    ],
-   "dias": 10.79252167005787,
+   "dias": 7.7625514869097225,
    "nota": 64,
    "nova": false
   },
@@ -1369,9 +1281,162 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1"
     }
    ],
-   "dias": 109.16752167005787,
+   "dias": 106.13755148690971,
    "nota": 62,
    "nova": false
+  },
+  {
+   "numero_controle_pncp": "00001727000193-1-000033/2026",
+   "orgao_cnpj": "00001727000193",
+   "orgao_nome": "GOIANIA CAMARA MUNICIPAL DE GOIANIA",
+   "unidade_nome": "CÂMARA MUNICIPAL DE GOIÂNIA/GO",
+   "municipio_nome": "Goiânia",
+   "uf": "GO",
+   "numero_sequencial": "33",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "gestao de documentos",
+    "organizacao de arquivos",
+    "organizacao de acervo",
+    "organizacao de documentos",
+    "guarda de documentos",
+    "guarda externa",
+    "arquivo"
+   ],
+   "cats": [
+    "guarda"
+   ],
+   "valor": 533470.78,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "2",
+   "processo": "00000.003036.2026-92",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-30T08:00:00",
+   "encerramento": "2027-01-14T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de serviços de Empresa Especializada para prestar à Câmara Municipal de Goiânia - CMG os serviços de GUARDA EXTERNA, COLETA, TRANSPORTE, ARMAZENAGEM, MOVIMENTAÇÃO E GESTÃO DE DOCUMENTOS FÍSICOS pertencentes à CMG, compreendendo a migração e organização do acervo atualmente sob guarda terceirizada, implantação e manutenção dos registros em sistema informatizado, a guarda e a preservação das caixas padrão de arquivo - CPA, bem como os serviços de consulta, movimentação e entrega de documentos, conforme condições, quantidades e exigências estabelecidas neste Edital e seus Anexos.",
+   "info": "",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92672605000022026",
+   "link_pncp": "https://pncp.gov.br/app/editais/00001727000193/2026/33",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Edital Pregao Eletronico n 90015 26 e Anexos.rar",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00001727000193/compras/2026/33/arquivos/1"
+    }
+   ],
+   "dias": 14.762551486909722,
+   "nota": 62,
+   "nova": true
+  },
+  {
+   "numero_controle_pncp": "67996852000151-1-000040/2026",
+   "orgao_cnpj": "67996852000151",
+   "orgao_nome": "CONSORCIO NACIONAL DE INTEGRACAO FEDERATIVA - CNIF",
+   "unidade_nome": "CONSÓRCIO NACIONAL DE INTEGRAÇÃO FEDERATIVA ",
+   "municipio_nome": "Brasília",
+   "uf": "DF",
+   "numero_sequencial": "40",
+   "ano": "2026",
+   "esfera_nome": "Não se aplica",
+   "termos": [
+    "digitalizacao de documentos",
+    "digitalizacao",
+    "digitalizacao de acervo",
+    "indexacao",
+    "indexacao de documentos",
+    "gestao documental",
+    "gestao arquivistica",
+    "gestao de documentos",
+    "tratamento documental",
+    "tratamento arquivistico",
+    "GED",
+    "acervo documental",
+    "arquivistica"
+   ],
+   "cats": [
+    "digitalizacao",
+    "ged",
+    "indexacao",
+    "triagem"
+   ],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "00007326",
+   "processo": "00007326",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-15T22:00:00",
+   "encerramento": "2026-12-31T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Registro de preços para futura e eventual contratação de empresa especializada na execução de solução integrada de gestão documental, tratamento arquivístico, digitalização, indexação, gestão de acervo digital e Gestão Eletrônica de Documentos (GED), conforme as condições e especificações do Termo de Referência, para atendimento às demandas do Consórcio Nacional de Integração Federativa - CNIF e de seus entes filiados, pelo período de 12 (doze) meses.",
+   "info": "",
+   "link_origem": "HTTPS://CNIF.LICITAPP.COM.BR/",
+   "link_pncp": "https://pncp.gov.br/app/editais/67996852000151/2026/40",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "07_Edital_e_Anexos_Final_assinado.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/1"
+    },
+    {
+     "titulo": "08_Termo_de_Referencia_e_Anexos_assinado.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/67996852000151/compras/2026/40/arquivos/2"
+    }
+   ],
+   "dias": 0.7208848202430556,
+   "nota": 62,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "68326016000122-1-000028/2026",
+   "orgao_cnpj": "68326016000122",
+   "orgao_nome": "CAMARA MUNICIPAL DE SAO JOAQUIM DA BARRA",
+   "unidade_nome": "CAMARA MUNICIPAL DE SAO JOAQUIM DA BARRA",
+   "municipio_nome": "São Joaquim da Barra",
+   "uf": "SP",
+   "numero_sequencial": "28",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "gestao de documentos"
+   ],
+   "cats": [
+    "digitalizacao",
+    "guarda"
+   ],
+   "valor": 100552.63,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "004",
+   "processo": "0039/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-28T17:00:00",
+   "encerramento": "2027-01-19T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "CONTRATAÇÃO DE EMPRESA PARA LOCAÇÃO DE SOFTWARE PARA DESMATERIALIZAÇÃO DE DOCUMENTOS FÍSICOS; SISTEMA INTEGRADO PARA PROCESSO LEGISLATIVO ELETRÔNICO E DIGITAL EM PLATAFORMA WEB, SERVIÇOS DE MANUTENÇÃO CORRETIVA, EVOLUTIVA E ADAPTATIVA PARA ATENDER AS NECESSIDADES DE CONTROLE DAS FUNÇÕES DA CASA LEGISLATIVA, CONTROLE DE PORTAL ELETRÔNICO QUE POSSUA INTEGRAÇÃO COM AS INFORMAÇÕES DO SISTEMA E QUE DISPONIBILIZE FERRAMENTA QUE POSSIBILITE A LEITURA EM LIBRAS E VERSÃO PARA DEFICIENTES VISUAIS COM ÁUDI",
+   "info": null,
+   "link_origem": "https://bllcompras.com/Process/ProcessView?param1=[gkz]yGfCDavpf7x/3NzBL17RfgTZ_Viy4sGKZbc4yCcDJhhxKxWt7amFlrgtLLxo_zDseG7dRYaS8qJjJXexh8D8pa_Ai6nzsii4KmH/bOH9N04=",
+   "link_pncp": "https://pncp.gov.br/app/editais/68326016000122/2026/28",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "REPUBLICAO__PREGO_ELETRNICO_0042026CONT_DE_EMPRESA_PARA_LOCAO_DE_SOFTWARE",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/68326016000122/compras/2026/28/arquivos/1"
+    }
+   ],
+   "dias": 19.720884820243054,
+   "nota": 56,
+   "nova": true
   },
   {
    "numero_controle_pncp": "04293700000172-1-000303/2026",
@@ -1411,54 +1476,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04293700000172/compras/2026/303/arquivos/1"
     }
    ],
-   "dias": 9.79252167005787,
-   "nota": 60,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "18677591000100-1-000617/2026",
-   "orgao_cnpj": "18677591000100",
-   "orgao_nome": "MUNICIPIO DE EXTREMA",
-   "unidade_nome": "Unidade Única",
-   "municipio_nome": "Extrema",
-   "uf": "MG",
-   "numero_sequencial": "617",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "gestao documental",
-    "gestao de documentos",
-    "GED",
-    "acervo documental"
-   ],
-   "cats": [
-    "ged",
-    "triagem"
-   ],
-   "valor": 3633773.37,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "000151",
-   "processo": "000506/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-09T16:30:00",
-   "encerramento": "2026-12-29T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO INTEGRADA PARA GESTÃO ELETRÔNICA DE DOCUMENTOS, PROCESSOS ADMINISTRATIVOS, PROTOCOLOS, COMUNICAÇÃO INTERNA E ATENDIMENTO AO CIDADÃO, DISPONIBILIZADA EM AMBIENTE SOFTWARE AS A SERVICE SAAS, CONTEMPLANDO LICENCIAMENTO DE USO PARA QUANTIDADE ESTIMADA DE ATÉ 2.000 (DOIS MIL) USUÁRIOS INTERNOS, COM ATIVAÇÃO GRADATIVA CONFORME A NECESSIDADE DA ADMINISTRAÇÃO, ACESSO AOS USUÁRIOS EXTERNOS AOS SERVIÇOS DIGITAIS DISPONIBILIZADOS, HOSPEDAGEM EM NUVEM, CAPACIDADE DE ARMAZENAMENTO COMPATÍVEL COM O ACERVO DOCUMENTAL E SEU CRESCIMENTO DURANTE A VIGÊNCIA, IMPLANTAÇÃO, CONFIGURAÇÃO, PARAMETRIZAÇÃO, IMPORTAÇÃO E MIGRAÇÃO DO ACERVO DOCUMENTAL DIGITAL, INTEGRAÇÕES, TREINAMENTO, SUPORTE TÉCNICO, ATUALIZAÇÕES, MANUTENÇÃO E DEMAIS SERVIÇOS NECESSÁRIOS AO PLENO FUNCIONAMENTO DA SOLUÇÃO.",
-   "info": "",
-   "link_origem": "https://app2.ammlicita.org.br/pesquisa/121712",
-   "link_pncp": "https://pncp.gov.br/app/editais/18677591000100/2026/617",
-   "n_itens": 5,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITALPREELETR00001512026_PROC0005062026.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18677591000100/compras/2026/617/arquivos/1"
-    }
-   ],
-   "dias": 1.7925216700578703,
-   "nota": 58,
+   "dias": 6.7625514869097225,
+   "nota": 55,
    "nova": false
   },
   {
@@ -1501,336 +1520,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76339688000109/compras/2026/199/arquivos/1"
     }
    ],
-   "dias": 25.000855003391205,
+   "dias": 21.970884820243054,
    "nota": 52,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "01612528000184-1-000077/2026",
-   "orgao_cnpj": "01612528000184",
-   "orgao_nome": "MUNICIPIO DE BANDEIRANTE",
-   "unidade_nome": "MUNICÍPIO DE BANDEIRANTE",
-   "municipio_nome": "Bandeirante",
-   "uf": "SC",
-   "numero_sequencial": "77",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "gestao de documentos"
-   ],
-   "cats": [
-    "ged"
-   ],
-   "valor": 32820.27,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "PE 38",
-   "processo": "83/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-11T09:00:00",
-   "encerramento": "2026-12-29T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO DE PLATAFORMA INFORMATIZADA DE GESTÃO ELETRÔNICA DE DOCUMENTOS E PROCESSOS ADMINISTRATIVOS DIGITAIS, EM AMBIENTE WEB, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS), INCLUINDO IMPLANTAÇÃO, CONFIGURAÇÃO, TREINAMENTO, HOSPEDAGEM, MANUTENÇÃO, ATUALIZAÇÕES, SUPORTE TÉCNICO E MIGRAÇÃO DE PROTOCOLOS HISTÓRICOS, PARA ATENDIMENTO DAS NECESSIDADES DO MUNICÍPIO DE BANDEIRANTE/SC",
-   "info": "",
-   "link_origem": "",
-   "link_pncp": "https://pncp.gov.br/app/editais/01612528000184/2026/77",
-   "n_itens": 2,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "DFD",
-     "tipo": "Documento de Formalização da Demanda - DFD",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/1"
-    },
-    {
-     "titulo": "EDITAL PL 832026 PE 382026  PLATAFORMA DIGIT",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/2"
-    },
-    {
-     "titulo": "Contrato ou aditivo ao contrato",
-     "tipo": "Minuta do Contrato",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/3"
-    },
-    {
-     "titulo": "Autorizacao de Abertura de Processo",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/4"
-    },
-    {
-     "titulo": "ETP",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01612528000184/compras/2026/77/arquivos/5"
-    }
-   ],
-   "dias": 1.7508550033912036,
-   "nota": 42,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "00509018000113-1-002764/2026",
-   "orgao_cnpj": "00509018000113",
-   "orgao_nome": "TRIBUNAL SUPERIOR ELEITORAL",
-   "unidade_nome": "TRIBUNAL REGIONAL ELEITORAL DO PARA",
-   "municipio_nome": "Belém",
-   "uf": "PA",
-   "numero_sequencial": "2764",
-   "ano": "2026",
-   "esfera_nome": "Federal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "arquivo"
-   ],
-   "cats": [
-    "digitalizacao"
-   ],
-   "valor": 62052.01,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "201",
-   "processo": "0004573-36.2026.6.14.8000",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-23T08:00:00",
-   "encerramento": "2026-12-29T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Prestação de serviços de digitalização, virtualização e desenvolvimento de experiência virtual interativa do Centro Cultural do Tribunal Regional Eleitoral do Pará (TRE-PA), compreendendo a captação e o tratamento de imagens panorâmicas em 360º dos ambientes previamente definidos pela Administração, o desenvolvimento e a configuração de ambiente virtual navegável, a inserção de pontos de interação com conteúdos históricos, culturais e institucionais.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=07000406002012026",
-   "link_pncp": "https://pncp.gov.br/app/editais/00509018000113/2026/2764",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "DEL_201_2026 - Aviso e anexos.zip",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509018000113/compras/2026/2764/arquivos/1"
-    },
-    {
-     "titulo": "DEL_201_2026 - Ato.pdf",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00509018000113/compras/2026/2764/arquivos/2"
-    }
-   ],
-   "dias": 1.7508550033912036,
-   "nota": 50,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "28715986000103-1-000028/2026",
-   "orgao_cnpj": "28715986000103",
-   "orgao_nome": "CONSORCIO INTERMUNICIPAL DO VALE DO SAO FRANCISCO - CONIVALES",
-   "unidade_nome": "CONSORCIO INTERMUNICIPAL DO VALE DO SAO FRANCISCO - CONIVALES",
-   "municipio_nome": "Amparo do São Francisco",
-   "uf": "SE",
-   "numero_sequencial": "28",
-   "ano": "2026",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "gestao documental"
-   ],
-   "cats": [
-    "triagem"
-   ],
-   "valor": 29400.0,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "10.2026",
-   "processo": "01.18.11.2026",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-23T08:00:00",
-   "encerramento": "2026-12-29T18:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada na disponibilização de plataforma integrada de gestão documental, protocolo e tramitação eletrônica de processos administrativos, em ambiente web, na modalidade de software como serviço (SaaS), incluindo implantação, parametrização, capacitação, hospedagem, manutenção, atualizações e suporte técnico, para atendimento das necessidades institucionais do CONIVALES.",
-   "info": null,
-   "link_origem": "https://bnccompras.com/Process/ProcessView?param1=[gkz]OTdbbJM1Ndgo5bNkJe4nIbz4GxBebJB8AYXhVBfsCHvC5JkOIm6CO6wWtS9KiIA/2o1suXkEJXFYZ9oTY9zhaZ5aevunWaBA0z9ljU4hwnA=",
-   "link_pncp": "https://pncp.gov.br/app/editais/28715986000103/2026/28",
-   "n_itens": 1,
-   "vol": {},
-   "mensal": 2450.0,
-   "meses": 12,
-   "arquivos": [
-    {
-     "titulo": "AVISO_CONTRATAO_DIRETA_N_10.2026",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28715986000103/compras/2026/28/arquivos/1"
-    },
-    {
-     "titulo": "ANEXO_I__TERMO_DE_REFERNCIA",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28715986000103/compras/2026/28/arquivos/2"
-    },
-    {
-     "titulo": "ANEXO_II__MINUTA_DO_CONTRATO",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/28715986000103/compras/2026/28/arquivos/3"
-    }
-   ],
-   "dias": 2.1675216700578703,
-   "nota": 44,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "17309790000194-1-000212/2026",
-   "orgao_cnpj": "17309790000194",
-   "orgao_nome": "DEPARTAMENTO DE EDIFICACOES E ESTRADAS DE RODAGEM DO ESTADO DE MINAS GERAIS - DER-MG",
-   "unidade_nome": "DER/DF/GLA",
-   "municipio_nome": "Belo Horizonte",
-   "uf": "MG",
-   "numero_sequencial": "212",
-   "ano": "2026",
-   "esfera_nome": "Estadual",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao"
-   ],
-   "cats": [
-    "digitalizacao"
-   ],
-   "valor": 21830.21,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "65",
-   "processo": "2301403 000065/2026",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-21T15:34:58",
-   "encerramento": "2026-12-28T08:00:34",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Scanner de Mesa com Alimentador Automático de Documentos (ADF) e digitalização duplex.",
-   "info": null,
-   "link_origem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/65/2301403",
-   "link_pncp": "https://pncp.gov.br/app/editais/17309790000194/2026/212",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Aviso de Contratação Direta",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/17309790000194/compras/2026/212/arquivos/1"
-    }
-   ],
-   "dias": 0.7512485219097222,
-   "nota": 50,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "37115375000700-1-000074/2026",
-   "orgao_cnpj": "37115375000700",
-   "orgao_nome": "MINISTERIO DO MEIO AMBIENTE",
-   "unidade_nome": "INSTITUTO DE PESQUISAS JARDIM BOTÂNICO DO RJ",
-   "municipio_nome": "Rio de Janeiro",
-   "uf": "RJ",
-   "numero_sequencial": "74",
-   "ano": "2026",
-   "esfera_nome": "Federal",
-   "termos": [
-    "higienizacao documental",
-    "acervo documental"
-   ],
-   "cats": [],
-   "valor": 16738.33,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "207",
-   "processo": "02011.001706/2026-32",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-23T08:00:00",
-   "encerramento": "2026-12-30T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Aquisição de mesa higienizadora de documentos destinada à higienização mecânica de acervos documentais em suporte papel.",
-   "info": "Conforme condições e exigências estabelecidas no TR 118 e ETP 70 anexos.",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=44302006002072026",
-   "link_pncp": "https://pncp.gov.br/app/editais/37115375000700/2026/74",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "TR 118-2026 - SEDOC.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/1"
-    },
-    {
-     "titulo": "ETP 70-2026 - SEDOC.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/2"
-    },
-    {
-     "titulo": "Autorizacao de dispensa de licitacao p 1706-2026-32.pdf",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/3"
-    },
-    {
-     "titulo": "Aviso de Contratacao 27_2026.pdf",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/37115375000700/compras/2026/74/arquivos/4"
-    }
-   ],
-   "dias": 2.750855003391204,
-   "nota": 36,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "09773169000159-1-000152/2026",
-   "orgao_cnpj": "09773169000159",
-   "orgao_nome": "FUNDACAO JOAQUIM NABUCO FUNDAJ",
-   "unidade_nome": "FUNDACAO JOAQUIM NABUCO / MEC / PE",
-   "municipio_nome": "Recife",
-   "uf": "PE",
-   "numero_sequencial": "152",
-   "ano": "2026",
-   "esfera_nome": "Federal",
-   "termos": [
-    "digitalizacao",
-    "digitalizacao de processos",
-    "digitalizacao de acervo"
-   ],
-   "cats": [
-    "digitalizacao"
-   ],
-   "valor": 7183.26,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "165",
-   "processo": "23130.002189/2026-32",
-   "modalidade": "Dispensa",
-   "srp": false,
-   "abertura": "2026-12-23T13:00:00",
-   "encerramento": "2026-12-29T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Aquisição de 02 (duas) unidades de scanners de mesa, com capacidade de digitalização em formato A3, destinados à realização dos processos de digitalização dos acervos iconográficos, musicográficos e textuais da Fundação Joaquim Nabuco.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=34400206001652026",
-   "link_pncp": "https://pncp.gov.br/app/editais/09773169000159/2026/152",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Estudo Tecnico Preliminar.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/1"
-    },
-    {
-     "titulo": "Mapa de Riscos.pdf",
-     "tipo": "Mapa de Riscos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/2"
-    },
-    {
-     "titulo": "Termo de Referencia.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/3"
-    },
-    {
-     "titulo": "Aviso de Contratacao Direta 165-26.pdf",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/4"
-    },
-    {
-     "titulo": "Autorizacao.pdf",
-     "tipo": "Ato que autoriza a Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09773169000159/compras/2026/152/arquivos/5"
-    }
-   ],
-   "dias": 1.7508550033912036,
-   "nota": 50,
    "nova": false
   }
  ]
