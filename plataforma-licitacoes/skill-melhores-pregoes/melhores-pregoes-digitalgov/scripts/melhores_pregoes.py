@@ -171,6 +171,9 @@ def avaliar(x, agora, urgencia=True):
     m = R.NAO_E_NOSSO.search(obj) or OUTROS_FORA.search(obj) or (generico and OUTROS_FORA.search(" ".join(n(i[2]) for i in (x.get("it") or [])[:30])))
     if m and not FORTES2.search(obj):
         return fora("fora do ramo")
+    # no Portal de Compras Publicas (muito no RS) "UST" e so "unidade de servico": banco, cacamba, leiloeiro... nao e TI
+    if re.search(r"instituic\w* financeir|servicos? bancari|cooperativas? de credito|cacambas?|leiloeir", obj) and not FORTES2.search(obj):
+        return fora("não é da nossa linha")
     us0 = [n(i[1]) for i in its]
     # UST/PF só conta com contexto de TI: há prefeituras que chamam qualquer serviço (pneu, maquiagem, colheita) de "UST"
     ctx_ti = re.search(r"tecnolog|sistema|software|informat|\bti\b|\btic\b|suporte tecnico|desenvolviment|dados|digitaliz|document|nuvem|servidor|seguranca da informacao|\bredes?\b|por demanda", t + " " + obj)
