@@ -1,23 +1,23 @@
 {
- "verificado_em": "2026-12-31T14:55",
+ "verificado_em": "2027-01-01T15:15",
  "termos": {
-  "digitalizacao de documentos": 89,
-  "digitalizacao": 171,
-  "digitalizacao de processos": 97,
+  "digitalizacao de documentos": 88,
+  "digitalizacao": 170,
+  "digitalizacao de processos": 96,
   "digitalizacao de prontuarios": 7,
   "digitalizacao de acervo": 10,
   "indexacao": 28,
   "indexacao de documentos": 15,
-  "gestao documental": 27,
+  "gestao documental": 26,
   "gestao arquivistica": 6,
-  "gestao de documentos": 157,
+  "gestao de documentos": 153,
   "tratamento documental": 15,
   "tratamento arquivistico": 4,
-  "organizacao de arquivos": 177,
+  "organizacao de arquivos": 174,
   "organizacao de acervo": 27,
-  "organizacao de documentos": 240,
+  "organizacao de documentos": 232,
   "higienizacao documental": 10,
-  "restauracao de documentos": 33,
+  "restauracao de documentos": 31,
   "gerenciamento eletronico de documentos": 105,
   "GED": 21,
   "OCR": 65,
@@ -26,24 +26,24 @@
   "massa documental": 3,
   "preservacao digital": 59,
   "repositorio arquivistico": 0,
-  "guarda de documentos": 93,
+  "guarda de documentos": 92,
   "custodia de documentos": 4,
-  "guarda externa": 203,
+  "guarda externa": 202,
   "microfilmagem": 2,
   "conversao digital": 63,
   "captura de documentos": 39,
-  "escaneamento": 32,
-  "avaliacao documental": 9,
-  "tabela de temporalidade": 3,
-  "eliminacao de documentos": 26,
+  "escaneamento": 29,
+  "avaliacao documental": 8,
+  "tabela de temporalidade": 2,
+  "eliminacao de documentos": 25,
   "arquivistica": 8,
-  "arquivo": 504
+  "arquivo": 498
  },
- "examinados": 1208,
+ "examinados": 1191,
  "triados": 25,
  "abertas": 21,
  "soma_estimada": 27370843.31,
- "novas": 1,
+ "novas": 0,
  "urgentes": 0,
  "licitacoes": [
   {
@@ -101,7 +101,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/95422986000102/compras/2026/340/arquivos/1"
     }
    ],
-   "dias": 10.753144258333332,
+   "dias": 9.738940593206019,
    "nota": 96,
    "nova": false
   },
@@ -150,7 +150,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/2"
     }
    ],
-   "dias": 19.753283147222223,
+   "dias": 18.73907948209491,
    "nota": 86,
    "nova": false
   },
@@ -252,7 +252,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/8"
     }
    ],
-   "dias": 11.794810925,
+   "dias": 10.780607259872685,
    "nota": 86,
    "nova": false
   },
@@ -314,7 +314,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09485046000112/compras/2026/22/arquivos/1"
     }
    ],
-   "dias": 10.711477591666666,
+   "dias": 9.697273926539353,
    "nota": 86,
    "nova": false
   },
@@ -406,7 +406,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03979572000152/compras/2026/37/arquivos/10"
     }
    ],
-   "dias": 11.794810925,
+   "dias": 10.780607259872685,
    "nota": 86,
    "nova": false
   },
@@ -526,7 +526,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/12"
     }
    ],
-   "dias": 11.711477591666666,
+   "dias": 10.697273926539353,
    "nota": 82,
    "nova": false
   },
@@ -602,7 +602,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/81531162000158/compras/2026/293/arquivos/5"
     }
    ],
-   "dias": 19.752449813888887,
+   "dias": 18.738246148761576,
    "nota": 82,
    "nova": false
   },
@@ -666,7 +666,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/2"
     }
    ],
-   "dias": 4.749672036111112,
+   "dias": 3.7354683709837966,
    "nota": 77,
    "nova": false
   },
@@ -724,70 +724,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/2"
     }
    ],
-   "dias": 19.773977591666664,
+   "dias": 18.759773926539353,
    "nota": 72,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "03184066000177-1-000129/2026",
-   "orgao_cnpj": "03184066000177",
-   "orgao_nome": "MUNICIPIO DE AGUA CLARA",
-   "unidade_nome": "Prefeitura Municipal de Água Clara - MS",
-   "municipio_nome": "Água Clara",
-   "uf": "MS",
-   "numero_sequencial": "129",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "digitalizacao de documentos",
-    "digitalizacao",
-    "digitalizacao de acervo",
-    "indexacao",
-    "indexacao de documentos",
-    "gestao documental",
-    "gestao de documentos",
-    "organizacao de arquivos",
-    "organizacao de acervo",
-    "organizacao de documentos",
-    "GED",
-    "OCR",
-    "acervo documental",
-    "arquivo"
-   ],
-   "cats": [
-    "digitalizacao",
-    "ged",
-    "triagem"
-   ],
-   "valor": 411974.56,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "061",
-   "processo": "197/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-14T08:00:00",
-   "encerramento": "2027-01-08T08:59:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO, SOB MODELO DE LOCAÇÃO, DE SOLUÇÃO WEB DE GESTÃO ELETRÔNICA DE DOCUMENTOS - GED DESTINADA À DIGITALIZAÇÃO, ORGANIZAÇÃO, ARMAZENAMENTO, PESQUISA, CONSULTA E EXPORTAÇÃO DO ACERVO DOCUMENTAL ARQUIVADO, INCLUINDO IMPLANTAÇÃO, PARAMETRIZAÇÃO, CONFIGURAÇÃO, TESTES, TREINAMENTO, OPERAÇÃO ASSISTIDA, SUPORTE TÉCNICO, MANUTENÇÃO, ATUALIZAÇÕES E BACKUP, BEM COMO A DISPONIBILIZAÇÃO DE 02 (DUAS) ILHAS COMPLETAS DE DIGITALIZAÇÃO, COM EQUIPAMENTOS EM C",
-   "info": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO, SOB MODELO DE LOCAÇÃO, DE SOLUÇÃO WEB DE GESTÃO ELETRÔNICA DE DOCUMENTOS - GED DESTINADA À DIGITALIZAÇÃO, ORGANIZAÇÃO, ARMAZENAMENTO, PESQUISA, CONSULTA E EXPORTAÇÃO DO ACERVO DOCUMENTAL ARQUIVADO, INCLUINDO IMPLANTAÇÃO, PARAMETRIZAÇÃO, CONFIGURAÇÃO, TESTES, TREINAMENTO, OPERAÇÃO ASSISTIDA, SUPORTE TÉCNICO, MANUTENÇÃO, ATUALIZAÇÕES E BACKUP, BEM COMO A DISPONIBILIZAÇÃO DE 02 (DUAS) ILHAS COMPLETAS DE DIGITALIZAÇÃO, COM EQUIPAMENTOS EM C",
-   "link_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50392",
-   "link_pncp": "https://pncp.gov.br/app/editais/03184066000177/2026/129",
-   "n_itens": 3,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Capa-Licitacao",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/1"
-    },
-    {
-     "titulo": "EDITAL---DIGITALIZACAO.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/2"
-    }
-   ],
-   "dias": 7.752449813888888,
-   "nota": 70,
    "nova": false
   },
   {
@@ -937,7 +875,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/22"
     }
    ],
-   "dias": 11.919810925,
+   "dias": 10.905607259872685,
    "nota": 66,
    "nova": false
   },
@@ -984,7 +922,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/38515573000120/compras/2026/196/arquivos/1"
     }
    ],
-   "dias": 14.919810925,
+   "dias": 13.905607259872685,
    "nota": 66,
    "nova": false
   },
@@ -1081,58 +1019,70 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/12"
     }
    ],
-   "dias": 10.753144258333332,
+   "dias": 9.738940593206019,
    "nota": 66,
    "nova": false
   },
   {
-   "numero_controle_pncp": "07954480000179-1-028159/2026",
-   "orgao_cnpj": "07954480000179",
-   "orgao_nome": "ESTADO DO CEARA",
-   "unidade_nome": "GOVERNO DO ESTADO DO CEARÁ",
-   "municipio_nome": "Fortaleza",
-   "uf": "CE",
-   "numero_sequencial": "28159",
+   "numero_controle_pncp": "03184066000177-1-000129/2026",
+   "orgao_cnpj": "03184066000177",
+   "orgao_nome": "MUNICIPIO DE AGUA CLARA",
+   "unidade_nome": "Prefeitura Municipal de Água Clara - MS",
+   "municipio_nome": "Água Clara",
+   "uf": "MS",
+   "numero_sequencial": "129",
    "ano": "2026",
-   "esfera_nome": "Estadual",
+   "esfera_nome": "Municipal",
    "termos": [
+    "digitalizacao de documentos",
+    "digitalizacao",
+    "digitalizacao de acervo",
     "indexacao",
+    "indexacao de documentos",
     "gestao documental",
-    "gestao arquivistica",
-    "tratamento documental",
-    "tratamento arquivistico",
+    "gestao de documentos",
+    "organizacao de arquivos",
     "organizacao de acervo",
-    "higienizacao documental",
+    "organizacao de documentos",
+    "GED",
+    "OCR",
     "acervo documental",
-    "arquivistica"
+    "arquivo"
    ],
    "cats": [
+    "digitalizacao",
+    "ged",
     "triagem"
    ],
-   "valor": 270700.0,
+   "valor": 411974.56,
    "sigiloso": "Compra sem sigilo",
-   "numero": "1536",
-   "processo": "10061.031755/2026-32",
+   "numero": "061",
+   "processo": "197/2026",
    "modalidade": "Pregão - Eletrônico",
    "srp": false,
-   "abertura": "2026-12-22T08:00:00",
-   "encerramento": "2027-01-08T10:30:00",
+   "abertura": "2026-12-14T08:00:00",
+   "encerramento": "2027-01-08T08:59:00",
    "situacao": "Divulgada no PNCP",
-   "objeto": "O objeto da licitação é a prestação dos serviços de Gestão Documental e Arquivística, nas \ncondições estabelecidas neste edital e seus anexos.",
-   "info": "Havendo divergências entre as especificações do Edital e seus anexos e as do sistema, prevalecerão as do Edital em todas as suas cláusulas.",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=94300105015362026",
-   "link_pncp": "https://pncp.gov.br/app/editais/07954480000179/2026/28159",
-   "n_itens": 2,
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO, SOB MODELO DE LOCAÇÃO, DE SOLUÇÃO WEB DE GESTÃO ELETRÔNICA DE DOCUMENTOS - GED DESTINADA À DIGITALIZAÇÃO, ORGANIZAÇÃO, ARMAZENAMENTO, PESQUISA, CONSULTA E EXPORTAÇÃO DO ACERVO DOCUMENTAL ARQUIVADO, INCLUINDO IMPLANTAÇÃO, PARAMETRIZAÇÃO, CONFIGURAÇÃO, TESTES, TREINAMENTO, OPERAÇÃO ASSISTIDA, SUPORTE TÉCNICO, MANUTENÇÃO, ATUALIZAÇÕES E BACKUP, BEM COMO A DISPONIBILIZAÇÃO DE 02 (DUAS) ILHAS COMPLETAS DE DIGITALIZAÇÃO, COM EQUIPAMENTOS EM C",
+   "info": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO, SOB MODELO DE LOCAÇÃO, DE SOLUÇÃO WEB DE GESTÃO ELETRÔNICA DE DOCUMENTOS - GED DESTINADA À DIGITALIZAÇÃO, ORGANIZAÇÃO, ARMAZENAMENTO, PESQUISA, CONSULTA E EXPORTAÇÃO DO ACERVO DOCUMENTAL ARQUIVADO, INCLUINDO IMPLANTAÇÃO, PARAMETRIZAÇÃO, CONFIGURAÇÃO, TESTES, TREINAMENTO, OPERAÇÃO ASSISTIDA, SUPORTE TÉCNICO, MANUTENÇÃO, ATUALIZAÇÕES E BACKUP, BEM COMO A DISPONIBILIZAÇÃO DE 02 (DUAS) ILHAS COMPLETAS DE DIGITALIZAÇÃO, COM EQUIPAMENTOS EM C",
+   "link_origem": "https://comprasbr.com.br/pregao-eletronico-detalhe/?idlicitacao=50392",
+   "link_pncp": "https://pncp.gov.br/app/editais/03184066000177/2026/129",
+   "n_itens": 3,
    "vol": {},
    "arquivos": [
     {
-     "titulo": "PE20260035PMCE.pdf",
+     "titulo": "Capa-Licitacao",
      "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1"
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/1"
+    },
+    {
+     "titulo": "EDITAL---DIGITALIZACAO.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/2"
     }
    ],
-   "dias": 7.815644258333333,
-   "nota": 64,
+   "dias": 6.738246148761574,
+   "nota": 65,
    "nova": false
   },
   {
@@ -1181,9 +1131,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/87344016000108/compras/2026/818/arquivos/2"
     }
    ],
-   "dias": 21.752449813888887,
+   "dias": 20.738246148761576,
    "nota": 64,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "26989715000102-1-002054/2026",
@@ -1230,7 +1180,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1"
     }
    ],
-   "dias": 105.12814425833334,
+   "dias": 104.11394059320601,
    "nota": 62,
    "nova": false
   },
@@ -1278,8 +1228,58 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00001727000193/compras/2026/33/arquivos/1"
     }
    ],
-   "dias": 13.753144258333332,
+   "dias": 12.738940593206019,
    "nota": 62,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "07954480000179-1-028159/2026",
+   "orgao_cnpj": "07954480000179",
+   "orgao_nome": "ESTADO DO CEARA",
+   "unidade_nome": "GOVERNO DO ESTADO DO CEARÁ",
+   "municipio_nome": "Fortaleza",
+   "uf": "CE",
+   "numero_sequencial": "28159",
+   "ano": "2026",
+   "esfera_nome": "Estadual",
+   "termos": [
+    "indexacao",
+    "gestao documental",
+    "gestao arquivistica",
+    "tratamento documental",
+    "tratamento arquivistico",
+    "organizacao de acervo",
+    "higienizacao documental",
+    "acervo documental",
+    "arquivistica"
+   ],
+   "cats": [
+    "triagem"
+   ],
+   "valor": 270700.0,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "1536",
+   "processo": "10061.031755/2026-32",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-22T08:00:00",
+   "encerramento": "2027-01-08T10:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "O objeto da licitação é a prestação dos serviços de Gestão Documental e Arquivística, nas \ncondições estabelecidas neste edital e seus anexos.",
+   "info": "Havendo divergências entre as especificações do Edital e seus anexos e as do sistema, prevalecerão as do Edital em todas as suas cláusulas.",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=94300105015362026",
+   "link_pncp": "https://pncp.gov.br/app/editais/07954480000179/2026/28159",
+   "n_itens": 2,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "PE20260035PMCE.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1"
+    }
+   ],
+   "dias": 6.801440593206019,
+   "nota": 59,
    "nova": false
   },
   {
@@ -1320,7 +1320,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/13825492000104/compras/2027/1/arquivos/1"
     }
    ],
-   "dias": 6.753144258333333,
+   "dias": 5.738940593206019,
    "nota": 59,
    "nova": false
   },
@@ -1363,7 +1363,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/68326016000122/compras/2026/28/arquivos/1"
     }
    ],
-   "dias": 18.711477591666664,
+   "dias": 17.697273926539353,
    "nota": 56,
    "nova": false
   },
@@ -1405,7 +1405,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04293700000172/compras/2026/303/arquivos/1"
     }
    ],
-   "dias": 5.753144258333333,
+   "dias": 4.738940593206019,
    "nota": 55,
    "nova": false
   },
@@ -1449,7 +1449,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76339688000109/compras/2026/199/arquivos/1"
     }
    ],
-   "dias": 20.961477591666664,
+   "dias": 19.947273926539353,
    "nota": 52,
    "nova": false
   }

@@ -1,130 +1,130 @@
 {
- "verificado_em": "2026-12-31T14:57",
+ "verificado_em": "2027-01-01T15:19",
  "termos": {
   "fabrica de software": 82,
   "desenvolvimento de sistemas": 600,
-  "desenvolvimento de software": 77,
-  "desenvolvimento sob demanda": 410,
-  "desenvolvimento e manutencao de sistemas": 182,
+  "desenvolvimento de software": 76,
+  "desenvolvimento sob demanda": 394,
+  "desenvolvimento e manutencao de sistemas": 179,
   "metodos ageis": 7,
   "engenharia de software": 27,
   "sistemas corporativos": 111,
   "java": 6,
-  ".net": 159,
-  "desenvolvimento web": 37,
-  "aplicativos moveis": 44,
+  ".net": 149,
+  "desenvolvimento web": 35,
+  "aplicativos moveis": 42,
   "servicos de programacao": 600,
   "modernizacao de sistemas": 81,
   "transformacao digital": 58,
   "UST": 10,
   "unidade de servico tecnico": 600,
-  "unidade de servico tecnologico": 530,
-  "ponto de funcao": 288,
-  "pontos de funcao": 288,
-  "analise de pontos de funcao": 72,
+  "unidade de servico tecnologico": 527,
+  "ponto de funcao": 287,
+  "pontos de funcao": 287,
+  "analise de pontos de funcao": 71,
   "HST": 78,
   "hora de servico tecnico": 600,
   "horas tecnicas": 600,
-  "homem-hora": 100,
+  "homem-hora": 96,
   "catalogo de servicos de TI": 3,
   "banco de horas": 164,
   "servicos tecnicos sob demanda": 600,
   "sustentacao de sistemas": 365,
   "manutencao evolutiva": 70,
-  "manutencao corretiva de sistemas": 548,
+  "manutencao corretiva de sistemas": 537,
   "manutencao adaptativa": 37,
   "suporte tecnico especializado": 600,
   "servicos continuados de TIC": 28,
-  "operacao assistida": 79,
-  "sustentacao de aplicacoes": 315,
+  "operacao assistida": 77,
+  "sustentacao de aplicacoes": 313,
   "outsourcing de desenvolvimento": 1,
   "servicos gerenciados de TI": 21,
   "devops": 1,
   "service desk": 5,
-  "digitalizacao de documentos": 89,
-  "gestao documental": 27,
+  "digitalizacao de documentos": 88,
+  "gestao documental": 26,
   "tratamento documental": 15,
   "indexacao": 28,
-  "organizacao de arquivos": 177,
+  "organizacao de arquivos": 174,
   "higienizacao documental": 10,
-  "restauracao de documentos": 33,
+  "restauracao de documentos": 31,
   "gerenciamento eletronico de documentos": 105,
   "GED": 21,
   "OCR": 65,
   "classificacao documental": 7,
   "acervo": 67,
   "preservacao digital": 59,
-  "guarda de documentos": 93,
+  "guarda de documentos": 92,
   "microfilmagem": 2,
   "inteligencia artificial": 65,
-  "automacao de processos": 54,
+  "automacao de processos": 53,
   "RPA": 12,
   "integracao de sistemas": 600,
-  "seguranca da informacao": 539,
+  "seguranca da informacao": 535,
   "governanca de TI": 0,
   "ciencia de dados": 24,
   "engenharia de dados": 65,
-  "banco de dados": 199,
+  "banco de dados": 198,
   "computacao em nuvem": 43,
   "infraestrutura de TIC": 41,
   "business intelligence": 9,
   "big data": 11,
   "educacao a distancia": 60,
-  "plataforma educacional": 26,
+  "plataforma educacional": 25,
   "ambiente virtual de aprendizagem": 3,
-  "sistema de gestao publica": 256,
-  "sistema de gestao em saude": 203,
+  "sistema de gestao publica": 250,
+  "sistema de gestao em saude": 194,
   "tecnologia da informacao": 600,
   "UST manutencao": 8,
   "UST sustentacao": 2,
   "UST suporte": 6,
   "UST desenvolvimento": 2,
-  "unidade de servico tecnico manutencao": 392,
+  "unidade de servico tecnico manutencao": 377,
   "servicos tecnicos especializados de tecnologia da informacao": 113,
   "manutencao e suporte de sistemas": 600,
-  "suporte e manutencao de software": 203,
+  "suporte e manutencao de software": 201,
   "manutencao de sistemas": 600,
-  "sustentacao": 522,
+  "sustentacao": 519,
   "manutencao evolutiva e corretiva": 58,
   "atendimento N1 N2": 6,
   "operacao de infraestrutura de TI": 16,
   "valor fixo mensal": 22,
-  "valor mensal": 114,
-  "mensalidade": 534,
-  "pagamento mensal": 65,
-  "servico mensal": 416,
-  "locacao de sistema": 454,
+  "valor mensal": 110,
+  "mensalidade": 524,
+  "pagamento mensal": 63,
+  "servico mensal": 408,
+  "locacao de sistema": 449,
   "licenca mensal": 41,
   "locacao de software": 139,
   "cessao de uso de software": 32,
-  "software como servico": 389,
-  "desenvolvimento de aplicativo": 32,
-  "desenvolvimento de portal": 224,
-  "manutencao de software": 258,
+  "software como servico": 386,
+  "desenvolvimento de aplicativo": 31,
+  "desenvolvimento de portal": 221,
+  "manutencao de software": 256,
   "manutencao de sistemas informatizados": 65,
   "suporte e manutencao de sistemas": 600,
   "sustentacao de software": 64,
   "sustentacao de sistemas de informacao": 107,
-  "evolucao de sistemas": 74,
+  "evolucao de sistemas": 71,
   "EAD": 48,
   "ensino a distancia": 33,
   "cursos online": 7,
   "capacitacao online": 9,
-  "plataforma de cursos": 32,
+  "plataforma de cursos": 31,
   "moodle": 0,
   "LMS": 5,
-  "trilhas de aprendizagem": 5,
+  "trilhas de aprendizagem": 4,
   "universidade corporativa": 8,
-  "conteudo educacional digital": 9,
-  "educacao digital": 182,
-  "TIC": 150
+  "conteudo educacional digital": 8,
+  "educacao digital": 179,
+  "TIC": 149
  },
- "examinados": 5840,
- "triados": 875,
+ "examinados": 5752,
+ "triados": 867,
  "abertas": 90,
- "soma_estimada": 806695806.76,
- "novas": 9,
- "urgentes": 0,
+ "soma_estimada": 794217308.68,
+ "novas": 1,
+ "urgentes": 2,
  "licitacoes": [
   {
    "numero_controle_pncp": "19493732000199-1-000095/2026",
@@ -186,9 +186,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/19493732000199/compras/2026/95/arquivos/4"
     }
    ],
-   "dias": 11.730556749236111,
+   "dias": 10.715427066516204,
    "nota": 100,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "82951351000142-1-000832/2026",
@@ -258,7 +258,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/832/arquivos/5"
     }
    ],
-   "dias": 53.92847341590277,
+   "dias": 52.91334373318287,
    "nota": 98,
    "nova": false
   },
@@ -307,7 +307,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/39223581000166/compras/2026/128/arquivos/2",
     "quantidade": 3000.0
    },
-   "dias": 11.751390082569444,
+   "dias": 10.736260399849538,
    "nota": 96,
    "nova": false
   },
@@ -365,7 +365,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46523049000120/compras/2026/194/arquivos/2"
     }
    ],
-   "dias": 11.375695638125,
+   "dias": 10.360565955405093,
    "nota": 96,
    "nova": false
   },
@@ -436,7 +436,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/08829974000194/compras/2026/107/arquivos/12"
     }
    ],
-   "dias": 10.793056749236111,
+   "dias": 9.777927066516204,
    "nota": 92,
    "nova": false
   },
@@ -495,7 +495,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/27142058000126/compras/2026/802/arquivos/2"
     }
    ],
-   "dias": 5.751390082569444,
+   "dias": 4.736260399849537,
    "nota": 91,
    "nova": false
   },
@@ -568,7 +568,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/795/arquivos/1",
     "quantidade": 10200.0
    },
-   "dias": 42.92847341590278,
+   "dias": 41.91334373318287,
    "nota": 90,
    "nova": false
   },
@@ -618,7 +618,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/09283185000163/compras/2026/69/arquivos/1"
     }
    ],
-   "dias": 24.751390082569447,
+   "dias": 23.736260399849538,
    "nota": 88,
    "nova": false
   },
@@ -692,7 +692,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82951351000142/compras/2026/809/arquivos/4"
     }
    ],
-   "dias": 14.928473415902777,
+   "dias": 13.91334373318287,
    "nota": 88,
    "nova": false
   },
@@ -756,7 +756,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00394429000100/compras/2026/3121/arquivos/9"
     }
    ],
-   "dias": 6.751390082569444,
+   "dias": 5.736260399849537,
    "nota": 87,
    "nova": false
   },
@@ -869,52 +869,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/42498600000171/compras/2026/5398/arquivos/12"
     }
    ],
-   "dias": 5.792362304791666,
-   "nota": 87,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "03288908000483-1-000057/2026",
-   "orgao_cnpj": "03288908000483",
-   "orgao_nome": "SESC-SERVICO SOCIAL DO COMERCIO-ADMINISTRACAO REGIONAL DO DF",
-   "unidade_nome": "SERVIÇO SOCIAL DO COMÉRCIO - SESC AR/DF",
-   "municipio_nome": "Brasília",
-   "uf": "DF",
-   "numero_sequencial": "57",
-   "ano": "2026",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "desenvolvimento de software",
-    "java",
-    "tecnologia da informacao",
-    "software como servico"
-   ],
-   "cats": [],
-   "valor": 5316081.24,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "59",
-   "processo": "66142/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-18T12:00:00",
-   "encerramento": "2027-01-04T10:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Registro de preços para contratação de empresa especializada para prestação de serviços de solução integrada de tecnologia da informação",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92663705000592026",
-   "link_pncp": "https://pncp.gov.br/app/editais/03288908000483/2026/57",
-   "n_itens": 4,
-   "vol": {
-    "ust": 2400
-   },
-   "arquivos": [
-    {
-     "titulo": "Edital e anexos - PE 59.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03288908000483/compras/2026/57/arquivos/2"
-    }
-   ],
-   "dias": 3.793056749236111,
+   "dias": 4.777232622071759,
    "nota": 87,
    "nova": false
   },
@@ -960,7 +915,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02291730000114/compras/2027/12/arquivos/1"
     }
    ],
-   "dias": 13.751390082569444,
+   "dias": 12.736260399849538,
    "nota": 84,
    "nova": false
   },
@@ -1011,7 +966,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/02313673000127/compras/2026/148/arquivos/1"
     }
    ],
-   "dias": 4.7930567492361105,
+   "dias": 3.777927066516204,
    "nota": 83,
    "nova": false
   },
@@ -1122,7 +1077,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/92963560000160/compras/2026/1655/arquivos/3",
     "quantidade": 3000.0
    },
-   "dias": 4.792362304791666,
+   "dias": 3.7772326220717596,
    "nota": 83,
    "nova": false
   },
@@ -1174,7 +1129,52 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/28538734000148/compras/2027/12/arquivos/1",
     "quantidade": 840.0
    },
-   "dias": 11.959723415902777,
+   "dias": 10.94459373318287,
+   "nota": 82,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "03288908000483-1-000057/2026",
+   "orgao_cnpj": "03288908000483",
+   "orgao_nome": "SESC-SERVICO SOCIAL DO COMERCIO-ADMINISTRACAO REGIONAL DO DF",
+   "unidade_nome": "SERVIÇO SOCIAL DO COMÉRCIO - SESC AR/DF",
+   "municipio_nome": "Brasília",
+   "uf": "DF",
+   "numero_sequencial": "57",
+   "ano": "2026",
+   "esfera_nome": "Não se aplica",
+   "termos": [
+    "desenvolvimento de software",
+    "java",
+    "tecnologia da informacao",
+    "software como servico"
+   ],
+   "cats": [],
+   "valor": 5316081.24,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "59",
+   "processo": "66142/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-18T12:00:00",
+   "encerramento": "2027-01-04T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Registro de preços para contratação de empresa especializada para prestação de serviços de solução integrada de tecnologia da informação",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92663705000592026",
+   "link_pncp": "https://pncp.gov.br/app/editais/03288908000483/2026/57",
+   "n_itens": 4,
+   "vol": {
+    "ust": 2400
+   },
+   "arquivos": [
+    {
+     "titulo": "Edital e anexos - PE 59.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/03288908000483/compras/2026/57/arquivos/2"
+    }
+   ],
+   "dias": 2.7779270665162037,
    "nota": 82,
    "nova": false
   },
@@ -1238,7 +1238,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/07954605000160/compras/2026/1265/arquivos/1",
     "quantidade": 12900.0
    },
-   "dias": 17.751390082569444,
+   "dias": 16.736260399849538,
    "nota": 82,
    "nova": false
   },
@@ -1306,7 +1306,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/07954605000160/compras/2026/1271/arquivos/1",
     "quantidade": 12900.0
    },
-   "dias": 17.751390082569444,
+   "dias": 16.736260399849538,
    "nota": 82,
    "nova": false
   },
@@ -1394,9 +1394,9 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/00394544000185/compras/2026/2665/arquivos/5",
     "quantidade": 58.0
    },
-   "dias": 27.77222341590278,
+   "dias": 26.757093733182867,
    "nota": 78,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "87958658000199-1-000039/2027",
@@ -1460,7 +1460,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/87958658000199/compras/2027/39/arquivos/2",
     "quantidade": null
    },
-   "dias": 12.751390082569444,
+   "dias": 11.736260399849538,
    "nota": 78,
    "nova": false
   },
@@ -1538,7 +1538,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/03788239000166/compras/2026/286/arquivos/1",
     "quantidade": 500.0
    },
-   "dias": 10.751390082569444,
+   "dias": 9.736260399849538,
    "nota": 78,
    "nova": false
   },
@@ -1621,7 +1621,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/01801612000146/compras/2026/896/arquivos/1",
     "quantidade": null
    },
-   "dias": 12.709723415902777,
+   "dias": 11.69459373318287,
    "nota": 74,
    "nova": false
   },
@@ -1667,9 +1667,9 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/33683111000107/compras/2026/94/arquivos/3"
     }
    ],
-   "dias": 5.772223415902777,
+   "dias": 4.75709373318287,
    "nota": 73,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "46523197000144-1-000489/2026",
@@ -1713,9 +1713,9 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46523197000144/compras/2026/489/arquivos/1",
     "quantidade": null
    },
-   "dias": 14.751390082569444,
+   "dias": 13.736260399849538,
    "nota": 72,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "28538734000148-1-000011/2027",
@@ -1762,7 +1762,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/28538734000148/compras/2027/11/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.001390082569444,
+   "dias": 9.986260399849538,
    "nota": 72,
    "nova": false
   },
@@ -1813,7 +1813,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/11431327000134/compras/2027/1/arquivos/1",
     "quantidade": null
    },
-   "dias": 24.793056749236115,
+   "dias": 23.777927066516202,
    "nota": 72,
    "nova": false
   },
@@ -1857,7 +1857,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46446696000185/compras/2026/469/arquivos/1",
     "quantidade": null
    },
-   "dias": 14.751390082569444,
+   "dias": 13.736260399849538,
    "nota": 72,
    "nova": false
   },
@@ -1921,7 +1921,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/05903125000145/compras/2027/13/arquivos/3",
     "quantidade": null
    },
-   "dias": 90.77222341590277,
+   "dias": 89.75709373318287,
    "nota": 70,
    "nova": false
   },
@@ -1981,7 +1981,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46392106000189/compras/2027/1/arquivos/2",
     "quantidade": null
    },
-   "dias": 19.751390082569444,
+   "dias": 18.736260399849538,
    "nota": 70,
    "nova": false
   },
@@ -2027,124 +2027,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/13127340000120/compras/2026/51/arquivos/2",
     "quantidade": null
    },
-   "dias": 14.793056749236111,
-   "nota": 68,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "46177523000109-1-000312/2026",
-   "orgao_cnpj": "46177523000109",
-   "orgao_nome": "MUNICIPIO DE SAO VICENTE",
-   "unidade_nome": "São Vicente",
-   "municipio_nome": "São Vicente",
-   "uf": "SP",
-   "numero_sequencial": "312",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "desenvolvimento sob demanda",
-    "UST",
-    "unidade de servico tecnologico",
-    "servicos tecnicos sob demanda",
-    "manutencao evolutiva",
-    "manutencao adaptativa",
-    "suporte tecnico especializado",
-    "UST manutencao",
-    "UST sustentacao",
-    "UST suporte",
-    "UST desenvolvimento",
-    "unidade de servico tecnico manutencao",
-    "sustentacao",
-    "manutencao evolutiva e corretiva"
-   ],
-   "cats": [],
-   "valor": 7003499.97,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "100/2026",
-   "processo": "57295/2026-74",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-17T17:00:00",
-   "encerramento": "2027-01-08T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada para prestação de serviços continuados de manutenção corretiva, adaptativa, perfectiva e evolutiva, suporte técnico e sustentação dos módulos Orçamentário, Contábil, Financeiro e Tributário do ERP público municipal já implantado, bem como desenvolvimento, implantação, migração de dados, treinamento, estabilização e posterior manutenção dos módulos de Recursos Humanos e Administrativos, na mesma arquitetura tecnológica e em base de dados única e integrada, nos termos do Edital e Termo de Referência.",
-   "info": "",
-   "link_origem": "",
-   "link_pncp": "https://pncp.gov.br/app/editais/46177523000109/2026/312",
-   "n_itens": 4,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITAL____PE_100_2026___SUBTIC_assinado",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/1"
-    },
-    {
-     "titulo": "ANEXO_I__TERMO_DE_REFERENCIA",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/2"
-    },
-    {
-     "titulo": "ANEXO_X__MAPA_DE_RISCOS",
-     "tipo": "Mapa de Riscos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/3"
-    },
-    {
-     "titulo": "Impugnacao_anonimo",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/4"
-    },
-    {
-     "titulo": "Esclarecimento_00482840000138",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/5"
-    },
-    {
-     "titulo": "Impugnacao_anonimo_Resposta_4",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/6"
-    },
-    {
-     "titulo": "Impugnacao_anonimo_Resposta_4",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/7"
-    },
-    {
-     "titulo": "Esclarecimento_anonimo",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/8"
-    },
-    {
-     "titulo": "Esclarecimento_00482840000138_Resposta_5",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/9"
-    },
-    {
-     "titulo": "Esclarecimento_00482840000138_Resposta_5",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/10"
-    },
-    {
-     "titulo": "Impugnacao_anonimo_8",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/11"
-    },
-    {
-     "titulo": "Impugnacao_04985752000100",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/12"
-    },
-    {
-     "titulo": "Impugnacao_27783574000130",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/13"
-    }
-   ],
-   "ust_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 7.751390082569444,
+   "dias": 13.777927066516204,
    "nota": 68,
    "nova": false
   },
@@ -2207,7 +2090,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/10898596000142/compras/2027/1/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.793056749236111,
+   "dias": 10.777927066516204,
    "nota": 68,
    "nova": false
   },
@@ -2259,7 +2142,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/1",
     "quantidade": null
    },
-   "dias": 19.751528971458335,
+   "dias": 18.736399288738426,
    "nota": 68,
    "nova": false
   },
@@ -2311,7 +2194,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/47784477000179/compras/2027/2/arquivos/1",
     "quantidade": null
    },
-   "dias": 10.813890082569444,
+   "dias": 9.798760399849538,
    "nota": 68,
    "nova": false
   },
@@ -2382,7 +2265,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/75904524000106/compras/2026/498/arquivos/1",
     "quantidade": null
    },
-   "dias": 18.750695638125,
+   "dias": 17.735565955405093,
    "nota": 68,
    "nova": false
   },
@@ -2427,7 +2310,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/20301484000116/compras/2026/53/arquivos/1",
     "quantidade": null
    },
-   "dias": 6.782640082569444,
+   "dias": 5.767510399849537,
    "nota": 67,
    "nova": false
   },
@@ -2472,7 +2355,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/76105535000199/compras/2027/1/arquivos/1",
     "quantidade": null
    },
-   "dias": 5.751390082569444,
+   "dias": 4.736260399849537,
    "nota": 67,
    "nova": false
   },
@@ -2526,7 +2409,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46680518000114/compras/2026/205/arquivos/1",
     "quantidade": null
    },
-   "dias": 4.750695638124999,
+   "dias": 3.7355659554050926,
    "nota": 67,
    "nova": false
   },
@@ -2645,7 +2528,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/34841267000123/compras/2026/196/arquivos/1",
     "quantidade": null
    },
-   "dias": 5.7305567492361105,
+   "dias": 4.715427066516204,
    "nota": 65,
    "nova": false
   },
@@ -2722,64 +2605,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/53415717000160/compras/2026/93/arquivos/1",
     "quantidade": null
    },
-   "dias": 17.750695638125,
-   "nota": 64,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "18468041000172-1-000050/2026",
-   "orgao_cnpj": "18468041000172",
-   "orgao_nome": "MUNICIPIO DE CRUZEIRO DA FORTALEZA",
-   "unidade_nome": "MUNICÍPIO DE CRUZEIRO DA FORTALEZA/MG",
-   "municipio_nome": "Cruzeiro da Fortaleza",
-   "uf": "MG",
-   "numero_sequencial": "50",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "unidade de servico tecnologico",
-    "suporte tecnico especializado",
-    "gerenciamento eletronico de documentos",
-    "seguranca da informacao",
-    "banco de dados",
-    "sistema de gestao publica",
-    "sistema de gestao em saude",
-    "tecnologia da informacao",
-    "servicos tecnicos especializados de tecnologia da informacao",
-    "locacao de sistema",
-    "locacao de software",
-    "software como servico",
-    "capacitacao online",
-    "educacao digital"
-   ],
-   "cats": [],
-   "valor": 4109999.83,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "033",
-   "processo": "096",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-16T09:16:03",
-   "encerramento": "2027-01-08T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE SOFTWARE DE GESTÃO PÚBLICA, INCLUINDO IMPLANTAÇÃO (CONVERSÃO OU MIGRAÇÃO DE DADOS), CAPACITAÇÃO DE USUÁRIOS, ALTERAÇÕES LEGAIS, CORREÇÕES, ATUALIZAÇÕES E SUPORTE TÉCNICO IN LOCO E REMOTO, PARA ATENDER AS NECESSIDADES DA PREFEITURA MUNICIPAL, CÂMARA MUNICIPAL E O INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE CRUZEIRO DA FORTALEZA, EM ATENDIMENTO AO DECRETO FEDERAL 10.540 DE 05 DE NOVEMBRO DE 2020 (SIAFIC - SISTEMA ÚNICO E INTEGRADO DE EXECUÇÃO ORÇAMENTÁRIA, ADMINISTRAÇÃO FINANCEIRA E CONTROLE).",
-   "info": "",
-   "link_origem": "https://licitanet.com.br/sessao/211450",
-   "link_pncp": "https://pncp.gov.br/app/editais/18468041000172/2026/50",
-   "n_itens": 65,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "211450_editais_1797358688.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18468041000172/compras/2026/50/arquivos/1"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18468041000172/compras/2026/50/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 7.709723415902777,
+   "dias": 16.735565955405093,
    "nota": 64,
    "nova": false
   },
@@ -2834,60 +2660,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/03983541000175/compras/2026/250/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.959723415902777,
-   "nota": 64,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "00508903000188-1-000024/2027",
-   "orgao_cnpj": "00508903000188",
-   "orgao_nome": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
-   "unidade_nome": "JUSTICA FEDERAL DE 1A. INSTANCIA - ES",
-   "municipio_nome": "Vitória",
-   "uf": "ES",
-   "numero_sequencial": "24",
-   "ano": "2027",
-   "esfera_nome": "Federal",
-   "termos": [
-    "suporte tecnico especializado",
-    "tecnologia da informacao",
-    "servicos tecnicos especializados de tecnologia da informacao",
-    "manutencao e suporte de sistemas",
-    "manutencao de sistemas",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 1886742.84,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "2",
-   "processo": "0004403-59.2026.4.02.8002",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-18T08:00:00",
-   "encerramento": "2027-01-08T13:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de serviços técnicos especializados na área de tecnologia da informação para suporte aos usuários e clientes de soluções de tecnologia da informação da Seção Judiciária do Espírito Santo, abrangendo a execução de rotinas periódicas, orientação e esclarecimento de dúvidas, recebimento, registro, análise, diagnóstico e atendimento de solicitações, baseados nas práticas da biblioteca ITIL",
-   "info": "\n\n",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09001405000022027",
-   "link_pncp": "https://pncp.gov.br/app/editais/00508903000188/2027/24",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Edital_Pregao_02-2027_completo.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1",
-    "quantidade": null
-   },
-   "ust_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 7.9180567492361105,
+   "dias": 10.94459373318287,
    "nota": 64,
    "nova": false
   },
@@ -2939,7 +2712,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46634440000100/compras/2026/352/arquivos/1",
     "quantidade": null
    },
-   "dias": 13.744445638124999,
+   "dias": 12.729315955405093,
    "nota": 64,
    "nova": false
   },
@@ -3048,9 +2821,9 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/26989350000116/compras/2027/2/arquivos/1",
     "quantidade": null
    },
-   "dias": 19.751390082569444,
+   "dias": 18.736260399849538,
    "nota": 64,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "76995422000106-1-000182/2026",
@@ -3103,7 +2876,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/76995422000106/compras/2026/182/arquivos/1",
     "quantidade": null
    },
-   "dias": 17.751390082569444,
+   "dias": 16.736260399849538,
    "nota": 64,
    "nova": false
   },
@@ -3147,9 +2920,9 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/22988000000184/compras/2026/59/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.730556749236111,
+   "dias": 10.715427066516204,
    "nota": 64,
-   "nova": true
+   "nova": false
   },
   {
    "numero_controle_pncp": "41025313000181-1-000044/2026",
@@ -3210,7 +2983,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/41025313000181/compras/2026/44/arquivos/1",
     "quantidade": null
    },
-   "dias": 21.751390082569444,
+   "dias": 20.736260399849538,
    "nota": 64,
    "nova": false
   },
@@ -3266,7 +3039,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18715516000188/compras/2026/173/arquivos/1",
     "quantidade": null
    },
-   "dias": 10.793056749236111,
+   "dias": 9.777927066516204,
    "nota": 64,
    "nova": false
   },
@@ -3346,7 +3119,124 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/04034583000122/compras/2026/187/arquivos/8",
     "quantidade": null
    },
-   "dias": 6.7930567492361105,
+   "dias": 5.777927066516204,
+   "nota": 63,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "46177523000109-1-000312/2026",
+   "orgao_cnpj": "46177523000109",
+   "orgao_nome": "MUNICIPIO DE SAO VICENTE",
+   "unidade_nome": "São Vicente",
+   "municipio_nome": "São Vicente",
+   "uf": "SP",
+   "numero_sequencial": "312",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "desenvolvimento sob demanda",
+    "UST",
+    "unidade de servico tecnologico",
+    "servicos tecnicos sob demanda",
+    "manutencao evolutiva",
+    "manutencao adaptativa",
+    "suporte tecnico especializado",
+    "UST manutencao",
+    "UST sustentacao",
+    "UST suporte",
+    "UST desenvolvimento",
+    "unidade de servico tecnico manutencao",
+    "sustentacao",
+    "manutencao evolutiva e corretiva"
+   ],
+   "cats": [],
+   "valor": 7003499.97,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "100/2026",
+   "processo": "57295/2026-74",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-17T17:00:00",
+   "encerramento": "2027-01-08T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada para prestação de serviços continuados de manutenção corretiva, adaptativa, perfectiva e evolutiva, suporte técnico e sustentação dos módulos Orçamentário, Contábil, Financeiro e Tributário do ERP público municipal já implantado, bem como desenvolvimento, implantação, migração de dados, treinamento, estabilização e posterior manutenção dos módulos de Recursos Humanos e Administrativos, na mesma arquitetura tecnológica e em base de dados única e integrada, nos termos do Edital e Termo de Referência.",
+   "info": "",
+   "link_origem": "",
+   "link_pncp": "https://pncp.gov.br/app/editais/46177523000109/2026/312",
+   "n_itens": 4,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL____PE_100_2026___SUBTIC_assinado",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/1"
+    },
+    {
+     "titulo": "ANEXO_I__TERMO_DE_REFERENCIA",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/2"
+    },
+    {
+     "titulo": "ANEXO_X__MAPA_DE_RISCOS",
+     "tipo": "Mapa de Riscos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/3"
+    },
+    {
+     "titulo": "Impugnacao_anonimo",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/4"
+    },
+    {
+     "titulo": "Esclarecimento_00482840000138",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/5"
+    },
+    {
+     "titulo": "Impugnacao_anonimo_Resposta_4",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/6"
+    },
+    {
+     "titulo": "Impugnacao_anonimo_Resposta_4",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/7"
+    },
+    {
+     "titulo": "Esclarecimento_anonimo",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/8"
+    },
+    {
+     "titulo": "Esclarecimento_00482840000138_Resposta_5",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/9"
+    },
+    {
+     "titulo": "Esclarecimento_00482840000138_Resposta_5",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/10"
+    },
+    {
+     "titulo": "Impugnacao_anonimo_8",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/11"
+    },
+    {
+     "titulo": "Impugnacao_04985752000100",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/12"
+    },
+    {
+     "titulo": "Impugnacao_27783574000130",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/13"
+    }
+   ],
+   "ust_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46177523000109/compras/2026/312/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 6.736260399849537,
    "nota": 63,
    "nova": false
   },
@@ -3413,7 +3303,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46523031000128/compras/2026/208/arquivos/1",
     "quantidade": null
    },
-   "dias": 5.751390082569444,
+   "dias": 4.736260399849537,
    "nota": 63,
    "nova": false
   },
@@ -3498,7 +3388,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/17254509000163/compras/2026/175/arquivos/3",
     "quantidade": null
    },
-   "dias": 53.75139008256944,
+   "dias": 52.73626039984954,
    "nota": 62,
    "nova": false
   },
@@ -3582,8 +3472,65 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/82939406000107/compras/2026/260/arquivos/6",
     "quantidade": null
    },
-   "dias": 14.688890082569444,
+   "dias": 13.673760399849538,
    "nota": 62,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "18468041000172-1-000050/2026",
+   "orgao_cnpj": "18468041000172",
+   "orgao_nome": "MUNICIPIO DE CRUZEIRO DA FORTALEZA",
+   "unidade_nome": "MUNICÍPIO DE CRUZEIRO DA FORTALEZA/MG",
+   "municipio_nome": "Cruzeiro da Fortaleza",
+   "uf": "MG",
+   "numero_sequencial": "50",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "unidade de servico tecnologico",
+    "suporte tecnico especializado",
+    "gerenciamento eletronico de documentos",
+    "seguranca da informacao",
+    "banco de dados",
+    "sistema de gestao publica",
+    "sistema de gestao em saude",
+    "tecnologia da informacao",
+    "servicos tecnicos especializados de tecnologia da informacao",
+    "locacao de sistema",
+    "locacao de software",
+    "software como servico",
+    "capacitacao online",
+    "educacao digital"
+   ],
+   "cats": [],
+   "valor": 4109999.83,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "033",
+   "processo": "096",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-16T09:16:03",
+   "encerramento": "2027-01-08T08:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DE SOFTWARE DE GESTÃO PÚBLICA, INCLUINDO IMPLANTAÇÃO (CONVERSÃO OU MIGRAÇÃO DE DADOS), CAPACITAÇÃO DE USUÁRIOS, ALTERAÇÕES LEGAIS, CORREÇÕES, ATUALIZAÇÕES E SUPORTE TÉCNICO IN LOCO E REMOTO, PARA ATENDER AS NECESSIDADES DA PREFEITURA MUNICIPAL, CÂMARA MUNICIPAL E O INSTITUTO DE PREVIDÊNCIA MUNICIPAL DE CRUZEIRO DA FORTALEZA, EM ATENDIMENTO AO DECRETO FEDERAL 10.540 DE 05 DE NOVEMBRO DE 2020 (SIAFIC - SISTEMA ÚNICO E INTEGRADO DE EXECUÇÃO ORÇAMENTÁRIA, ADMINISTRAÇÃO FINANCEIRA E CONTROLE).",
+   "info": "",
+   "link_origem": "https://licitanet.com.br/sessao/211450",
+   "link_pncp": "https://pncp.gov.br/app/editais/18468041000172/2026/50",
+   "n_itens": 65,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "211450_editais_1797358688.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18468041000172/compras/2026/50/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18468041000172/compras/2026/50/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 6.69459373318287,
+   "nota": 59,
    "nova": false
   },
   {
@@ -3637,7 +3584,60 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46523080000160/compras/2026/230/arquivos/1",
     "quantidade": null
    },
-   "dias": 6.7930567492361105,
+   "dias": 5.777927066516204,
+   "nota": 59,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "00508903000188-1-000024/2027",
+   "orgao_cnpj": "00508903000188",
+   "orgao_nome": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+   "unidade_nome": "JUSTICA FEDERAL DE 1A. INSTANCIA - ES",
+   "municipio_nome": "Vitória",
+   "uf": "ES",
+   "numero_sequencial": "24",
+   "ano": "2027",
+   "esfera_nome": "Federal",
+   "termos": [
+    "suporte tecnico especializado",
+    "tecnologia da informacao",
+    "servicos tecnicos especializados de tecnologia da informacao",
+    "manutencao e suporte de sistemas",
+    "manutencao de sistemas",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 1886742.84,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "2",
+   "processo": "0004403-59.2026.4.02.8002",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-18T08:00:00",
+   "encerramento": "2027-01-08T13:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de serviços técnicos especializados na área de tecnologia da informação para suporte aos usuários e clientes de soluções de tecnologia da informação da Seção Judiciária do Espírito Santo, abrangendo a execução de rotinas periódicas, orientação e esclarecimento de dúvidas, recebimento, registro, análise, diagnóstico e atendimento de solicitações, baseados nas práticas da biblioteca ITIL",
+   "info": "\n\n",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09001405000022027",
+   "link_pncp": "https://pncp.gov.br/app/editais/00508903000188/2027/24",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Edital_Pregao_02-2027_completo.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1",
+    "quantidade": null
+   },
+   "ust_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/00508903000188/compras/2027/24/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 6.902927066516204,
    "nota": 59,
    "nova": false
   },
@@ -3686,7 +3686,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/33683111000107/compras/2026/93/arquivos/1",
     "quantidade": null
    },
-   "dias": 5.771528971458333,
+   "dias": 4.756399288738426,
    "nota": 59,
    "nova": false
   },
@@ -3736,7 +3736,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/13100482000101/compras/2026/23/arquivos/1",
     "quantidade": null
    },
-   "dias": 10.730556749236111,
+   "dias": 9.715427066516204,
    "nota": 58,
    "nova": false
   },
@@ -3836,7 +3836,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/03589068000146/compras/2026/97/arquivos/1",
     "quantidade": null
    },
-   "dias": 14.793056749236111,
+   "dias": 13.777927066516204,
    "nota": 58,
    "nova": false
   },
@@ -3883,7 +3883,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/76206473000101/compras/2026/269/arquivos/1",
     "quantidade": null
    },
-   "dias": 17.70972341590278,
+   "dias": 16.69459373318287,
    "nota": 58,
    "nova": false
   },
@@ -3927,7 +3927,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/45131885000104/compras/2026/536/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.730556749236111,
+   "dias": 10.715427066516204,
    "nota": 58,
    "nova": false
   },
@@ -3972,8 +3972,670 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/63106843000197/compras/2027/1/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.834723415902777,
+   "dias": 10.81959373318287,
    "nota": 58,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "01614225000109-1-000378/2026",
+   "orgao_cnpj": "01614225000109",
+   "orgao_nome": "MUNICIPIO DE SAPEZAL",
+   "unidade_nome": "MUNICÍPIO DE SAPEZAL/MT",
+   "municipio_nome": "Sapezal",
+   "uf": "MT",
+   "numero_sequencial": "378",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "servicos de programacao"
+   ],
+   "cats": [],
+   "valor": 309626.12,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "101",
+   "processo": "101",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-08T16:42:20",
+   "encerramento": "2027-01-05T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[LICITANET] - FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE LINK DE INTERNET E SERVIÇO DE TRANSPORTE DE DADOS PARA CONEXÃO DAS CÂMERAS DO PROGRAMA VIGIA MAIS MT AO CIOSP-MT E SERVIÇOS DE MANUTENÇÃO, em atendimento ao sistema de videomonitoramento do município de Sapezal-MT.",
+   "info": "",
+   "link_origem": "https://licitanet.com.br/sessao/210693",
+   "link_pncp": "https://pncp.gov.br/app/editais/01614225000109/2026/378",
+   "n_itens": 3,
+   "vol": {
+    "hora": 200
+   },
+   "arquivos": [
+    {
+     "titulo": "210693_editais_1796758874.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01614225000109/compras/2026/378/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/01614225000109/compras/2026/378/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 3.736260399849537,
+   "nota": 57,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "76919083000189-1-000222/2026",
+   "orgao_cnpj": "76919083000189",
+   "orgao_nome": "MUNICIPIO DE SIQUEIRA CAMPOS",
+   "unidade_nome": "PREFEITURA MUNICIPAL DE SIQUEIRA CAMPOS - PR",
+   "municipio_nome": "Siqueira Campos",
+   "uf": "PR",
+   "numero_sequencial": "222",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "aplicativos moveis",
+    "OCR",
+    "sistema de gestao publica",
+    "manutencao e suporte de sistemas",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 990158.4,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "CE 21",
+   "processo": "208/2026",
+   "modalidade": "Concorrência - Eletrônica",
+   "srp": false,
+   "abertura": "2026-12-18T09:00:00",
+   "encerramento": "2027-02-17T09:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Concessão onerosa para a prestação dos serviços de implantação, operação, gestão, controle, manutenção e exploração do Sistema Integrado de Gestão Urbana e Mobilidade (SIGMU) - Zona Azul, em vias e logradouros públicos do Município de Siqueira Campos/PR, com fornecimento de solução tecnológica integrada, softwares, hardwares, aplicativo, pontos de venda, sinalização, suporte operacional, atendimento ao usuário, fiscalização e monitoramento por câmeras OCR fixas e móveis, conforme condições, quantidades e especificações constantes do Termo de Referência e demais anexos do Edital.",
+   "info": "",
+   "link_origem": "",
+   "link_pncp": "https://pncp.gov.br/app/editais/76919083000189/2026/222",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "3  EDITAL  ZONA AZUL",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76919083000189/compras/2026/222/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/76919083000189/compras/2026/222/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 46.75709373318287,
+   "nota": 56,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "83052191000162-1-000001/2027",
+   "orgao_cnpj": "83052191000162",
+   "orgao_nome": "EMPRESA DE PESQUISA AGROPECUARIA E EXTENSAO RURAL DE SANTA CATARINA",
+   "unidade_nome": "EPAGRI - S.A.",
+   "municipio_nome": "Florianópolis",
+   "uf": "SC",
+   "numero_sequencial": "1",
+   "ano": "2027",
+   "esfera_nome": "Não se aplica",
+   "termos": [
+    "desenvolvimento de sistemas",
+    "desenvolvimento de software",
+    "suporte tecnico especializado",
+    "ciencia de dados",
+    "banco de dados",
+    "software como servico"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "0175/2026",
+   "processo": "11477/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-02T17:00:00",
+   "encerramento": "2027-01-13T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação  de empresa especializada em desenvolvimento de software, ciência de dados, geoprocessamento, banco de  dados  geoespacial  e  agrometeorologia  aplicada  para  concepção,  desenvolvimento,  validação, implantação  e  operacionalização  de  sistema  de  análise  de  risco  climático  agrícola,  cálculo  de probabilidades  e  geração  de  mapas  de  zoneamento  agrícola  e  aptidão  climática  para  o  Estado  de Santa Catarina.",
+   "info": "",
+   "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105015",
+   "link_pncp": "https://pncp.gov.br/app/editais/83052191000162/2027/1",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL_PLE_0175_2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83052191000162/compras/2027/1/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/83052191000162/compras/2027/1/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 11.736260399849538,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "15126437000305-1-000009/2027",
+   "orgao_cnpj": "15126437000305",
+   "orgao_nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "unidade_nome": "HOSPITAL DAS CLINICAS DE GOIÁS",
+   "municipio_nome": "Goiânia",
+   "uf": "GO",
+   "numero_sequencial": "9",
+   "ano": "2027",
+   "esfera_nome": "Não se aplica",
+   "termos": [
+    "manutencao corretiva de sistemas",
+    "suporte tecnico especializado",
+    "manutencao e suporte de sistemas",
+    "suporte e manutencao de software",
+    "software como servico",
+    "manutencao de software",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "12",
+   "processo": "23760.018825/2026-21",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-16T09:00:00",
+   "encerramento": "2027-01-12T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada para prestação de serviços continuados de manutenção preventiva e corretiva, com fornecimento de peças, suporte técnico especializado e atualizações obrigatórias de software, dos acessórios e sistemas instalados por meio do upgrade do acelerador linear Varian Clinac CX n. serie HCX6634, utilizado em procedimentos de radioterapia em pacientes do Hospital das Clínicas da UFG/Ebserh.",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590405000122027",
+   "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2027/9",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "SEI_66411938_Termo_de_Referencia___SEI.pdf",
+     "tipo": "Termo de Referência",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/2"
+    },
+    {
+     "titulo": "SEI_66625478_CONJUR___Contrato_Serv_Eng__cont_s_DEMO____RCC_3.0.pdf",
+     "tipo": "Minuta do Contrato",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/3"
+    },
+    {
+     "titulo": "Estudo Tecnico Preliminar _ 66410883.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/4"
+    },
+    {
+     "titulo": "SEI_SEDE - 68251575 - CONJUR - Edital Pregao Serv Eng (s_DEMO) - abertura 12-01-2026.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/6"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/6",
+    "quantidade": null
+   },
+   "dias": 10.736260399849538,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "15126437000305-1-000073/2027",
+   "orgao_cnpj": "15126437000305",
+   "orgao_nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "unidade_nome": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
+   "municipio_nome": "São Luís",
+   "uf": "MA",
+   "numero_sequencial": "73",
+   "ano": "2027",
+   "esfera_nome": "Não se aplica",
+   "termos": [
+    "transformacao digital"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "3",
+   "processo": "23523.013005/2026-46",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-30T08:00:00",
+   "encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Aquisição de Sistemas de Energia Ininterrupta (UPS/Nobreaks), monofásicos e trifásicos, de topologia on-line de dupla conversão, com respectivos bancos de baterias, cabos, conectores, dispositivos de proteção e demais acessórios necessários ao seu pleno funcionamento, compreendendo ainda, nos itens 5, 6 e 7, os serviços de instalação, montagem, interligação do banco de baterias, comissionamento (start-up) e treinamento operacional da equipe da Contratante.",
+   "info": "As propostas deverão atender as especificações contidas no Edital e seus anexos. As demais informações constam no link do Processo.",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15501005000032027",
+   "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2027/73",
+   "n_itens": 7,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL E ANEXOS.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/73/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/73/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 13.777927066516204,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "07237373000120-1-000094/2026",
+   "orgao_cnpj": "07237373000120",
+   "orgao_nome": "BANCO DO NORDESTE DO BRASIL",
+   "unidade_nome": "BANCO DO NORDESTE DO BRASIL S/A",
+   "municipio_nome": "Fortaleza",
+   "uf": "CE",
+   "numero_sequencial": "94",
+   "ano": "2026",
+   "esfera_nome": "Federal",
+   "termos": [
+    "integracao de sistemas",
+    "seguranca da informacao",
+    "tecnologia da informacao",
+    "manutencao de sistemas",
+    "TIC"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "39",
+   "processo": "2026/90121",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-22T08:00:00",
+   "encerramento": "2027-01-22T09:59:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de sistema integrado de segurança eletrônica, contemplando alarme, controle de acesso físico e gerador de neblina, incluindo instalação, treinamento e manutenção on-site.",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17908505000392026",
+   "link_pncp": "https://pncp.gov.br/app/editais/07237373000120/2026/94",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDT_2026_90121_SIST INTEGRADO SEG ELETRONICA -2 versao.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07237373000120/compras/2026/94/arquivos/2"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/07237373000120/compras/2026/94/arquivos/2",
+    "quantidade": null
+   },
+   "dias": 20.77723262207176,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "18715532000170-1-000143/2026",
+   "orgao_cnpj": "18715532000170",
+   "orgao_nome": "POLICIA CIVIL DO ESTADO DE MINAS GERAIS",
+   "unidade_nome": "SPGF/DMP",
+   "municipio_nome": "Belo Horizonte",
+   "uf": "MG",
+   "numero_sequencial": "143",
+   "ano": "2026",
+   "esfera_nome": "Estadual",
+   "termos": [
+    "integracao de sistemas",
+    "manutencao e suporte de sistemas",
+    "suporte e manutencao de software",
+    "manutencao de sistemas",
+    "locacao de sistema",
+    "locacao de software",
+    "software como servico",
+    "manutencao de software",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "290",
+   "processo": "1511189 000290/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-30T12:13:31",
+   "encerramento": "2027-01-26T09:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de serviços de telefonia para a Polícia Civil de Minas Gerais",
+   "info": null,
+   "link_origem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/290/1511189",
+   "link_pncp": "https://pncp.gov.br/app/editais/18715532000170/2026/143",
+   "n_itens": 28,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Edital",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/1"
+    },
+    {
+     "titulo": "Arquivo.pdf",
+     "tipo": "Estudo Técnico Preliminar",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/2"
+    },
+    {
+     "titulo": "Retificação de 12/11/2026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/3"
+    },
+    {
+     "titulo": "Retificação de 16/12/2026",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/4"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/1",
+    "quantidade": null
+   },
+   "ust_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 24.736260399849535,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "94705936000161-1-000215/2026",
+   "orgao_cnpj": "94705936000161",
+   "orgao_nome": "MUNICIPIO DE SANTA CLARA DO SUL",
+   "unidade_nome": "Pregoeira e Equipe de Apoio",
+   "municipio_nome": "Santa Clara do Sul",
+   "uf": "RS",
+   "numero_sequencial": "215",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "hora de servico tecnico",
+    "horas tecnicas",
+    "suporte tecnico especializado",
+    "gerenciamento eletronico de documentos",
+    "GED",
+    "sistema de gestao publica",
+    "sistema de gestao em saude",
+    "manutencao e suporte de sistemas",
+    "manutencao de sistemas",
+    "locacao de sistema",
+    "manutencao de sistemas informatizados",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "20",
+   "processo": "000206/26",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-29T08:30:00",
+   "encerramento": "2027-01-19T08:25:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DA LICENÇA DE USO E MANUTENÇÃO DE SISTEMA INFORMATIZADO DE GESTÃO PÚBLICA AOS PODERES EXECUTIVO E LEGISLATIVO DO MUNICÍPIO DE SANTA CLARA DO SUL/RS.",
+   "info": "",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Santa-Clara-do-Sul-639/PE-20-2026-2026-533931",
+   "link_pncp": "https://pncp.gov.br/app/editais/94705936000161/2026/215",
+   "n_itens": 30,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "PE_20-2026_-_EDITAL_-_SISTEMA_DE_GEST_O_com_anexos.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/1"
+    },
+    {
+     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_PCP.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/2"
+    },
+    {
+     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_SITE.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/3"
+    },
+    {
+     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_PNCP.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/4"
+    },
+    {
+     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_DOM.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/5"
+    },
+    {
+     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_JORNAL.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/6"
+    },
+    {
+     "titulo": "8718_Comissao_de_Avaliacao_da_Prova_de_Conceito.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/7"
+    },
+    {
+     "titulo": "Portaria_atualizada_8736_-_SISTEMA_INFORMATIZADO_DE_GESTAO_PUBLICA.pdf",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/8"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 17.71195484429398,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "46352746000165-1-000621/2026",
+   "orgao_cnpj": "46352746000165",
+   "orgao_nome": "MUNICIPIO DE BRAGANCA PAULISTA",
+   "unidade_nome": "Bragança Paulista",
+   "municipio_nome": "Bragança Paulista",
+   "uf": "SP",
+   "numero_sequencial": "621",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "hora de servico tecnico",
+    "horas tecnicas",
+    "servicos tecnicos sob demanda",
+    "suporte tecnico especializado",
+    "integracao de sistemas",
+    "tecnologia da informacao",
+    "servicos tecnicos especializados de tecnologia da informacao",
+    "manutencao e suporte de sistemas",
+    "manutencao de sistemas",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "103/2026-RET01",
+   "processo": "39.410/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-30T18:00:00",
+   "encerramento": "2027-01-19T09:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO PARA FORNECIMENTO DE SISTEMA QUE PROMOVA A GESTÃO DA RECUPERAÇÃO DE ATIVOS INCLUINDO ADMINISTRAÇÃO DAS DÍVIDAS (CADASTRO DE DEVEDORES, FICHA INTEGRADA DO CONTRIBUINTE, CENTRAL DE ATENDIMENTO, CONTROLE INTEGRADO DA COBRANÇA, EMISSÃO DE CERTIDÕES, RECEBIMENTO DOS CRÉDITOS, PORTAL DO CONTRIBUINTE, DENTRE OUTROS), PREPARAÇÃO E ACOMPANHAMENTO (GERAÇÃO DE CERTIDÕES DA DÍVIDA ATIVA E CONTROLE DOS HISTÓRICOS DOS PROCESSOS), ANÁLISE E PROCESSAMENTO DAS INFORMAÇÕES E PAINÉIS GERENCIAIS (B.I.), SENDO INTERFACEADO COM O ACOMPANHAMENTO DE PROCESSOS JUDICIAIS DE EXECUÇÃO DE DÍVIDA ATIVA OU AINDA PROCESSOS JUDICIAIS CONTENCIOSOS/TRABALHISTAS.",
+   "info": "",
+   "link_origem": "",
+   "link_pncp": "https://pncp.gov.br/app/editais/46352746000165/2026/621",
+   "n_itens": 5,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL__PE_1032026RET01__assinado",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46352746000165/compras/2026/621/arquivos/1"
+    },
+    {
+     "titulo": "ANEXOS_DO_EDITAL_1032026__RET01_compressed",
+     "tipo": "Outros Documentos",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46352746000165/compras/2026/621/arquivos/2"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46352746000165/compras/2026/621/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 17.75709373318287,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "15126437000305-1-005127/2026",
+   "orgao_cnpj": "15126437000305",
+   "orgao_nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "unidade_nome": "HOSPITAL UNIVERSITÁRIO DE BRASÍLIA",
+   "municipio_nome": "Brasília",
+   "uf": "DF",
+   "numero_sequencial": "5127",
+   "ano": "2026",
+   "esfera_nome": "Não se aplica",
+   "termos": [
+    "TIC"
+   ],
+   "cats": [],
+   "valor": 0.0,
+   "sigiloso": "Compra totalmente sigilosa",
+   "numero": "58",
+   "processo": "23522.006660/2026-58",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-31T08:00:00",
+   "encerramento": "2027-01-15T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de serviços especializados de suporte, manutenção preventiva e corretiva, incluindo o fornecimento de peças de reposição e mão de obra especializada, para os servidores tipo rack, servidores tipo blade (chassis e lâminas), storages e switches, instalados nas dependências do Hospital Universitário de Brasília - HUB.",
+   "info": null,
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15500905000582026",
+   "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5127",
+   "n_itens": 5,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "Edital Pregao Serv TIC (s_DEMO) - Manutencao Storage.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5127/arquivos/2"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5127/arquivos/2",
+    "quantidade": null
+   },
+   "dias": 13.777927066516204,
+   "nota": 54,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "82575812000120-1-000559/2026",
+   "orgao_cnpj": "82575812000120",
+   "orgao_nome": "MUNICIPIO DE PORTO BELO",
+   "unidade_nome": "SECRETARIA MUNICIPAL DE SEGURANÇA PÚBLICA E DEFESA DO CIDADÃO",
+   "municipio_nome": "Porto Belo",
+   "uf": "SC",
+   "numero_sequencial": "559",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "sistema de gestao publica",
+    "locacao de sistema",
+    "locacao de software",
+    "software como servico"
+   ],
+   "cats": [],
+   "valor": 666582.0,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "PCE 94",
+   "processo": "368/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-09T09:00:00",
+   "encerramento": "2027-01-05T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "REGISTRO DE PREÇO - Contratação de empresa especializada para fornecimento de solução tecnológica destinada à gestão da mobilidade urbana compreendendo o fornecimento de licenças de uso de sistemas/aplicativos, equipamentos e solução SaaS para atender às necessidades da Secretaria de Segurança Pública e Defesa do Cidadão da Prefeitura Municipal de Porto Belo/SC, conforme as especificações contidas no Termo de Referência (Anexo I).",
+   "info": null,
+   "link_origem": null,
+   "link_pncp": "https://pncp.gov.br/app/editais/82575812000120/2026/559",
+   "n_itens": 4,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "PE_0942026__Contratacao_empresa_mobilidade_urbana_sistemas_aplicativos_RETIFICADO.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/559/arquivos/2"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/559/arquivos/2",
+    "quantidade": null
+   },
+   "dias": 3.715427066516204,
+   "nota": 53,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "82575812000120-1-000571/2026",
+   "orgao_cnpj": "82575812000120",
+   "orgao_nome": "MUNICIPIO DE PORTO BELO",
+   "unidade_nome": "Prefeitura de Porto Belo/SC",
+   "municipio_nome": "Porto Belo",
+   "uf": "SC",
+   "numero_sequencial": "571",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "sistema de gestao publica",
+    "locacao de sistema",
+    "locacao de software",
+    "software como servico"
+   ],
+   "cats": [],
+   "valor": 666582.0,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "368",
+   "processo": "382 / 2026 - 2126",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": true,
+   "abertura": "2026-12-09T15:00:00",
+   "encerramento": "2027-01-05T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇO - Contratação de empresa especializada para fornecimento de solução tecnológica destinada à gestão da mobilidade urbana compreendendo o fornecimento de licenças de uso de sistemas/aplicativos, equipamentos e solução SaaS para atender às necessidades da Secretaria de Segurança Pública e Defesa do Cidadão da Prefeitura Municipal de Porto Belo/SC, conforme as especificações contidas no Termo de Referência (Anexo I).",
+   "info": "",
+   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SC/Prefeitura-Municipal-de-Porto-Belo-1303/RPE-368-2026-2026-530098",
+   "link_pncp": "https://pncp.gov.br/app/editais/82575812000120/2026/571",
+   "n_itens": 4,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL202694.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/1"
+    },
+    {
+     "titulo": "PE_094-2026_-_Contrata__o_empresa_mobilidade_urbana_sistemas__aplicativos__RETIFICADO_.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/2"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 3.715427066516204,
+   "nota": 53,
    "nova": false
   },
   {
@@ -4064,739 +4726,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/17935388000115/compras/2026/138/arquivos/1",
     "quantidade": null
    },
-   "dias": 7.751390082569444,
-   "nota": 58,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "01614225000109-1-000378/2026",
-   "orgao_cnpj": "01614225000109",
-   "orgao_nome": "MUNICIPIO DE SAPEZAL",
-   "unidade_nome": "MUNICÍPIO DE SAPEZAL/MT",
-   "municipio_nome": "Sapezal",
-   "uf": "MT",
-   "numero_sequencial": "378",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "servicos de programacao"
-   ],
-   "cats": [],
-   "valor": 309626.12,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "101",
-   "processo": "101",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-08T16:42:20",
-   "encerramento": "2027-01-05T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[LICITANET] - FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE LINK DE INTERNET E SERVIÇO DE TRANSPORTE DE DADOS PARA CONEXÃO DAS CÂMERAS DO PROGRAMA VIGIA MAIS MT AO CIOSP-MT E SERVIÇOS DE MANUTENÇÃO, em atendimento ao sistema de videomonitoramento do município de Sapezal-MT.",
-   "info": "",
-   "link_origem": "https://licitanet.com.br/sessao/210693",
-   "link_pncp": "https://pncp.gov.br/app/editais/01614225000109/2026/378",
-   "n_itens": 3,
-   "vol": {
-    "hora": 200
-   },
-   "arquivos": [
-    {
-     "titulo": "210693_editais_1796758874.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/01614225000109/compras/2026/378/arquivos/1"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/01614225000109/compras/2026/378/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 4.751390082569444,
-   "nota": 57,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "76919083000189-1-000222/2026",
-   "orgao_cnpj": "76919083000189",
-   "orgao_nome": "MUNICIPIO DE SIQUEIRA CAMPOS",
-   "unidade_nome": "PREFEITURA MUNICIPAL DE SIQUEIRA CAMPOS - PR",
-   "municipio_nome": "Siqueira Campos",
-   "uf": "PR",
-   "numero_sequencial": "222",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "aplicativos moveis",
-    "OCR",
-    "sistema de gestao publica",
-    "manutencao e suporte de sistemas",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 990158.4,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "CE 21",
-   "processo": "208/2026",
-   "modalidade": "Concorrência - Eletrônica",
-   "srp": false,
-   "abertura": "2026-12-18T09:00:00",
-   "encerramento": "2027-02-17T09:30:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Concessão onerosa para a prestação dos serviços de implantação, operação, gestão, controle, manutenção e exploração do Sistema Integrado de Gestão Urbana e Mobilidade (SIGMU) - Zona Azul, em vias e logradouros públicos do Município de Siqueira Campos/PR, com fornecimento de solução tecnológica integrada, softwares, hardwares, aplicativo, pontos de venda, sinalização, suporte operacional, atendimento ao usuário, fiscalização e monitoramento por câmeras OCR fixas e móveis, conforme condições, quantidades e especificações constantes do Termo de Referência e demais anexos do Edital.",
-   "info": "",
-   "link_origem": "",
-   "link_pncp": "https://pncp.gov.br/app/editais/76919083000189/2026/222",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "3  EDITAL  ZONA AZUL",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/76919083000189/compras/2026/222/arquivos/1"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/76919083000189/compras/2026/222/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 47.77222341590278,
-   "nota": 56,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "83052191000162-1-000001/2027",
-   "orgao_cnpj": "83052191000162",
-   "orgao_nome": "EMPRESA DE PESQUISA AGROPECUARIA E EXTENSAO RURAL DE SANTA CATARINA",
-   "unidade_nome": "EPAGRI - S.A.",
-   "municipio_nome": "Florianópolis",
-   "uf": "SC",
-   "numero_sequencial": "1",
-   "ano": "2027",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "desenvolvimento de sistemas",
-    "desenvolvimento de software",
-    "suporte tecnico especializado",
-    "ciencia de dados",
-    "banco de dados",
-    "software como servico"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "0175/2026",
-   "processo": "11477/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-02T17:00:00",
-   "encerramento": "2027-01-13T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação  de empresa especializada em desenvolvimento de software, ciência de dados, geoprocessamento, banco de  dados  geoespacial  e  agrometeorologia  aplicada  para  concepção,  desenvolvimento,  validação, implantação  e  operacionalização  de  sistema  de  análise  de  risco  climático  agrícola,  cálculo  de probabilidades  e  geração  de  mapas  de  zoneamento  agrícola  e  aptidão  climática  para  o  Estado  de Santa Catarina.",
-   "info": "",
-   "link_origem": "https://licitacoes-e2.bb.com.br/aop-inter-estatico/visualizar-processo-publico/1105015",
-   "link_pncp": "https://pncp.gov.br/app/editais/83052191000162/2027/1",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITAL_PLE_0175_2026.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83052191000162/compras/2027/1/arquivos/1"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/83052191000162/compras/2027/1/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 12.751390082569444,
-   "nota": 54,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "15126437000305-1-000009/2027",
-   "orgao_cnpj": "15126437000305",
-   "orgao_nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-   "unidade_nome": "HOSPITAL DAS CLINICAS DE GOIÁS",
-   "municipio_nome": "Goiânia",
-   "uf": "GO",
-   "numero_sequencial": "9",
-   "ano": "2027",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "manutencao corretiva de sistemas",
-    "suporte tecnico especializado",
-    "manutencao e suporte de sistemas",
-    "suporte e manutencao de software",
-    "software como servico",
-    "manutencao de software",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "12",
-   "processo": "23760.018825/2026-21",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-16T09:00:00",
-   "encerramento": "2027-01-12T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de empresa especializada para prestação de serviços continuados de manutenção preventiva e corretiva, com fornecimento de peças, suporte técnico especializado e atualizações obrigatórias de software, dos acessórios e sistemas instalados por meio do upgrade do acelerador linear Varian Clinac CX n. serie HCX6634, utilizado em procedimentos de radioterapia em pacientes do Hospital das Clínicas da UFG/Ebserh.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15590405000122027",
-   "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2027/9",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "SEI_66411938_Termo_de_Referencia___SEI.pdf",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/2"
-    },
-    {
-     "titulo": "SEI_66625478_CONJUR___Contrato_Serv_Eng__cont_s_DEMO____RCC_3.0.pdf",
-     "tipo": "Minuta do Contrato",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/3"
-    },
-    {
-     "titulo": "Estudo Tecnico Preliminar _ 66410883.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/4"
-    },
-    {
-     "titulo": "SEI_SEDE - 68251575 - CONJUR - Edital Pregao Serv Eng (s_DEMO) - abertura 12-01-2026.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/6"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/9/arquivos/6",
-    "quantidade": null
-   },
-   "dias": 11.751390082569444,
-   "nota": 54,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "15126437000305-1-000073/2027",
-   "orgao_cnpj": "15126437000305",
-   "orgao_nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-   "unidade_nome": "EMPRESA BRASILEIRA DE SERVIÇOS HOSPITALARES",
-   "municipio_nome": "São Luís",
-   "uf": "MA",
-   "numero_sequencial": "73",
-   "ano": "2027",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "transformacao digital"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "3",
-   "processo": "23523.013005/2026-46",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-30T08:00:00",
-   "encerramento": "2027-01-15T10:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Aquisição de Sistemas de Energia Ininterrupta (UPS/Nobreaks), monofásicos e trifásicos, de topologia on-line de dupla conversão, com respectivos bancos de baterias, cabos, conectores, dispositivos de proteção e demais acessórios necessários ao seu pleno funcionamento, compreendendo ainda, nos itens 5, 6 e 7, os serviços de instalação, montagem, interligação do banco de baterias, comissionamento (start-up) e treinamento operacional da equipe da Contratante.",
-   "info": "As propostas deverão atender as especificações contidas no Edital e seus anexos. As demais informações constam no link do Processo.",
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15501005000032027",
-   "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2027/73",
-   "n_itens": 7,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITAL E ANEXOS.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/73/arquivos/1"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2027/73/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 14.793056749236111,
-   "nota": 54,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "07237373000120-1-000094/2026",
-   "orgao_cnpj": "07237373000120",
-   "orgao_nome": "BANCO DO NORDESTE DO BRASIL",
-   "unidade_nome": "BANCO DO NORDESTE DO BRASIL S/A",
-   "municipio_nome": "Fortaleza",
-   "uf": "CE",
-   "numero_sequencial": "94",
-   "ano": "2026",
-   "esfera_nome": "Federal",
-   "termos": [
-    "integracao de sistemas",
-    "seguranca da informacao",
-    "tecnologia da informacao",
-    "manutencao de sistemas",
-    "TIC"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "39",
-   "processo": "2026/90121",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-22T08:00:00",
-   "encerramento": "2027-01-22T09:59:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de sistema integrado de segurança eletrônica, contemplando alarme, controle de acesso físico e gerador de neblina, incluindo instalação, treinamento e manutenção on-site.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17908505000392026",
-   "link_pncp": "https://pncp.gov.br/app/editais/07237373000120/2026/94",
-   "n_itens": 1,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDT_2026_90121_SIST INTEGRADO SEG ELETRONICA -2 versao.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/07237373000120/compras/2026/94/arquivos/2"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/07237373000120/compras/2026/94/arquivos/2",
-    "quantidade": null
-   },
-   "dias": 21.792362304791666,
-   "nota": 54,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "18715532000170-1-000143/2026",
-   "orgao_cnpj": "18715532000170",
-   "orgao_nome": "POLICIA CIVIL DO ESTADO DE MINAS GERAIS",
-   "unidade_nome": "SPGF/DMP",
-   "municipio_nome": "Belo Horizonte",
-   "uf": "MG",
-   "numero_sequencial": "143",
-   "ano": "2026",
-   "esfera_nome": "Estadual",
-   "termos": [
-    "integracao de sistemas",
-    "manutencao e suporte de sistemas",
-    "suporte e manutencao de software",
-    "manutencao de sistemas",
-    "locacao de sistema",
-    "locacao de software",
-    "software como servico",
-    "manutencao de software",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "290",
-   "processo": "1511189 000290/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-30T12:13:31",
-   "encerramento": "2027-01-26T09:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de serviços de telefonia para a Polícia Civil de Minas Gerais",
-   "info": null,
-   "link_origem": "https://www1.compras.mg.gov.br/n/procedimentolei14133/consulta/eletronico/visualizar/2026/290/1511189",
-   "link_pncp": "https://pncp.gov.br/app/editais/18715532000170/2026/143",
-   "n_itens": 28,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Edital",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/1"
-    },
-    {
-     "titulo": "Arquivo.pdf",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/2"
-    },
-    {
-     "titulo": "Retificação de 12/11/2026",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/3"
-    },
-    {
-     "titulo": "Retificação de 16/12/2026",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/4"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/1",
-    "quantidade": null
-   },
-   "ust_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/18715532000170/compras/2026/143/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 25.751390082569447,
-   "nota": 54,
-   "nova": true
-  },
-  {
-   "numero_controle_pncp": "94705936000161-1-000215/2026",
-   "orgao_cnpj": "94705936000161",
-   "orgao_nome": "MUNICIPIO DE SANTA CLARA DO SUL",
-   "unidade_nome": "Pregoeira e Equipe de Apoio",
-   "municipio_nome": "Santa Clara do Sul",
-   "uf": "RS",
-   "numero_sequencial": "215",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "hora de servico tecnico",
-    "horas tecnicas",
-    "suporte tecnico especializado",
-    "gerenciamento eletronico de documentos",
-    "GED",
-    "sistema de gestao publica",
-    "sistema de gestao em saude",
-    "manutencao e suporte de sistemas",
-    "manutencao de sistemas",
-    "locacao de sistema",
-    "manutencao de sistemas informatizados",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "20",
-   "processo": "000206/26",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-29T08:30:00",
-   "encerramento": "2027-01-19T08:25:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO DA LICENÇA DE USO E MANUTENÇÃO DE SISTEMA INFORMATIZADO DE GESTÃO PÚBLICA AOS PODERES EXECUTIVO E LEGISLATIVO DO MUNICÍPIO DE SANTA CLARA DO SUL/RS.",
-   "info": "",
-   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Santa-Clara-do-Sul-639/PE-20-2026-2026-533931",
-   "link_pncp": "https://pncp.gov.br/app/editais/94705936000161/2026/215",
-   "n_itens": 30,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "PE_20-2026_-_EDITAL_-_SISTEMA_DE_GEST_O_com_anexos.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/1"
-    },
-    {
-     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_PCP.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/2"
-    },
-    {
-     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_SITE.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/3"
-    },
-    {
-     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_PNCP.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/4"
-    },
-    {
-     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_DOM.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/5"
-    },
-    {
-     "titulo": "PE_20-2026_-_PUBLICA__O_-_SISTEMA_DE_GEST_O_-_JORNAL.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/6"
-    },
-    {
-     "titulo": "8718_Comissao_de_Avaliacao_da_Prova_de_Conceito.pdf",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/7"
-    },
-    {
-     "titulo": "Portaria_atualizada_8736_-_SISTEMA_INFORMATIZADO_DE_GESTAO_PUBLICA.pdf",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/8"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/94705936000161/compras/2026/215/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 18.72708452701389,
-   "nota": 54,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "46352746000165-1-000621/2026",
-   "orgao_cnpj": "46352746000165",
-   "orgao_nome": "MUNICIPIO DE BRAGANCA PAULISTA",
-   "unidade_nome": "Bragança Paulista",
-   "municipio_nome": "Bragança Paulista",
-   "uf": "SP",
-   "numero_sequencial": "621",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "hora de servico tecnico",
-    "horas tecnicas",
-    "servicos tecnicos sob demanda",
-    "suporte tecnico especializado",
-    "integracao de sistemas",
-    "tecnologia da informacao",
-    "servicos tecnicos especializados de tecnologia da informacao",
-    "manutencao e suporte de sistemas",
-    "manutencao de sistemas",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "103/2026-RET01",
-   "processo": "39.410/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-30T18:00:00",
-   "encerramento": "2027-01-19T09:30:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO PARA FORNECIMENTO DE SISTEMA QUE PROMOVA A GESTÃO DA RECUPERAÇÃO DE ATIVOS INCLUINDO ADMINISTRAÇÃO DAS DÍVIDAS (CADASTRO DE DEVEDORES, FICHA INTEGRADA DO CONTRIBUINTE, CENTRAL DE ATENDIMENTO, CONTROLE INTEGRADO DA COBRANÇA, EMISSÃO DE CERTIDÕES, RECEBIMENTO DOS CRÉDITOS, PORTAL DO CONTRIBUINTE, DENTRE OUTROS), PREPARAÇÃO E ACOMPANHAMENTO (GERAÇÃO DE CERTIDÕES DA DÍVIDA ATIVA E CONTROLE DOS HISTÓRICOS DOS PROCESSOS), ANÁLISE E PROCESSAMENTO DAS INFORMAÇÕES E PAINÉIS GERENCIAIS (B.I.), SENDO INTERFACEADO COM O ACOMPANHAMENTO DE PROCESSOS JUDICIAIS DE EXECUÇÃO DE DÍVIDA ATIVA OU AINDA PROCESSOS JUDICIAIS CONTENCIOSOS/TRABALHISTAS.",
-   "info": "",
-   "link_origem": "",
-   "link_pncp": "https://pncp.gov.br/app/editais/46352746000165/2026/621",
-   "n_itens": 5,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITAL__PE_1032026RET01__assinado",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46352746000165/compras/2026/621/arquivos/1"
-    },
-    {
-     "titulo": "ANEXOS_DO_EDITAL_1032026__RET01_compressed",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/46352746000165/compras/2026/621/arquivos/2"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/46352746000165/compras/2026/621/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 18.77222341590278,
-   "nota": 54,
-   "nova": true
-  },
-  {
-   "numero_controle_pncp": "15126437000305-1-005127/2026",
-   "orgao_cnpj": "15126437000305",
-   "orgao_nome": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-   "unidade_nome": "HOSPITAL UNIVERSITÁRIO DE BRASÍLIA",
-   "municipio_nome": "Brasília",
-   "uf": "DF",
-   "numero_sequencial": "5127",
-   "ano": "2026",
-   "esfera_nome": "Não se aplica",
-   "termos": [
-    "TIC"
-   ],
-   "cats": [],
-   "valor": 0.0,
-   "sigiloso": "Compra totalmente sigilosa",
-   "numero": "58",
-   "processo": "23522.006660/2026-58",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-31T08:00:00",
-   "encerramento": "2027-01-15T10:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "Contratação de serviços especializados de suporte, manutenção preventiva e corretiva, incluindo o fornecimento de peças de reposição e mão de obra especializada, para os servidores tipo rack, servidores tipo blade (chassis e lâminas), storages e switches, instalados nas dependências do Hospital Universitário de Brasília - HUB.",
-   "info": null,
-   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15500905000582026",
-   "link_pncp": "https://pncp.gov.br/app/editais/15126437000305/2026/5127",
-   "n_itens": 5,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "Edital Pregao Serv TIC (s_DEMO) - Manutencao Storage.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5127/arquivos/2"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/5127/arquivos/2",
-    "quantidade": null
-   },
-   "dias": 14.793056749236111,
-   "nota": 54,
-   "nova": true
-  },
-  {
-   "numero_controle_pncp": "16298929000189-1-000039/2026",
-   "orgao_cnpj": "16298929000189",
-   "orgao_nome": "MUNICIPIO DE ADUSTINA",
-   "unidade_nome": "MUNICÍPIO DE ADUSTINA/BA",
-   "municipio_nome": "Adustina",
-   "uf": "BA",
-   "numero_sequencial": "39",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "desenvolvimento de sistemas",
-    "desenvolvimento de software",
-    "desenvolvimento sob demanda",
-    "desenvolvimento e manutencao de sistemas",
-    "desenvolvimento web",
-    "modernizacao de sistemas",
-    "hora de servico tecnico",
-    "horas tecnicas",
-    "servicos tecnicos sob demanda",
-    "suporte tecnico especializado",
-    "gestao documental",
-    "gerenciamento eletronico de documentos",
-    "sistema de gestao publica",
-    "sistema de gestao em saude",
-    "unidade de servico tecnico manutencao",
-    "manutencao e suporte de sistemas",
-    "suporte e manutencao de software",
-    "software como servico",
-    "desenvolvimento de aplicativo",
-    "desenvolvimento de portal",
-    "manutencao de software",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 706376.21,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "024",
-   "processo": "305/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": false,
-   "abertura": "2026-12-09T23:54:52",
-   "encerramento": "2027-01-04T10:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[LICITANET] - Contratação de empresa especializada para fornecimento de solução integrada de sistema de gestão pública municipal, em ambiente online, incluindo licenciamento, implantação, migração de dados, treinamento, suporte técnico, manutenção, provimento de data center e serviços técnicos sob demanda, se necessário, contemplando módulos administrativos, financeiros, contábeis, recursos humanos, contratações públicas, controle interno e transparência em conformidade com o SIAFIC – sistema único e integrado de execução orçamentária, administração financeira e controle, devendo a solução possuir base de dados única no âmbito do ente federativo, com integração entre os órgãos e entidades abrangidos, observadas a autonomia administrativa e financeira de cada órgão, a segregação de acesso por perfis e a rastreabilidade das informações, visando à modernização da gestão, integração de processos e atendimento às exigências legais e de governança, cujas descrições e condições de entrega estão detalhadas no Termo de Referência, anexo I, parte integrante do ato convocatório.",
-   "info": "",
-   "link_origem": "https://licitanet.com.br/sessao/210572",
-   "link_pncp": "https://pncp.gov.br/app/editais/16298929000189/2026/39",
-   "n_itens": 73,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "210572_editais_1796681709.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/1"
-    },
-    {
-     "titulo": "210572_editais_1796872265.zip",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/2"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 3.793056749236111,
-   "nota": 53,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "82575812000120-1-000559/2026",
-   "orgao_cnpj": "82575812000120",
-   "orgao_nome": "MUNICIPIO DE PORTO BELO",
-   "unidade_nome": "SECRETARIA MUNICIPAL DE SEGURANÇA PÚBLICA E DEFESA DO CIDADÃO",
-   "municipio_nome": "Porto Belo",
-   "uf": "SC",
-   "numero_sequencial": "559",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "sistema de gestao publica",
-    "locacao de sistema",
-    "locacao de software",
-    "software como servico"
-   ],
-   "cats": [],
-   "valor": 666582.0,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "PCE 94",
-   "processo": "368/2026",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-09T09:00:00",
-   "encerramento": "2027-01-05T08:30:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "REGISTRO DE PREÇO - Contratação de empresa especializada para fornecimento de solução tecnológica destinada à gestão da mobilidade urbana compreendendo o fornecimento de licenças de uso de sistemas/aplicativos, equipamentos e solução SaaS para atender às necessidades da Secretaria de Segurança Pública e Defesa do Cidadão da Prefeitura Municipal de Porto Belo/SC, conforme as especificações contidas no Termo de Referência (Anexo I).",
-   "info": null,
-   "link_origem": null,
-   "link_pncp": "https://pncp.gov.br/app/editais/82575812000120/2026/559",
-   "n_itens": 4,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "PE_0942026__Contratacao_empresa_mobilidade_urbana_sistemas_aplicativos_RETIFICADO.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/559/arquivos/2"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/559/arquivos/2",
-    "quantidade": null
-   },
-   "dias": 4.7305567492361105,
-   "nota": 53,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "82575812000120-1-000571/2026",
-   "orgao_cnpj": "82575812000120",
-   "orgao_nome": "MUNICIPIO DE PORTO BELO",
-   "unidade_nome": "Prefeitura de Porto Belo/SC",
-   "municipio_nome": "Porto Belo",
-   "uf": "SC",
-   "numero_sequencial": "571",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "sistema de gestao publica",
-    "locacao de sistema",
-    "locacao de software",
-    "software como servico"
-   ],
-   "cats": [],
-   "valor": 666582.0,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "368",
-   "processo": "382 / 2026 - 2126",
-   "modalidade": "Pregão - Eletrônico",
-   "srp": true,
-   "abertura": "2026-12-09T15:00:00",
-   "encerramento": "2027-01-05T08:30:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇO - Contratação de empresa especializada para fornecimento de solução tecnológica destinada à gestão da mobilidade urbana compreendendo o fornecimento de licenças de uso de sistemas/aplicativos, equipamentos e solução SaaS para atender às necessidades da Secretaria de Segurança Pública e Defesa do Cidadão da Prefeitura Municipal de Porto Belo/SC, conforme as especificações contidas no Termo de Referência (Anexo I).",
-   "info": "",
-   "link_origem": "https://www.portaldecompraspublicas.com.br/processos/SC/Prefeitura-Municipal-de-Porto-Belo-1303/RPE-368-2026-2026-530098",
-   "link_pncp": "https://pncp.gov.br/app/editais/82575812000120/2026/571",
-   "n_itens": 4,
-   "vol": {},
-   "arquivos": [
-    {
-     "titulo": "EDITAL202694.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/1"
-    },
-    {
-     "titulo": "PE_094-2026_-_Contrata__o_empresa_mobilidade_urbana_sistemas__aplicativos__RETIFICADO_.pdf",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/2"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/82575812000120/compras/2026/571/arquivos/1",
-    "quantidade": null
-   },
-   "dias": 4.7305567492361105,
+   "dias": 6.736260399849537,
    "nota": 53,
    "nova": false
   },
@@ -4842,7 +4772,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/51258192000171/compras/2027/1/arquivos/1",
     "quantidade": null
    },
-   "dias": 18.751390082569444,
+   "dias": 17.736260399849538,
    "nota": 52,
    "nova": false
   },
@@ -4886,7 +4816,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/00671513000124/compras/2026/153/arquivos/1",
     "quantidade": null
    },
-   "dias": 11.813890082569444,
+   "dias": 10.798760399849538,
    "nota": 52,
    "nova": false
   },
@@ -4936,7 +4866,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/01146604000103/compras/2026/195/arquivos/1",
     "quantidade": null
    },
-   "dias": 14.750695638125,
+   "dias": 13.735565955405093,
    "nota": 52,
    "nova": false
   },
@@ -4986,7 +4916,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/20527/arquivos/3",
     "quantidade": null
    },
-   "dias": 45.793056749236115,
+   "dias": 44.7779270665162,
    "nota": 52,
    "nova": false
   },
@@ -5070,7 +5000,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15344304000143/compras/2026/34/arquivos/1",
     "quantidade": null
    },
-   "dias": 5.750695638124999,
+   "dias": 4.735565955405093,
    "nota": 49,
    "nova": false
   },
@@ -5117,9 +5047,126 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/15126437000305/compras/2026/4538/arquivos/3",
     "quantidade": null
    },
-   "dias": 6.771528971458333,
+   "dias": 5.756399288738426,
    "nota": 49,
    "nova": false
+  },
+  {
+   "numero_controle_pncp": "16298929000189-1-000039/2026",
+   "orgao_cnpj": "16298929000189",
+   "orgao_nome": "MUNICIPIO DE ADUSTINA",
+   "unidade_nome": "MUNICÍPIO DE ADUSTINA/BA",
+   "municipio_nome": "Adustina",
+   "uf": "BA",
+   "numero_sequencial": "39",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "desenvolvimento de sistemas",
+    "desenvolvimento de software",
+    "desenvolvimento sob demanda",
+    "desenvolvimento e manutencao de sistemas",
+    "desenvolvimento web",
+    "modernizacao de sistemas",
+    "hora de servico tecnico",
+    "horas tecnicas",
+    "servicos tecnicos sob demanda",
+    "suporte tecnico especializado",
+    "gestao documental",
+    "gerenciamento eletronico de documentos",
+    "sistema de gestao publica",
+    "sistema de gestao em saude",
+    "unidade de servico tecnico manutencao",
+    "manutencao e suporte de sistemas",
+    "suporte e manutencao de software",
+    "software como servico",
+    "desenvolvimento de aplicativo",
+    "desenvolvimento de portal",
+    "manutencao de software",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 706376.21,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "024",
+   "processo": "305/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-09T23:54:52",
+   "encerramento": "2027-01-04T10:00:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "[LICITANET] - Contratação de empresa especializada para fornecimento de solução integrada de sistema de gestão pública municipal, em ambiente online, incluindo licenciamento, implantação, migração de dados, treinamento, suporte técnico, manutenção, provimento de data center e serviços técnicos sob demanda, se necessário, contemplando módulos administrativos, financeiros, contábeis, recursos humanos, contratações públicas, controle interno e transparência em conformidade com o SIAFIC – sistema único e integrado de execução orçamentária, administração financeira e controle, devendo a solução possuir base de dados única no âmbito do ente federativo, com integração entre os órgãos e entidades abrangidos, observadas a autonomia administrativa e financeira de cada órgão, a segregação de acesso por perfis e a rastreabilidade das informações, visando à modernização da gestão, integração de processos e atendimento às exigências legais e de governança, cujas descrições e condições de entrega estão detalhadas no Termo de Referência, anexo I, parte integrante do ato convocatório.",
+   "info": "",
+   "link_origem": "https://licitanet.com.br/sessao/210572",
+   "link_pncp": "https://pncp.gov.br/app/editais/16298929000189/2026/39",
+   "n_itens": 73,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "210572_editais_1796681709.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/1"
+    },
+    {
+     "titulo": "210572_editais_1796872265.zip",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/2"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/16298929000189/compras/2026/39/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 2.7779270665162037,
+   "nota": 48,
+   "nova": false
+  },
+  {
+   "numero_controle_pncp": "83102855000150-1-000140/2026",
+   "orgao_cnpj": "83102855000150",
+   "orgao_nome": "MUNICIPIO DE NAVEGANTES",
+   "unidade_nome": "Secretaria de Planejamento, Adm e Finanças – SEPAF",
+   "municipio_nome": "Navegantes",
+   "uf": "SC",
+   "numero_sequencial": "140",
+   "ano": "2026",
+   "esfera_nome": "Municipal",
+   "termos": [
+    "servicos tecnicos sob demanda",
+    "suporte tecnico especializado",
+    "manutencao e suporte de sistemas",
+    "suporte e manutencao de sistemas"
+   ],
+   "cats": [],
+   "valor": 427531.68,
+   "sigiloso": "Compra sem sigilo",
+   "numero": "PCE 161",
+   "processo": "161/2026",
+   "modalidade": "Pregão - Eletrônico",
+   "srp": false,
+   "abertura": "2026-12-07T08:30:00",
+   "encerramento": "2027-01-06T08:30:00",
+   "situacao": "Divulgada no PNCP",
+   "objeto": "Contratação de empresa especializada para prestação continuada de serviços de telefonia fixa baseada em tecnologia IP - VoIP, compreendendo central PABX IP, serviços de telecomunicações, conectividade, equipamentos em comodato, portabilidade, manutenção, suporte técnico e sistema de gerenciamento, para atendimento às demandas da Administração Pública Municipal de Navegantes/SC, incluindo fundos, fundações e autarquias.",
+   "info": null,
+   "link_origem": null,
+   "link_pncp": "https://pncp.gov.br/app/editais/83102855000150/2026/140",
+   "n_itens": 1,
+   "vol": {},
+   "arquivos": [
+    {
+     "titulo": "EDITAL  5.pdf",
+     "tipo": "Edital",
+     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/83102855000150/compras/2026/140/arquivos/1"
+    }
+   ],
+   "pf_doc": {
+    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/83102855000150/compras/2026/140/arquivos/1",
+    "quantidade": null
+   },
+   "dias": 4.715427066516204,
+   "nota": 47,
+   "nova": true
   },
   {
    "numero_controle_pncp": "95990255000155-1-000095/2026",
@@ -5163,7 +5210,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/95990255000155/compras/2026/95/arquivos/1",
     "quantidade": null
    },
-   "dias": 4.6993067492361105,
+   "dias": 3.684177066516204,
    "nota": 47,
    "nova": false
   },
@@ -5247,7 +5294,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/97761407000173/compras/2026/471/arquivos/2",
     "quantidade": null
    },
-   "dias": 6.729862304791666,
+   "dias": 5.714732622071759,
    "nota": 47,
    "nova": false
   },
@@ -5302,7 +5349,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/83102293000145/compras/2026/377/arquivos/4",
     "quantidade": null
    },
-   "dias": 5.876390082569444,
+   "dias": 4.861260399849537,
    "nota": 47,
    "nova": false
   },
@@ -5352,164 +5399,8 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/48197859000169/compras/2026/6/arquivos/1"
     }
    ],
-   "dias": 5.7930567492361105,
+   "dias": 4.777927066516204,
    "nota": 43,
-   "nova": false
-  },
-  {
-   "numero_controle_pncp": "05106805000138-1-000017/2026",
-   "orgao_cnpj": "05106805000138",
-   "orgao_nome": "FUNDO MUNICIPAL DE SAUDE - C. A. DE GOIAS",
-   "unidade_nome": "FMS CAMPO ALEGRE DE GOIAS",
-   "municipio_nome": "Campo Alegre de Goiás",
-   "uf": "GO",
-   "numero_sequencial": "17",
-   "ano": "2026",
-   "esfera_nome": "Municipal",
-   "termos": [
-    "servicos de programacao",
-    "hora de servico tecnico",
-    "horas tecnicas",
-    "manutencao corretiva de sistemas",
-    "suporte tecnico especializado",
-    "sistema de gestao em saude",
-    "manutencao e suporte de sistemas",
-    "locacao de sistema",
-    "manutencao de sistemas informatizados",
-    "suporte e manutencao de sistemas"
-   ],
-   "cats": [],
-   "valor": 12906029.76,
-   "sigiloso": "Compra sem sigilo",
-   "numero": "(6167) | 3-0",
-   "processo": "16145/2026",
-   "modalidade": "Credenciamento",
-   "srp": false,
-   "abertura": "2027-01-04T08:00:00",
-   "encerramento": "2027-12-31T08:00:00",
-   "situacao": "Divulgada no PNCP",
-   "objeto": "CREDENCIAMENTO DE PRESTADORES DE SERVIÇOS EM SAÚDE (PESSOA JURÍDICA) PARA A SECRETARIA DE SAÚDE E SANEAMENTO BÁSICO DE CAMPO ALEGRE DE GOIÁS/GO",
-   "info": null,
-   "link_origem": null,
-   "link_pncp": "https://pncp.gov.br/app/editais/05106805000138/2026/17",
-   "n_itens": 77,
-   "vol": {
-    "hora": 252,
-    "pagina": 36
-   },
-   "arquivos": [
-    {
-     "titulo": "05e7973f-9a42-432e-bef0-6cfbe0e68a5f",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/1"
-    },
-    {
-     "titulo": "DOCUMENTO DE FORMALIZAÇÃO - CREDENCIAMENTO",
-     "tipo": "Documento de Formalização da Demanda - DFD",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/2"
-    },
-    {
-     "titulo": "ESTUDO TECNICO PRELIMINAR - 2026",
-     "tipo": "Estudo Técnico Preliminar",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/3"
-    },
-    {
-     "titulo": "FASE INTERNA credenciamento",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/4"
-    },
-    {
-     "titulo": "MAPA DE RISCOS",
-     "tipo": "Mapa de Riscos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/5"
-    },
-    {
-     "titulo": "termo de referencia",
-     "tipo": "Termo de Referência",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/6"
-    },
-    {
-     "titulo": "6-DECLARAÇÃO DE NÃO FRACIONAMENTO A",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/7"
-    },
-    {
-     "titulo": "8-AUTORIZAÇÃO DE DESPESA",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/8"
-    },
-    {
-     "titulo": "DECRETO - SAÚDE",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/9"
-    },
-    {
-     "titulo": "MAPA DE PREÇOS (4)",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/10"
-    },
-    {
-     "titulo": "EDITAL - CRED. 004",
-     "tipo": "Edital",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/11"
-    },
-    {
-     "titulo": "CERTIDÃO DE PUBLICAÇÃO",
-     "tipo": "Aviso de Contratação Direta",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/12"
-    },
-    {
-     "titulo": "MAPA DE RISCOS",
-     "tipo": "Mapa de Riscos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/13"
-    },
-    {
-     "titulo": "ATA DA REUNIÃO DO CONSELHO MUNICIPAL DE SAÚDE",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/14"
-    },
-    {
-     "titulo": "DESPACHO DE AUTORIZAÇÃO",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/15"
-    },
-    {
-     "titulo": "ORÇAMENTO",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/16"
-    },
-    {
-     "titulo": "RELATÓRIO DE ESTIMATIVA DE DESPESA",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/17"
-    },
-    {
-     "titulo": "PLANILHA DE PROFISSINAIS, CLÍNICAS E LABORATORIOS E VALORES",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/18"
-    },
-    {
-     "titulo": "RESOLUÇÃO DO CONSELHO MUNICIPAL DE SAÚDE",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/19"
-    },
-    {
-     "titulo": "TERMO DE REFERÊNCIA",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/20"
-    },
-    {
-     "titulo": "PARECER_PREVIO_CREDENCIAMENTO_003-2026_-_EMPRESAS_ESPECIALIZADAS_PARA_PRESTAÇÃO_DE_SERVIÇOS_NA_ÁREA_DA_SAÚDE",
-     "tipo": "Outros Documentos",
-     "url": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/21"
-    }
-   ],
-   "pf_doc": {
-    "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/05106805000138/compras/2026/17/arquivos/11",
-    "quantidade": null
-   },
-   "dias": 364.7097234159028,
-   "nota": 76,
    "nova": false
   },
   {
@@ -5524,6 +5415,7 @@
    "esfera_nome": "Federal",
    "termos": [
     "fabrica de software",
+    "desenvolvimento de sistemas",
     "desenvolvimento de software",
     "desenvolvimento e manutencao de sistemas",
     ".net",
@@ -5564,7 +5456,7 @@
      "url": "https://pncp.gov.br/pncp-api/v1/orgaos/62655246000159/compras/2024/145/arquivos/1"
     }
    ],
-   "dias": 180.75139008256946,
+   "dias": 179.73626039984953,
    "nota": 86,
    "nova": false
   },
@@ -5613,7 +5505,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/25086604000123/compras/2025/13/arquivos/1",
     "quantidade": null
    },
-   "dias": 308.37639008256946,
+   "dias": 307.3612603998495,
    "nota": 58,
    "nova": false
   },
@@ -5662,7 +5554,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/25086604000123/compras/2025/16/arquivos/2",
     "quantidade": null
    },
-   "dias": 309.37637850849535,
+   "dias": 308.3612488257755,
    "nota": 58,
    "nova": false
   },
@@ -5820,7 +5712,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/10882594000165/compras/2026/122/arquivos/4",
     "quantidade": null
    },
-   "dias": 111.12639008256946,
+   "dias": 110.11126039984953,
    "nota": 58,
    "nova": false
   },
@@ -5881,7 +5773,7 @@
     "arquivo": "https://pncp.gov.br/pncp-api/v1/orgaos/08184111000107/compras/2026/30/arquivos/1",
     "quantidade": null
    },
-   "dias": 82.375695638125,
+   "dias": 81.3605659554051,
    "nota": 52,
    "nova": false
   }

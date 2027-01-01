@@ -1,11 +1,8 @@
 *🧠 BUSCA DIÁRIA — CONSULTORIA EM TECNOLOGIA*
-Fonte: PNCP (pncp.gov.br), verificado em 31/12/2026 18:53 (Brasília).
-35 palavras-chave · 613 editais examinados · *6 com proposta aberta* · soma estimada R$ 6.218.163,44
-🆕 Novas desde a busca anterior: 1 · ⏳ Encerram em até 3 dias: 0
+Fonte: PNCP (pncp.gov.br), verificado em 01/01/2027 20:03 (Brasília).
+35 palavras-chave · 611 editais examinados · *6 com proposta aberta* · soma estimada R$ 6.218.163,44
+🆕 Novas desde a busca anterior: 0 · ⏳ Encerram em até 3 dias: 0
 Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
-
-*🆕 NOVAS (1)*
-• CONSELHO REGIONAL DE ADMINISTRACAO DE SANTA CATARINA - CRA/SC (SC) — valor R$ 255.865,20 — até 18/01/2027 — https://pncp.gov.br/app/editais/76557032000154/2026/26
 
 *⭐ PREGÕES E CONCORRÊNCIAS, POR NOTA (6)*
 
@@ -17,7 +14,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 15.850.000 páginas/imagens · 1.500 horas técnicas
 💵 R$ 28.634,68/mês × 180 meses
 📅 Abertura das propostas: 17/12/2026 09:00
-⏳ Propostas até: 12/01/2027 08:00 (faltam 11 dias)
+⏳ Propostas até: 12/01/2027 08:00 (faltam 10 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/76105634000170/2026/321
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/1
@@ -30,7 +27,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 300 horas técnicas
 📅 Abertura das propostas: 28/12/2026 00:00
-⏳ Propostas até: 14/01/2027 09:29 (faltam 13 dias)
+⏳ Propostas até: 14/01/2027 09:29 (faltam 12 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/59307595000175/2026/262
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/59307595000175/compras/2026/262/arquivos/1
@@ -43,7 +40,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 628.000,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 06/01/2027 10:00 (faltam 5 dias)
+⏳ Propostas até: 06/01/2027 10:00 (faltam 4 dias)
 ⭐ Nota 71/100
 🔗 https://pncp.gov.br/app/editais/17312597000102/2026/7
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/17312597000102/compras/2026/7/arquivos/3
@@ -56,7 +53,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 180.056,64
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 22/12/2026 13:00
-⏳ Propostas até: 13/01/2027 09:30 (faltam 12 dias)
+⏳ Propostas até: 13/01/2027 09:30 (faltam 11 dias)
 ⭐ Nota 70/100
 🔗 https://pncp.gov.br/app/editais/44720530000180/2026/53
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/44720530000180/compras/2026/53/arquivos/1
@@ -69,20 +66,20 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 29/12/2026 08:00
-⏳ Propostas até: 15/01/2027 08:59 (faltam 14 dias)
+⏳ Propostas até: 15/01/2027 08:59 (faltam 13 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/62577929000135/2026/35
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/62577929000135/compras/2026/35/arquivos/5
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*6. 🏛️ CONSELHO REGIONAL DE ADMINISTRACAO DE SANTA CATARINA - CRA/SC* 🆕
+*6. 🏛️ CONSELHO REGIONAL DE ADMINISTRACAO DE SANTA CATARINA - CRA/SC*
 📍 Florianópolis/SC
 📑 Pregão - Eletrônico nº 16 · Processo 476916.004528/2026-22
 📋 Contratação de serviço especializado de Encarregado pelo Tratamento de Dados Pessoais (DPOaaS), com disponibilização de plataforma tecnológica em modelo Software as a Service (SaaS), para apoio à gestão da privacidade e proteção de dados pessoais, visando à ad
 💰 R$ 255.865,20
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 30/12/2026 11:45
-⏳ Propostas até: 18/01/2027 14:00 (faltam 17 dias)
+⏳ Propostas até: 18/01/2027 14:00 (faltam 16 dias)
 ⭐ Nota 60/100
 🔗 https://pncp.gov.br/app/editais/76557032000154/2026/26
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76557032000154/compras/2026/26/arquivos/1

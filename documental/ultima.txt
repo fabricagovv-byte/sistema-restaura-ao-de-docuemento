@@ -1,11 +1,8 @@
 *📂 BUSCA DIÁRIA — DIGITALIZAÇÃO, INDEXAÇÃO E GESTÃO DOCUMENTAL*
-Fonte: PNCP (pncp.gov.br), verificado em 31/12/2026 14:55 (Brasília).
-37 palavras-chave · 1.208 editais examinados · *21 com proposta aberta* · soma estimada R$ 27.370.843,31
-🆕 Novas desde a busca anterior: 1 · ⏳ Encerram em até 3 dias: 0
+Fonte: PNCP (pncp.gov.br), verificado em 01/01/2027 15:15 (Brasília).
+37 palavras-chave · 1.191 editais examinados · *21 com proposta aberta* · soma estimada R$ 27.370.843,31
+🆕 Novas desde a busca anterior: 0 · ⏳ Encerram em até 3 dias: 0
 Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de proposta aberto. Confira sempre o edital.
-
-*🆕 NOVAS (1)*
-• MUNICIPIO DE PORTAO (RS) — valor R$ 126.000,00 — até 22/01/2027 — https://pncp.gov.br/app/editais/87344016000108/2026/818
 
 *⭐ PREGÕES E CONCORRÊNCIAS, POR NOTA (21)*
 
@@ -16,7 +13,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 5.510.669,60
 📦 250 horas técnicas · 6.000.000 páginas/imagens
 📅 Abertura das propostas: 03/12/2026 08:00
-⏳ Propostas até: 11/01/2027 09:00 (faltam 10 dias)
+⏳ Propostas até: 11/01/2027 09:00 (faltam 9 dias)
 ⭐ Nota 96/100
 🔗 https://pncp.gov.br/app/editais/95422986000102/2026/340
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/95422986000102/compras/2026/340/arquivos/1
@@ -29,7 +26,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 6.070.575,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 17/12/2026 11:41
-⏳ Propostas até: 20/01/2027 09:00 (faltam 19 dias)
+⏳ Propostas até: 20/01/2027 09:00 (faltam 18 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/18715599000105/2025/756
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18715599000105/compras/2025/756/arquivos/1
@@ -42,7 +39,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 4.261.492,56
 📦 1 metros lineares
 📅 Abertura das propostas: 28/12/2026 08:00
-⏳ Propostas até: 12/01/2027 10:00 (faltam 11 dias)
+⏳ Propostas até: 12/01/2027 10:00 (faltam 10 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/04892707002316/2026/23
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04892707002316/compras/2026/23/arquivos/1
@@ -55,7 +52,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 720.000,00
 📦 600.000 páginas/imagens
 📅 Abertura das propostas: 23/12/2026 08:00
-⏳ Propostas até: 11/01/2027 08:00 (faltam 10 dias)
+⏳ Propostas até: 11/01/2027 08:00 (faltam 9 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/09485046000112/2026/22
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/09485046000112/compras/2026/22/arquivos/1
@@ -68,7 +65,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 706.645,69
 📦 17.481 páginas/imagens
 📅 Abertura das propostas: 03/12/2026 10:00
-⏳ Propostas até: 12/01/2027 10:00 (faltam 11 dias)
+⏳ Propostas até: 12/01/2027 10:00 (faltam 10 dias)
 ⭐ Nota 86/100
 🔗 https://pncp.gov.br/app/editais/03979572000152/2026/37
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03979572000152/compras/2026/37/arquivos/9
@@ -82,7 +79,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 15.850.000 páginas/imagens · 1.500 horas técnicas
 💵 R$ 28.634,68/mês × 180 meses
 📅 Abertura das propostas: 17/12/2026 09:00
-⏳ Propostas até: 12/01/2027 08:00 (faltam 11 dias)
+⏳ Propostas até: 12/01/2027 08:00 (faltam 10 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/76105634000170/2026/321
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76105634000170/compras/2026/321/arquivos/1
@@ -95,7 +92,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 SIGILOSO
 📦 7.500.000 páginas/imagens · 15.000 caixas
 📅 Abertura das propostas: 18/12/2026 09:00
-⏳ Propostas até: 20/01/2027 08:59 (faltam 19 dias)
+⏳ Propostas até: 20/01/2027 08:59 (faltam 18 dias)
 ⭐ Nota 82/100
 🔗 https://pncp.gov.br/app/editais/81531162000158/2026/293
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/81531162000158/compras/2026/293/arquivos/1
@@ -108,7 +105,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 1.391.634,19
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 16/12/2026 09:00
-⏳ Propostas até: 05/01/2027 08:55 (faltam 4 dias)
+⏳ Propostas até: 05/01/2027 08:55 (faltam 3 dias)
 ⭐ Nota 77/100
 🔗 https://pncp.gov.br/app/editais/04329527000115/2026/28
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04329527000115/compras/2026/28/arquivos/1
@@ -121,26 +118,13 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 942.904,80
 📦 250 metros lineares · 200.000 páginas/imagens · 100 horas técnicas
 📅 Abertura das propostas: 06/01/2027 09:30
-⏳ Propostas até: 20/01/2027 09:30 (faltam 19 dias)
+⏳ Propostas até: 20/01/2027 09:30 (faltam 18 dias)
 ⭐ Nota 72/100
 🔗 https://pncp.gov.br/app/editais/02039613000168/2026/24
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/02039613000168/compras/2026/24/arquivos/2
 
-*10. 🏛️ MUNICIPIO DE AGUA CLARA*
-📍 Água Clara/MS
-📑 Pregão - Eletrônico nº 061 · Processo 197/2026
-📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO, SOB MODELO DE LOCAÇÃO, DE SOLUÇÃO WEB DE GESTÃO ELETRÔNICA DE DOCUMENTOS - GED DESTINADA À DIGITALIZAÇÃO, ORGANIZAÇÃO, ARMAZENAMENTO, PESQUISA, CONSULTA E EXPORTAÇÃO DO ACERVO DOCUMENTAL ARQUIVADO, IN
-💰 R$ 411.974,56
-📦 NÃO LOCALIZADO nos itens
-📅 Abertura das propostas: 14/12/2026 08:00
-⏳ Propostas até: 08/01/2027 08:59 (faltam 7 dias)
-⭐ Nota 70/100
-🔗 https://pncp.gov.br/app/editais/03184066000177/2026/129
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/1
-📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
-
-*11. 🏛️ MUNICIPIO DE CAMPANHA*
+*10. 🏛️ MUNICIPIO DE CAMPANHA*
 📍 Campanha/MG
 📑 Pregão - Eletrônico nº 60 · Processo 164
 📋 [Portal de Compras Públicas] - contratação de empresa especializada para prestação de serviços de licenciamento, por prazo determinado locação, de Sistema de Gestão Eletrônica de Documentos Processo Digital, Portal de Serviços, Domicílio Eletrônico do Cidadão 
@@ -148,88 +132,101 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 200 horas técnicas
 💵 R$ 6.655,51/mês × 12 meses
 📅 Abertura das propostas: 18/12/2026 18:00
-⏳ Propostas até: 12/01/2027 13:00 (faltam 11 dias)
+⏳ Propostas até: 12/01/2027 13:00 (faltam 10 dias)
 ⭐ Nota 66/100
 🔗 https://pncp.gov.br/app/editais/18712174000142/2026/181
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/18712174000142/compras/2026/181/arquivos/3
 
-*12. 🏛️ MUNICIPIO DE SANTANA DO PARAISO*
+*11. 🏛️ MUNICIPIO DE SANTANA DO PARAISO*
 📍 Santana do Paraíso/MG
 📑 Pregão - Eletrônico nº 059 · Processo 121/2026
 📋 Contratação integrada de empresa especializada para a disponibilização de software de Gerenciamento Eletrônico de Documentos (GED) em arquitetura híbrida, associada à locação de equipamentos de digitalização integrados ao sistema, à execução dos serviços de im
 💰 R$ 26.864,05
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 23/12/2026 18:00
-⏳ Propostas até: 15/01/2027 13:00 (faltam 14 dias)
+⏳ Propostas até: 15/01/2027 13:00 (faltam 13 dias)
 ⭐ Nota 66/100
 🔗 https://pncp.gov.br/app/editais/38515573000120/2026/196
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/38515573000120/compras/2026/196/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*13. 🏛️ CAMARA MUNICIPAL DE MATAO*
+*12. 🏛️ CAMARA MUNICIPAL DE MATAO*
 📍 Matão/SP
 📑 Pregão - Eletrônico nº 37 · Processo 002/2026
 📋 Contratação de empresa prestadora de serviços técnicos profissionais jurídicos especializados e de tecnologia da informação para realizar a compilação, indexação e consolidação dos diplomas legais do Município de Matão, compreendendo Leis Ordinárias, Leis Comp
 💰 R$ 22.931,63
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 15/12/2026 09:00
-⏳ Propostas até: 11/01/2027 09:00 (faltam 10 dias)
+⏳ Propostas até: 11/01/2027 09:00 (faltam 9 dias)
 ⭐ Nota 66/100
 🔗 https://pncp.gov.br/app/editais/64925092000101/2026/82
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/64925092000101/compras/2026/82/arquivos/2
 
-*14. 🏛️ ESTADO DO CEARA*
-📍 Fortaleza/CE
-📑 Pregão - Eletrônico nº 1536 · Processo 10061.031755/2026-32
-📋 O objeto da licitação é a prestação dos serviços de Gestão Documental e Arquivística, nas condições estabelecidas neste edital e seus anexos.
-💰 R$ 270.700,00
+*13. 🏛️ MUNICIPIO DE AGUA CLARA*
+📍 Água Clara/MS
+📑 Pregão - Eletrônico nº 061 · Processo 197/2026
+📋 CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA DISPONIBILIZAÇÃO, SOB MODELO DE LOCAÇÃO, DE SOLUÇÃO WEB DE GESTÃO ELETRÔNICA DE DOCUMENTOS - GED DESTINADA À DIGITALIZAÇÃO, ORGANIZAÇÃO, ARMAZENAMENTO, PESQUISA, CONSULTA E EXPORTAÇÃO DO ACERVO DOCUMENTAL ARQUIVADO, IN
+💰 R$ 411.974,56
 📦 NÃO LOCALIZADO nos itens
-📅 Abertura das propostas: 22/12/2026 08:00
-⏳ Propostas até: 08/01/2027 10:30 (faltam 7 dias)
-⭐ Nota 64/100
-🔗 https://pncp.gov.br/app/editais/07954480000179/2026/28159
-📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1
+📅 Abertura das propostas: 14/12/2026 08:00
+⏳ Propostas até: 08/01/2027 08:59 (faltam 6 dias)
+⭐ Nota 65/100
+🔗 https://pncp.gov.br/app/editais/03184066000177/2026/129
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/03184066000177/compras/2026/129/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*15. 🏛️ MUNICIPIO DE PORTAO* 🆕
+*14. 🏛️ MUNICIPIO DE PORTAO*
 📍 Portão/RS
 📑 Pregão - Eletrônico nº 90 · Processo 9986
 📋 [Portal de Compras Públicas] - SERVIÇOS DE GERENCIAMENTO ELETRÔNICO DE DOCUMENTOS/GED E ASSESSORIA ARQUIVÍSTICA COM TRANSFERÊNCIA DE CONHECIMENTO
 💰 R$ 126.000,00
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 04/01/2027 08:00
-⏳ Propostas até: 22/01/2027 08:59 (faltam 21 dias)
+⏳ Propostas até: 22/01/2027 08:59 (faltam 20 dias)
 ⭐ Nota 64/100
 🔗 https://pncp.gov.br/app/editais/87344016000108/2026/818
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/87344016000108/compras/2026/818/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
-*16. 🏛️ MINISTERIO PUBLICO DA UNIAO*
+*15. 🏛️ MINISTERIO PUBLICO DA UNIAO*
 📍 Brasília/DF
 📑 Pregão - Eletrônico nº 158 · Processo 1.00.000.008916/2026-08 · SRP
 📋 Registro de preços para prestação de serviços de tratamento de acervo documental e gestão da informação dos documentos das áreas administrativa e finalística das unidades do Ministério Público Federal – MPF.
 💰 R$ 668.217,15
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 01/04/2027 09:00
-⏳ Propostas até: 15/04/2027 18:00 (faltam 105 dias)
+⏳ Propostas até: 15/04/2027 18:00 (faltam 104 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/26989715000102/2026/2054
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1
 📥 TR: https://pncp.gov.br/pncp-api/v1/orgaos/26989715000102/compras/2026/2054/arquivos/1
 
-*17. 🏛️ GOIANIA CAMARA MUNICIPAL DE GOIANIA*
+*16. 🏛️ GOIANIA CAMARA MUNICIPAL DE GOIANIA*
 📍 Goiânia/GO
 📑 Pregão - Eletrônico nº 2 · Processo 00000.003036.2026-92
 📋 Contratação de serviços de Empresa Especializada para prestar à Câmara Municipal de Goiânia - CMG os serviços de GUARDA EXTERNA, COLETA, TRANSPORTE, ARMAZENAGEM, MOVIMENTAÇÃO E GESTÃO DE DOCUMENTOS FÍSICOS pertencentes à CMG, compreendendo a migração e organiz
 💰 R$ 533.470,78
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 30/12/2026 08:00
-⏳ Propostas até: 14/01/2027 09:00 (faltam 13 dias)
+⏳ Propostas até: 14/01/2027 09:00 (faltam 12 dias)
 ⭐ Nota 62/100
 🔗 https://pncp.gov.br/app/editais/00001727000193/2026/33
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/00001727000193/compras/2026/33/arquivos/1
+📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
+
+*17. 🏛️ ESTADO DO CEARA*
+📍 Fortaleza/CE
+📑 Pregão - Eletrônico nº 1536 · Processo 10061.031755/2026-32
+📋 O objeto da licitação é a prestação dos serviços de Gestão Documental e Arquivística, nas condições estabelecidas neste edital e seus anexos.
+💰 R$ 270.700,00
+📦 NÃO LOCALIZADO nos itens
+📅 Abertura das propostas: 22/12/2026 08:00
+⏳ Propostas até: 08/01/2027 10:30 (faltam 6 dias)
+⭐ Nota 59/100
+🔗 https://pncp.gov.br/app/editais/07954480000179/2026/28159
+📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/07954480000179/compras/2026/28159/arquivos/1
 📥 TR: NÃO LOCALIZADO no PNCP (ver anexos do edital)
 
 *18. 🏛️ MUNICIPIO DE LAJE*
@@ -239,7 +236,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 176.186,29
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 11/12/2026 08:01
-⏳ Propostas até: 07/01/2027 09:00 (faltam 6 dias)
+⏳ Propostas até: 07/01/2027 09:00 (faltam 5 dias)
 ⭐ Nota 59/100
 🔗 https://pncp.gov.br/app/editais/13825492000104/2027/1
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/13825492000104/compras/2027/1/arquivos/1
@@ -252,7 +249,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 100.552,63
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 28/12/2026 17:00
-⏳ Propostas até: 19/01/2027 08:00 (faltam 18 dias)
+⏳ Propostas até: 19/01/2027 08:00 (faltam 17 dias)
 ⭐ Nota 56/100
 🔗 https://pncp.gov.br/app/editais/68326016000122/2026/28
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/68326016000122/compras/2026/28/arquivos/1
@@ -265,7 +262,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 💰 R$ 52.932,30
 📦 NÃO LOCALIZADO nos itens
 📅 Abertura das propostas: 18/12/2026 08:00
-⏳ Propostas até: 06/01/2027 09:00 (faltam 5 dias)
+⏳ Propostas até: 06/01/2027 09:00 (faltam 4 dias)
 ⭐ Nota 55/100
 🔗 https://pncp.gov.br/app/editais/04293700000172/2026/303
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/04293700000172/compras/2026/303/arquivos/1
@@ -279,7 +276,7 @@ Valores = estimativa oficial do órgão no PNCP. Só licitações com prazo de p
 📦 NÃO LOCALIZADO nos itens
 💵 R$ 5.834,88/mês × 12 meses
 📅 Abertura das propostas: 18/12/2026 14:00
-⏳ Propostas até: 21/01/2027 14:00 (faltam 20 dias)
+⏳ Propostas até: 21/01/2027 14:00 (faltam 19 dias)
 ⭐ Nota 52/100
 🔗 https://pncp.gov.br/app/editais/76339688000109/2026/199
 📥 Edital: https://pncp.gov.br/pncp-api/v1/orgaos/76339688000109/compras/2026/199/arquivos/1
